@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor ja kaukosäädin: h
 
 Sen painikkeet ovat syötteitä, joten voit ohjata mallia fyysisellä kaukosäätimellä MOCPilotin kautta (Pikalinkit: **Hubi**-syöte → Painike; Logiikkalohkot: hubin painiketapahtumat).
 
+- Painikkeet: `A plus`, `A center` (punainen) ja `A minus` vasemmalla, `B plus`, `B center` ja `B minus` oikealla sekä vihreä `center`-painike keskellä, kuten Logiikkalohkot niitä kutsuvat. Pikalinkeissä ne ovat **Painike A +**, **Painike A punainen**, **Painike A −**, **Painike B +**, **Painike B punainen**, **Painike B −** ja **Vihreä painike**.
+- Jokainen painike toimii erikseen, joten voit pitää useita painettuna samanaikaisesti: esimerkiksi pitää kaasua toisella puolella ja ohjata toisella.
+- Kaukosäädin ilmoittaa akun tason prosentteina, ja sen LEDin väriä voi vaihtaa (katso yllä).
+
 ## Sisäänrakennetut anturit {#built-in-sensors}
 
 Akun taso ja jännite, piirilevyn lämpötila, kallistus (pituus-, sivu- ja kiertosuunta), kiihtyvyys ja suunta ovat käytettävissä hubeissa, joissa niitä on. Aseta **Hubin suunta** (Pikalinkit) tai *kallistuksen suuntaan* (Logiikkalohkot) vastaamaan sitä, miten hubi on asennettu.

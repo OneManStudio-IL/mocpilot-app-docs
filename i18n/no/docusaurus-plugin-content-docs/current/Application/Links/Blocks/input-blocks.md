@@ -161,7 +161,7 @@ En sensorverdi går videre langs raden delt på full skala og begrenset til −1
 
 | Knapp eller sensor | Signal | Enhet, full skala | Hubber |
 |---|---|---|---|
-| **Knapp 1, 2…** | av/på | | hubber med knapp; knappene på LEGO® Powered Up-fjernkontrollen |
+| **Grønn knapp**, **Knapp …** | av/på | | hubber med knapp: **Grønn knapp** på LEGO®-hubber; på LEGO® Powered Up-fjernkontrollen også **Knapp A +**, **Knapp A rød**, **Knapp A −** og det samme for B |
 | **Batteri** | verdi | %, 100 | hubber som rapporterer det |
 | **Batterispenning** | verdi | V, 12 | hubber som rapporterer det |
 | **Utgangsspenning** | verdi | V, 12 | BuWizz 2.0 |

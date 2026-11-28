@@ -161,7 +161,7 @@ En sensorværdi sendes videre i rækken divideret med sin fulde skala og begræn
 
 | Knap eller sensor | Signal | Enhed, fuld skala | Hubs |
 |---|---|---|---|
-| **Knap 1, 2…** | til/fra | | hubs med en knap; knapperne på LEGO® Powered Up-fjernbetjeningen |
+| **Grøn knap**, **Knap …** | til/fra | | hubs med en knap: **Grøn knap** på LEGO®-hubs; på LEGO® Powered Up-fjernbetjeningen også **Knap A +**, **Knap A rød**, **Knap A −** og det samme for B |
 | **Batteri** | værdi | %, 100 | hubs, der rapporterer det |
 | **Batterispænding** | værdi | V, 12 | hubs, der rapporterer det |
 | **Udgangsspænding** | værdi | V, 12 | BuWizz 2.0 |

@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor e o controle remoto
 
 Os botões dele são entradas, então você pode dirigir um modelo com o controle remoto físico através do MOCPilot (Ligações rápidas: entrada **Hub** → Botão; Blocos lógicos: eventos de botão do hub).
 
+- Botões: `A plus`, `A center` (vermelho) e `A minus` à esquerda, `B plus`, `B center` e `B minus` à direita, e o botão verde `center` no meio, como os Blocos lógicos os chamam. Nas Ligações rápidas são **Botão A +**, **Botão A vermelho**, **Botão A −**, **Botão B +**, **Botão B vermelho**, **Botão B −** e **Botão verde**.
+- Cada botão funciona de forma independente, então você pode segurar vários ao mesmo tempo: por exemplo, segurar o acelerador de um lado e virar com o outro.
+- O controle remoto informa o nível da bateria em porcentagem, e a cor do LED dele pode ser alterada (veja acima).
+
 ## Sensores integrados {#built-in-sensors}
 
 Nível e tensão da bateria, temperatura da placa, inclinação (arfagem, rolagem, guinada), aceleração e orientação estão disponíveis nos hubs que os têm. Ajuste **Orientação do hub** (Ligações rápidas) ou *definir orientação de inclinação para* (Blocos lógicos) de acordo com a forma como o hub está montado.

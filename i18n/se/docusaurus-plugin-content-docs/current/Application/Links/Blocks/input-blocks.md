@@ -161,7 +161,7 @@ Ett sensorvärde går längs raden delat med sin fulla skala och begränsat till
 
 | Knapp eller sensor | Signal | Enhet, full skala | Hubbar |
 |---|---|---|---|
-| **Knapp 1, 2 …** | på/av | | hubbar med knapp; knapparna på LEGO® Powered Up-fjärrkontrollen |
+| **Grön knapp**, **Knapp …** | på/av | | hubbar med knapp: **Grön knapp** på LEGO®-hubbar; på LEGO® Powered Up-fjärrkontrollen även **Knapp A +**, **Knapp A röd**, **Knapp A −** och samma för B |
 | **Batteri** | värde | %, 100 | hubbar som rapporterar det |
 | **Batterispänning** | värde | V, 12 | hubbar som rapporterar det |
 | **Utspänning** | värde | V, 12 | BuWizz 2.0 |

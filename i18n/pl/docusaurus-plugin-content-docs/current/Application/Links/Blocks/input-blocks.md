@@ -161,7 +161,7 @@ Wartość czujnika przechodzi przez wiersz podzielona przez pełną skalę i ogr
 
 | Przycisk lub czujnik | Sygnał | Jednostka, pełna skala | Huby |
 |---|---|---|---|
-| **Przycisk 1, 2…** | wł./wył. | | huby z przyciskiem; przyciski pilota LEGO® Powered Up |
+| **Zielony przycisk**, **Przycisk …** | wł./wył. | | huby z przyciskiem: **Zielony przycisk** na hubach LEGO®; na pilocie LEGO® Powered Up także **Przycisk A +**, **Przycisk A czerwony**, **Przycisk A −** i to samo dla B |
 | **Bateria** | wartość | %, 100 | huby, które ją zgłaszają |
 | **Napięcie baterii** | wartość | V, 12 | huby, które je zgłaszają |
 | **Napięcie wyjściowe** | wartość | V, 12 | BuWizz 2.0 |

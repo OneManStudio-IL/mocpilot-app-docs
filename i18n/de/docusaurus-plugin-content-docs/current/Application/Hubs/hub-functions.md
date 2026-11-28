@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor und die Fernbedienu
 
 Ihre Tasten sind Eingänge, sodass Sie ein Modell mit der echten Fernbedienung über MOCPilot steuern können (Schnellverknüpfungen: Eingang **Hub** → Taste; Logikblöcke: Ereignisse der Hub-Tasten).
 
+- Tasten: `A plus`, `A center` (rot) und `A minus` links, `B plus`, `B center` und `B minus` rechts und die grüne Taste `center` in der Mitte, wie die Logikblöcke sie nennen. In den Schnellverknüpfungen heißen sie **Taste A +**, **Taste A rot**, **Taste A −**, **Taste B +**, **Taste B rot**, **Taste B −** und **Grüne Taste**.
+- Jede Taste funktioniert für sich, sodass Sie mehrere gleichzeitig halten können: zum Beispiel auf einer Seite Gas geben und mit der anderen lenken.
+- Die Fernbedienung meldet ihren Akkustand in Prozent, und die Farbe ihrer LED lässt sich ändern (siehe oben).
+
 ## Eingebaute Sensoren {#built-in-sensors}
 
 Akkustand und -spannung, Platinentemperatur, Neigung (Nicken, Rollen, Gieren), Beschleunigung und Ausrichtung sind bei Hubs verfügbar, die diese Sensoren haben. Stellen Sie **Hub-Ausrichtung** (Schnellverknüpfungen) oder *Neigungsausrichtung auf* (Logikblöcke) passend zur Einbaulage des Hubs ein.

@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor a diaľkový ovlád
 
 Jeho tlačidlá sú vstupy, takže model môžete cez MOCPilot riadiť fyzickým ovládačom (Rýchle prepojenia: vstup **Hub** → Tlačidlo; Logické bloky: udalosti tlačidiel hubu).
 
+- Tlačidlá: `A plus`, `A center` (červené) a `A minus` vľavo, `B plus`, `B center` a `B minus` vpravo a zelené tlačidlo `center` v strede, ako ich nazývajú Logické bloky. V Rýchlych prepojeniach sú to **Tlačidlo A +**, **Tlačidlo A červené**, **Tlačidlo A −**, **Tlačidlo B +**, **Tlačidlo B červené**, **Tlačidlo B −** a **Zelené tlačidlo**.
+- Každé tlačidlo funguje samostatne, takže môžete držať niekoľko naraz: napríklad na jednej strane držať plyn a druhou zatáčať.
+- Ovládač hlási úroveň batérie v percentách a farbu jeho LED možno meniť (pozri vyššie).
+
 ## Vstavané senzory {#built-in-sensors}
 
 Úroveň a napätie batérie, teplota dosky, náklon (pitch, roll, yaw), zrýchlenie a orientácia sú k dispozícii na huboch, ktoré ich majú. Nastavte **Orientácia hubu** (Rýchle prepojenia) alebo *nastaviť orientáciu náklonu* (Logické bloky) podľa toho, ako je hub namontovaný.

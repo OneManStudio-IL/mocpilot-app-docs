@@ -161,7 +161,7 @@ A sensor value travels along the row divided by its full scale and limited to �
 
 | Button or sensor | Signal | Unit, full scale | Hubs |
 |---|---|---|---|
-| **Button 1, 2…** | on/off | | hubs with a button; the buttons of the LEGO® Powered Up remote |
+| **Green button**, **Button …** | on/off | | hubs with a button: **Green button** on LEGO® hubs; on the LEGO® Powered Up remote also **Button A +**, **Button A red**, **Button A -** and the same for B |
 | **Battery** | value | %, 100 | hubs that report it |
 | **Battery voltage** | value | V, 12 | hubs that report it |
 | **Output voltage** | value | V, 12 | BuWizz 2.0 |

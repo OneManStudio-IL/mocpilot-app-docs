@@ -161,7 +161,7 @@ El valor de un sensor recorre la fila dividido entre su fondo de escala y limita
 
 | Botón o sensor | Señal | Unidad, fondo de escala | Hubs |
 |---|---|---|---|
-| **Botón 1, 2…** | encendido/apagado | | hubs con botón; los botones del mando LEGO® Powered Up |
+| **Botón verde**, **Botón …** | encendido/apagado | | hubs con botón: **Botón verde** en los hubs LEGO®; en el mando LEGO® Powered Up, además, **Botón A +**, **Botón A rojo**, **Botón A −** y lo mismo para B |
 | **Batería** | valor | %, 100 | hubs que la informan |
 | **Voltaje de la batería** | valor | V, 12 | hubs que lo informan |
 | **Voltaje de salida** | valor | V, 12 | BuWizz 2.0 |

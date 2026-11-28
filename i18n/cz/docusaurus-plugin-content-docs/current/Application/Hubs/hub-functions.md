@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor a ovladač: barvu L
 
 Jeho tlačítka jsou vstupy, takže model můžete přes MOCPilot řídit fyzickým ovladačem (Rychlá propojení: vstup **Hub** → Tlačítko; Logické bloky: události tlačítek hubu).
 
+- Tlačítka: `A plus`, `A center` (červené) a `A minus` vlevo, `B plus`, `B center` a `B minus` vpravo a zelené tlačítko `center` uprostřed, jak je pojmenovávají Logické bloky. V Rychlých propojeních jsou to **Tlačítko A +**, **Tlačítko A červené**, **Tlačítko A −**, **Tlačítko B +**, **Tlačítko B červené**, **Tlačítko B −** a **Zelené tlačítko**.
+- Každé tlačítko funguje samostatně, takže můžete držet několik najednou: například na jedné straně držet plyn a druhou zatáčet.
+- Ovladač hlásí úroveň baterie v procentech a barvu jeho LED lze měnit (viz výše).
+
 ## Vestavěné senzory {#built-in-sensors}
 
 Úroveň a napětí baterie, teplota desky, náklon (klopení, klonění, stáčení), zrychlení a orientace jsou k dispozici u hubů, které je mají. Nastavte **Orientace hubu** (Rychlá propojení) nebo *nastavit orientaci náklonu* (Logické bloky) podle toho, jak je hub namontovaný.

@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor e il telecomando: p
 
 I suoi pulsanti sono ingressi, quindi puoi guidare un modello con il telecomando fisico tramite MOCPilot (Collegamenti rapidi: ingresso **Hub** → Pulsante; Blocchi logici: eventi dei pulsanti dell'hub).
 
+- Pulsanti: `A plus`, `A center` (rosso) e `A minus` a sinistra, `B plus`, `B center` e `B minus` a destra, e il pulsante verde `center` al centro, come li chiamano i Blocchi logici. Nei Collegamenti rapidi sono **Pulsante A +**, **Pulsante A rosso**, **Pulsante A −**, **Pulsante B +**, **Pulsante B rosso**, **Pulsante B −** e **Pulsante verde**.
+- Ogni pulsante funziona da solo, quindi puoi tenerne premuti diversi contemporaneamente: ad esempio, accelerare con un lato e sterzare con l'altro.
+- Il telecomando indica il livello della batteria in percentuale, e il colore del suo LED si può cambiare (vedi sopra).
+
 ## Sensori integrati {#built-in-sensors}
 
 Livello e tensione della batteria, temperatura della scheda, inclinazione (beccheggio, rollio, imbardata), accelerazione e orientamento sono disponibili sugli hub che li hanno. Imposta **Orientamento dell'hub** (Collegamenti rapidi) o *impostare … orientamento inclinato a* (Blocchi logici) in base a come è montato l'hub.

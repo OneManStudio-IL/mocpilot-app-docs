@@ -161,7 +161,7 @@ Hodnota senzoru putuje řádkem dělená svým plným rozsahem a omezená na −
 
 | Tlačítko nebo senzor | Signál | Jednotka, plný rozsah | Huby |
 |---|---|---|---|
-| **Tlačítko 1, 2…** | zapnuto/vypnuto | | huby s tlačítkem; tlačítka ovladače LEGO® Powered Up |
+| **Zelené tlačítko**, **Tlačítko …** | zapnuto/vypnuto | | huby s tlačítkem: **Zelené tlačítko** na hubech LEGO®; na ovladači LEGO® Powered Up navíc **Tlačítko A +**, **Tlačítko A červené**, **Tlačítko A −** a totéž pro B |
 | **Baterie** | hodnota | %, 100 | huby, které ji hlásí |
 | **Napětí baterie** | hodnota | V, 12 | huby, které ho hlásí |
 | **Výstupní napětí** | hodnota | V, 12 | BuWizz 2.0 |

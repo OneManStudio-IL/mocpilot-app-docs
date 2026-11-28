@@ -161,7 +161,7 @@ Il valore di un sensore viaggia lungo la riga diviso per il suo fondo scala e li
 
 | Pulsante o sensore | Segnale | Unità, fondo scala | Hub |
 |---|---|---|---|
-| **Pulsante 1, 2…** | acceso/spento | | hub con un pulsante; i pulsanti del telecomando LEGO® Powered Up |
+| **Pulsante verde**, **Pulsante …** | acceso/spento | | hub con un pulsante: **Pulsante verde** sugli hub LEGO®; sul telecomando LEGO® Powered Up anche **Pulsante A +**, **Pulsante A rosso**, **Pulsante A −** e lo stesso per B |
 | **Batteria** | valore | %, 100 | hub che la forniscono |
 | **Tensione della batteria** | valore | V, 12 | hub che la forniscono |
 | **Tensione di uscita** | valore | V, 12 | BuWizz 2.0 |

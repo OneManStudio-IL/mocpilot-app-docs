@@ -161,7 +161,7 @@ La valeur d’un capteur circule le long de la ligne divisée par sa pleine éch
 
 | Bouton ou capteur | Signal | Unité, pleine échelle | Hubs |
 |---|---|---|---|
-| **Bouton 1, 2…** | activé/désactivé | | hubs dotés d’un bouton ; les boutons de la télécommande LEGO® Powered Up |
+| **Bouton vert**, **Bouton …** | activé/désactivé | | hubs dotés d’un bouton : **Bouton vert** sur les hubs LEGO® ; sur la télécommande LEGO® Powered Up, également **Bouton A +**, **Bouton A rouge**, **Bouton A −** et de même pour B |
 | **Batterie** | valeur | %, 100 | hubs qui la signalent |
 | **Tension de la batterie** | valeur | V, 12 | hubs qui la signalent |
 | **Tension de sortie** | valeur | V, 12 | BuWizz 2.0 |

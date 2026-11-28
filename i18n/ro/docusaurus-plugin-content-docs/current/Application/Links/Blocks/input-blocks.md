@@ -161,7 +161,7 @@ Valoarea unui senzor circulă de-a lungul rândului împărțită la scala compl
 
 | Buton sau senzor | Semnal | Unitate, scală completă | Huburi |
 |---|---|---|---|
-| **Buton 1, 2…** | pornit/oprit | | huburile cu buton; butoanele telecomenzii LEGO® Powered Up |
+| **Buton verde**, **Buton …** | pornit/oprit | | huburile cu buton: **Buton verde** pe huburile LEGO®; pe telecomanda LEGO® Powered Up și **Buton A +**, **Buton A roșu**, **Buton A −** și la fel pentru B |
 | **Baterie** | valoare | %, 100 | huburile care o raportează |
 | **Tensiunea bateriei** | valoare | V, 12 | huburile care o raportează |
 | **Tensiune de ieșire** | valoare | V, 12 | BuWizz 2.0 |

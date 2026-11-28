@@ -161,7 +161,7 @@ Hodnota senzora putuje riadkom vydelená svojím plným rozsahom a obmedzená na
 
 | Tlačidlo alebo senzor | Signál | Jednotka, plný rozsah | Huby |
 |---|---|---|---|
-| **Tlačidlo 1, 2…** | zap./vyp. | | huby s tlačidlom; tlačidlá diaľkového ovládača LEGO® Powered Up |
+| **Zelené tlačidlo**, **Tlačidlo …** | zap./vyp. | | huby s tlačidlom: **Zelené tlačidlo** na huboch LEGO®; na diaľkovom ovládači LEGO® Powered Up aj **Tlačidlo A +**, **Tlačidlo A červené**, **Tlačidlo A −** a to isté pre B |
 | **Batéria** | hodnota | %, 100 | huby, ktoré ju hlásia |
 | **Napätie batérie** | hodnota | V, 12 | huby, ktoré ho hlásia |
 | **Výstupné napätie** | hodnota | V, 12 | BuWizz 2.0 |

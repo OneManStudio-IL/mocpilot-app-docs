@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor och fjärrkontrolle
 
 Dess knappar är indata, så du kan köra en modell med den fysiska fjärrkontrollen via MOCPilot (Snabbkopplingar: ingången **Hubb** → knapp; Logikblock: händelser för hubbknappar).
 
+- Knappar: `A plus`, `A center` (röd) och `A minus` till vänster, `B plus`, `B center` och `B minus` till höger och den gröna `center`-knappen i mitten, som Logikblock kallar dem. I Snabbkopplingar heter de **Knapp A +**, **Knapp A röd**, **Knapp A −**, **Knapp B +**, **Knapp B röd**, **Knapp B −** och **Grön knapp**.
+- Varje knapp fungerar för sig, så du kan hålla in flera samtidigt: till exempel hålla gasen på ena sidan och styra med den andra.
+- Fjärrkontrollen rapporterar sin batterinivå i procent, och dess LED-färg kan ändras (se ovan).
+
 ## Inbyggda sensorer {#built-in-sensors}
 
 Batterinivå och spänning, korttemperatur, lutning (pitch, roll, yaw), acceleration och orientering finns på de hubbar som har dem. Ställ in **Hubbens orientering** (Snabbkopplingar) eller *ställ in lutningsorientering till* (Logikblock) så att det stämmer med hur hubben är monterad.

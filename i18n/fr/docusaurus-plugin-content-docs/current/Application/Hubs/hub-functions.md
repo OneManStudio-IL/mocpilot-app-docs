@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor et la télécommand
 
 Ses boutons sont des entrées : vous pouvez donc piloter un modèle avec la télécommande physique via MOCPilot (Liens rapides : entrée **Hub** → Bouton ; Blocs logiques : événements des boutons du hub).
 
+- Boutons : `A plus`, `A center` (rouge) et `A minus` à gauche, `B plus`, `B center` et `B minus` à droite, et le bouton vert `center` au milieu, selon les noms des Blocs logiques. Dans les Liens rapides, ce sont **Bouton A +**, **Bouton A rouge**, **Bouton A −**, **Bouton B +**, **Bouton B rouge**, **Bouton B −** et **Bouton vert**.
+- Chaque bouton fonctionne indépendamment : vous pouvez donc en maintenir plusieurs à la fois, par exemple accélérer d’un côté et diriger de l’autre.
+- La télécommande indique le niveau de sa batterie en pourcentage, et la couleur de sa LED peut être modifiée (voir ci-dessus).
+
 ## Capteurs intégrés {#built-in-sensors}
 
 Le niveau et la tension de la batterie, la température de la carte, l’inclinaison (tangage, roulis, lacet), l’accélération et l’orientation sont disponibles sur les hubs qui en disposent. Réglez **Orientation du hub** (Liens rapides) ou *définir … orientation d'inclinaison à …* (Blocs logiques) selon la façon dont le hub est monté.

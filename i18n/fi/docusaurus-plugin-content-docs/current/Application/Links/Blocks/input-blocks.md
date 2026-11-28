@@ -161,7 +161,7 @@ Anturin arvo kulkee rivillä jaettuna koko asteikollaan ja rajattuna välille �
 
 | Painike tai anturi | Signaali | Yksikkö, koko asteikko | Hubit |
 |---|---|---|---|
-| **Painike 1, 2…** | päällä/pois | | hubit, joissa on painike; LEGO® Powered Up -kaukosäätimen painikkeet |
+| **Vihreä painike**, **Painike …** | päällä/pois | | hubit, joissa on painike: **Vihreä painike** LEGO®-hubeissa; LEGO® Powered Up -kaukosäätimessä lisäksi **Painike A +**, **Painike A punainen**, **Painike A −** ja samat B:lle |
 | **Akku** | arvo | %, 100 | hubit, jotka ilmoittavat sen |
 | **Akun jännite** | arvo | V, 12 | hubit, jotka ilmoittavat sen |
 | **Lähtöjännite** | arvo | V, 12 | BuWizz 2.0 |

@@ -161,7 +161,7 @@ Ein Sensorwert wird entlang der Zeile durch seinen Vollausschlag geteilt und auf
 
 | Taste oder Sensor | Signal | Einheit, Vollausschlag | Hubs |
 |---|---|---|---|
-| **Taste 1, 2…** | an/aus | | Hubs mit einer Taste; die Tasten der LEGO® Powered Up-Fernbedienung |
+| **Grüne Taste**, **Taste …** | an/aus | | Hubs mit einer Taste: **Grüne Taste** an LEGO®-Hubs; an der LEGO® Powered Up-Fernbedienung zusätzlich **Taste A +**, **Taste A rot**, **Taste A −** und dasselbe für B |
 | **Akku** | Wert | %, 100 | Hubs, die ihn melden |
 | **Akkuspannung** | Wert | V, 12 | Hubs, die sie melden |
 | **Ausgangsspannung** | Wert | V, 12 | BuWizz 2.0 |

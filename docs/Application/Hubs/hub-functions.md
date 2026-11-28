@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor and the remote: you
 
 Its buttons are inputs, so you can drive a model with the physical remote through MOCPilot (Quick Links: **Hub** input → Button; Logic Blocks: hub button events).
 
+- Buttons: `A plus`, `A center` (red) and `A minus` on the left, `B plus`, `B center` and `B minus` on the right, and the green `center` button in the middle, as Logic Blocks names them. In Quick Links they are **Button A +**, **Button A red**, **Button A -**, **Button B +**, **Button B red**, **Button B -** and **Green button**.
+- Each button works on its own, so you can hold several at once: for example, hold the throttle on one side and steer with the other.
+- The remote reports its battery level in percent, and its LED colour can be changed (see above).
+
 ## Built-in sensors
 
 Battery level and voltage, board temperature, tilt (pitch, roll, yaw), acceleration and orientation are available on hubs that have them. Set **Hub orientation** (Quick Links) or *set tilt orientation* (Logic Blocks) to match how the hub is mounted.

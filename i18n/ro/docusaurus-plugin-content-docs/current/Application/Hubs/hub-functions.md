@@ -77,6 +77,10 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor și telecomanda: po
 
 Butoanele ei sunt intrări, așa că poți conduce un model cu telecomanda fizică prin MOCPilot (Legături rapide: intrarea **Hub** → Buton; Blocuri logice: evenimentele butoanelor hubului).
 
+- Butoane: `A plus`, `A center` (roșu) și `A minus` în stânga, `B plus`, `B center` și `B minus` în dreapta, și butonul verde `center` la mijloc, așa cum le numesc Blocurile logice. În Legături rapide sunt **Buton A +**, **Buton A roșu**, **Buton A −**, **Buton B +**, **Buton B roșu**, **Buton B −** și **Buton verde**.
+- Fiecare buton funcționează separat, așa că poți ține apăsate mai multe deodată: de exemplu, ții accelerația pe o parte și virezi cu cealaltă.
+- Telecomanda raportează nivelul bateriei în procente, iar culoarea LED-ului ei poate fi schimbată (vezi mai sus).
+
 ## Senzori încorporați {#built-in-sensors}
 
 Nivelul și tensiunea bateriei, temperatura plăcii, înclinarea (pitch, roll, yaw), accelerația și orientarea sunt disponibile pe huburile care le au. Setează **Orientarea hubului** (Legături rapide) sau *setează … orientare înclinată la* (Blocuri logice) în funcție de cum este montat hubul.

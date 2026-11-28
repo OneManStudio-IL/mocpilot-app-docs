@@ -161,7 +161,7 @@ Een sensorwaarde gaat door de rij gedeeld door de volle schaal en begrensd tot �
 
 | Knop of sensor | Signaal | Eenheid, volle schaal | Hubs |
 |---|---|---|---|
-| **Knop 1, 2…** | aan/uit | | hubs met een knop; de knoppen van de LEGO® Powered Up-afstandsbediening |
+| **Groene knop**, **Knop …** | aan/uit | | hubs met een knop: **Groene knop** op LEGO®-hubs; op de LEGO® Powered Up-afstandsbediening ook **Knop A +**, **Knop A rood**, **Knop A −** en hetzelfde voor B |
 | **Batterij** | waarde | %, 100 | hubs die dit melden |
 | **Batterijspanning** | waarde | V, 12 | hubs die dit melden |
 | **Uitgangsspanning** | waarde | V, 12 | BuWizz 2.0 |

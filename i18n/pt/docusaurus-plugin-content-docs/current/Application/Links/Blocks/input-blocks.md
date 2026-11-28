@@ -161,7 +161,7 @@ O valor de um sensor percorre a linha dividido pela escala total e limitado a �
 
 | Botão ou sensor | Sinal | Unidade, escala total | Hubs |
 |---|---|---|---|
-| **Botão 1, 2…** | liga/desliga | | hubs com botão; os botões do controle remoto LEGO® Powered Up |
+| **Botão verde**, **Botão …** | liga/desliga | | hubs com botão: **Botão verde** nos hubs LEGO®; no controle remoto LEGO® Powered Up também **Botão A +**, **Botão A vermelho**, **Botão A −** e o mesmo para B |
 | **Bateria** | valor | %, 100 | hubs que a informam |
 | **Tensão da bateria** | valor | V, 12 | hubs que a informam |
 | **Tensão de saída** | valor | V, 12 | BuWizz 2.0 |
