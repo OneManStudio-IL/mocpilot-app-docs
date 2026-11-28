@@ -1,7 +1,7 @@
 ---
 id: RobotInventorHub
 title: Hub MINDSTORMS Robot Inventor
-description: "Pripojte hub LEGO MINDSTORMS Robot Inventor (51515) alebo SPIKE Prime cez Bluetooth alebo USB, používajte jeho bloky a znova ho sprevádzkujte, keď prestane fungovať."
+description: "Pripojte hub LEGO MINDSTORMS Robot Inventor (51515) alebo SPIKE Prime cez Bluetooth alebo USB, aj s firmvérom SPIKE App 3, používajte jeho bloky a znova ho sprevádzkujte, keď prestane fungovať."
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Hub súpravy LEGO® MINDSTORMS® Robot Inventor (51515) je **LEGO® Technic™ Large Hub** (88016): šesť portov A–F, svetelná matica 5×5, reproduktor, gyroskop a akcelerometer. MOCPilot ho ovláda rovnakými blokmi ako aplikácia Robot Inventor a pridáva všetko, čo ponúka sám: panel, herný ovládač a ďalšie huby profilu.
 
-**Hub SPIKE™ Prime** (45601) je rovnaký hardvér s firmvérom LEGO® Education. MOCPilot ho podporuje s firmvérom **SPIKE Legacy** (beta); pozrite [Firmvér](#firmware).
+**Hub SPIKE™ Prime** (45601) je rovnaký hardvér s firmvérom LEGO® Education. MOCPilot podporuje oba firmvéry SPIKE: aktuálny firmvér **SPIKE App 3** cez Bluetooth Low Energy na každom zariadení vrátane iPhonu a iPadu (pozrite [Firmvér SPIKE App 3](#spike-app-3)) a starší firmvér **SPIKE Legacy** (beta). Pozrite [Firmvér](#firmware).
 
 ## Čo dokáže {#features}
 
@@ -22,7 +22,7 @@ Program z blokov môže bežať dvoma spôsobmi: **streamovanie**, keď ho spú�
 
 ## Pripojenie hubu {#connect}
 
-Pridajte hub ako zvyčajne ([Pridanie a pripojenie hubu](/docs/Application/Hubs/ConnectingHubs)) a vyberte **Lego® Large Hub** (alebo **LEGO® SPIKE™ Prime Hub**). Na počítači je hore na stránke pripojenia prepínač **Bluetooth / USB**. MOCPilot si vašu voľbu pre tento model hubu zapamätá.
+Pridajte hub ako zvyčajne ([Pridanie a pripojenie hubu](/docs/Application/Hubs/ConnectingHubs)) a vyberte **Lego® Large Hub** (alebo **LEGO® SPIKE™ Prime Hub** pre firmvér SPIKE Legacy; pre firmvér SPIKE App 3 pozrite [Firmvér SPIKE App 3](#spike-app-3)). Na počítači je hore na stránke pripojenia prepínač **Bluetooth / USB**. MOCPilot si vašu voľbu pre tento model hubu zapamätá.
 
 ### Cez Bluetooth {#bluetooth}
 
@@ -99,18 +99,29 @@ Niektoré bloky potrebujú aplikáciu a samy v hube bežať nemôžu: bloky pane
 
 Ak zápis zlyhá, stavový riadok povie prečo, napríklad **V hube nie je dosť miesta** alebo **Hub neodpovedal**. Skúste to znova, a ak chyba pretrváva, reštartujte hub.
 
+## Firmvér SPIKE App 3 {#spike-app-3}
+
+SPIKE App 3 je firmvér, ktorý inštaluje aktuálna aplikácia LEGO® Education SPIKE™. MOCPilot ho podporuje ako samostatný typ hubu, **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**: hub SPIKE Prime (45601) a aj hub Robot Inventor (51515), keď doň aplikácia SPIKE tento firmvér nahrala.
+
+- **Pripojenie**: Bluetooth Low Energy na každom zariadení vrátane iPhonu a iPadu. Hub nepárujete v nastaveniach Bluetooth: zapnite ho a v MOCPilote ťuknite na **Skenovať**. S týmto firmvérom sa hub káblom USB nepripája.
+- **Slot na streamovanie.** Firmvér nemá vlastný režim streamovania, preto MOCPilot zapíše do jedného z programových slotov hubu (0–19) malý prijímací program a spustí ho. Keď hub pridávate, MOCPilot sa spýta, ktorý slot má použiť (navrhne 19). Čokoľvek v tom slote bolo, sa vymaže. Slot môžete neskôr zmeniť na [karte slotu](#slot-card) v editore (**Streamovanie**): prijímač sa presunie do nového slotu.
+- **Nahratie** funguje tak, ako je opísané v časti [Spustenie programu v hube](#download): šípkami vyberte slot (nie slot na streamovanie) a ťuknite na **Spustiť** alebo na tlačidlo nahratia, ak chcete program zapísať bez spustenia. Program zostane v hube. Hub potrebuje asi 2 sekundy, kým nahratý program spustí. Keď kartu prepnete späť na **Streamovanie**, prijímač sa znova spustí.
+- **Tlačidlá hubu.** Kým je hub pripojený, môžete programy v jeho slotoch spúšťať jeho vlastnými tlačidlami. MOCPilot pripojenie udrží a hub prevezme späť (znova spustí prijímač), keď ťuknete na **Spustiť** v režime **Streamovanie**. Stredné tlačidlo patrí firmvéru: zastaví bežiaci program.
+- **Bloky**: všeobecné bloky motorov a výkon motora, pohyb (dvojice motorov), svetelná matica 5×5 (obrázky, animácie, text, pixely, orientácia), pípnutia a noty, hlasitosť, senzory farby, vzdialenosti a sily, svetlá senzora vzdialenosti, ľavé a pravé tlačidlo hubu, gestá, orientácia, náklon, zrýchlenie, gyroskop, batéria a svetlo stredného tlačidla a ostatné [bloky Robot Inventor](#blocks) okrem tých nižšie. Rýchle prepojenia a monitor hubu fungujú ako s hubom Robot Inventor.
+- **Nie je k dispozícii** s týmto firmvérom: zvuky robota a ďalšie zvukové súbory aplikácie Robot Inventor, rádio medzi hubmi, detekcia zaseknutia motora a premenovanie hubu.
+
 ## Firmvér {#firmware}
 
 MOCPilot pracuje s vlastným firmvérom LEGO v hube a nenahrádza ho:
 
 - **Hub Robot Inventor**: firmvér aplikácie MINDSTORMS Robot Inventor. Posledná verzia je firmvér 1.5.6 so softvérom hubu 3.2.36.
-- **Hub SPIKE Prime**: firmvér **SPIKE Legacy** (ten z aplikácie SPIKE 2). Novší firmvér **SPIKE App 3** nie je podporovaný: MOCPilot vás na to upozorní, keď taký hub nájde. Nainštalujte firmvér SPIKE Legacy aplikáciou LEGO® Education SPIKE™ Legacy a potom sa pripojte znova.
+- **Hub SPIKE Prime**: firmvér **SPIKE App 3** aktuálnej aplikácie SPIKE (hub pridajte ako **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, pozrite [Firmvér SPIKE App 3](#spike-app-3)) alebo starší firmvér **SPIKE Legacy** aplikácie SPIKE 2 (pridajte ho ako **LEGO® SPIKE™ Prime Hub**, beta). Hub Robot Inventor s firmvérom SPIKE App 3 sa tiež pridáva ako **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Keď je hub pripravený, ukazuje na svetelnej matici číslo programového slotu.
 
 ## Keď sa hub nespustí {#restore}
 
-Ak sa hub nespustí, zostane tmavý, neukazuje číslo slotu alebo bol prepnutý na firmvér SPIKE App 3, obnovte ho najprv oficiálnou aplikáciou:
+Ak sa hub nespustí, zostane tmavý alebo neukazuje číslo slotu, obnovte ho najprv oficiálnou aplikáciou. Rovnaké kroky vrátia hub z firmvéru SPIKE App 3 späť na firmvér Robot Inventor alebo SPIKE Legacy:
 
 1. Otvorte aplikáciu MINDSTORMS Robot Inventor (pri hube SPIKE Prime aplikáciu SPIKE Legacy) a pripojte hub káblom USB.
 2. Spustite aktualizáciu hubu (**Update hub firmware**). Prepíše firmvér, softvér hubu aj zvuky robota a trvá asi 6 minút. Počas nej hub neodpájajte.

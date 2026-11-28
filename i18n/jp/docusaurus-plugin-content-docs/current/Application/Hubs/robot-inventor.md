@@ -1,7 +1,7 @@
 ---
 id: RobotInventorHub
 title: MINDSTORMS Robot Inventor のハブ
-description: "LEGO MINDSTORMS Robot Inventor（51515）または SPIKE Prime のハブを Bluetooth か USB で接続し、そのブロックを使い、ハブが動かなくなったときに復旧させます。"
+description: "LEGO MINDSTORMS Robot Inventor（51515）または SPIKE Prime のハブを Bluetooth か USB で（SPIKE App 3 ファームウェアでも）接続し、そのブロックを使い、ハブが動かなくなったときに復旧させます。"
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 LEGO® MINDSTORMS® Robot Inventor セット（51515）のハブは **LEGO® Technic™ Large Hub**（88016）です。A～F の 6 つのポート、5×5 のライトマトリックス、スピーカー、ジャイロ、加速度センサーを備えています。MOCPilot は Robot Inventor アプリと同じブロックでこのハブを動かし、さらにダッシュボード、ゲームパッド、プロフィール内のほかのハブといった MOCPilot ならではの機能も使えます。
 
-**SPIKE™ Prime のハブ**（45601）は同じハードウェアで、LEGO® Education のファームウェアを搭載しています。MOCPilot は **SPIKE Legacy** ファームウェアの SPIKE Prime ハブに対応しています（ベータ版）。[ファームウェア](#firmware) を参照してください。
+**SPIKE™ Prime のハブ**（45601）は同じハードウェアで、LEGO® Education のファームウェアを搭載しています。MOCPilot は 2 つの SPIKE ファームウェアに対応しています。現行の **SPIKE App 3** ファームウェアは、iPhone と iPad を含むすべてのデバイスで Bluetooth Low Energy で接続できます（[SPIKE App 3 ファームウェア](#spike-app-3) を参照）。以前の **SPIKE Legacy** ファームウェアにも対応しています（ベータ版）。[ファームウェア](#firmware) を参照してください。
 
 ## できること {#features}
 
@@ -22,7 +22,7 @@ LEGO® MINDSTORMS® Robot Inventor セット（51515）のハブは **LEGO® Tec
 
 ## ハブを接続する {#connect}
 
-いつもどおりハブを追加し（[ハブを追加して接続する](/docs/Application/Hubs/ConnectingHubs)）、**Lego® Large Hub**（または **LEGO® SPIKE™ Prime Hub**）を選びます。パソコンでは、接続ページの上部に **Bluetooth / USB** の切り替えがあります。MOCPilot はこのハブのモデルについて選択を記憶します。
+いつもどおりハブを追加し（[ハブを追加して接続する](/docs/Application/Hubs/ConnectingHubs)）、**Lego® Large Hub**（SPIKE Legacy ファームウェアなら **LEGO® SPIKE™ Prime Hub**。SPIKE App 3 ファームウェアについては [SPIKE App 3 ファームウェア](#spike-app-3) を参照）を選びます。パソコンでは、接続ページの上部に **Bluetooth / USB** の切り替えがあります。MOCPilot はこのハブのモデルについて選択を記憶します。
 
 ### Bluetooth で接続する {#bluetooth}
 
@@ -99,18 +99,29 @@ Robot Inventor または SPIKE Prime のハブを複数接続している場合�
 
 書き込みに失敗すると、ステータス行に理由が表示されます。たとえば **ハブの空き容量が足りません** や **ハブが応答しませんでした** です。もう一度試し、失敗が続く場合はハブを再起動してください。
 
+## SPIKE App 3 ファームウェア {#spike-app-3}
+
+SPIKE App 3 は、現行の LEGO® Education SPIKE™ アプリがインストールするファームウェアです。MOCPilot はこれを別のハブの種類 **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** として扱います。対象は SPIKE Prime のハブ（45601）と、SPIKE アプリでこのファームウェアを入れた Robot Inventor のハブ（51515）です。
+
+- **接続**：iPhone と iPad を含むすべてのデバイスで Bluetooth Low Energy。Bluetooth 設定でハブをペアリングする必要はありません。ハブの電源を入れ、MOCPilot で **スキャン** をタップします。このファームウェアは USB ケーブルでは接続できません。
+- **ストリーミング用のスロット**：このファームウェアには独自のストリーミングモードがないため、MOCPilot はハブのプログラムスロット（0～19）の 1 つに小さな受信プログラムを書き込んで起動します。ハブを追加するとき、MOCPilot はどのスロットを使うかを尋ねます（19 を提案します）。そのスロットにあった内容は消去されます。スロットはあとでエディターの [スロットカード](#slot-card)（**ストリーミング**）で変更できます。受信プログラムは新しいスロットに移ります。
+- **ダウンロード** は [ハブでプログラムを実行する](#download) のとおりに動きます。矢印でスロット（ストリーミング用のスロット以外）を選んで **実行** をタップするか、ダウンロードボタンでプログラムを開始せずに書き込みます。プログラムはハブに残ります。ダウンロードしたプログラムの開始には、ハブで約 2 秒かかります。カードを **ストリーミング** に戻すと、受信プログラムがもう一度起動します。
+- **ハブのボタン**：ハブの接続中も、ハブ自身のボタンでスロットのプログラムを開始できます。MOCPilot は接続を保ち、**ストリーミング** で **実行** をタップするとハブを取り戻します（受信プログラムをもう一度起動します）。中央ボタンはファームウェアのもので、実行中のプログラムを止めます。
+- **ブロック**：一般的なモーターのブロックとモーターのパワー、移動（モーターペア）、5×5 のライトマトリックス（画像、アニメーション、テキスト、ピクセル、向き）、ビープ音と音符、音量、カラーセンサー、距離センサー、フォースセンサー、距離センサーのライト、ハブの左右のボタン、ジェスチャー、向き、傾き、加速度、ジャイロ、バッテリー、中央ボタンのライト、そして下記以外のほかの [Robot Inventor のブロック](#blocks)。クイックリンクとハブモニターは Robot Inventor のハブと同じように使えます。
+- このファームウェアで **使えないもの**：Robot Inventor アプリのロボットサウンドやほかのサウンドファイル、ハブ間の無線通信、モーターのストール検出、ハブの名前の変更。
+
 ## ファームウェア {#firmware}
 
 MOCPilot はハブ純正の LEGO ファームウェアで動作し、それを置き換えることはありません。
 
 - **Robot Inventor のハブ**：MINDSTORMS Robot Inventor アプリのファームウェア。最新版はファームウェア 1.5.6、ハブソフトウェア 3.2.36 です。
-- **SPIKE Prime のハブ**：**SPIKE Legacy** ファームウェア（SPIKE 2 アプリのもの）。新しい **SPIKE App 3** のファームウェアには対応していません。そのようなハブを見つけると MOCPilot がその旨を表示します。LEGO® Education SPIKE™ Legacy アプリで SPIKE Legacy ファームウェアをインストールしてから、もう一度接続してください。
+- **SPIKE Prime のハブ**：現行の SPIKE アプリの **SPIKE App 3** ファームウェア（**LEGO® SPIKE™ Prime Hub (SPIKE App 3)** としてハブを追加します。[SPIKE App 3 ファームウェア](#spike-app-3) を参照）、または SPIKE 2 アプリの以前の **SPIKE Legacy** ファームウェア（**LEGO® SPIKE™ Prime Hub** として追加します。ベータ版）。SPIKE App 3 ファームウェアの Robot Inventor のハブも **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** として追加します。
 
 ハブの準備ができると、ライトマトリックスにプログラムスロットの番号が表示されます。
 
 ## ハブが起動しない場合 {#restore}
 
-ハブが起動しない、真っ暗なまま、スロット番号が表示されない、または SPIKE App 3 のファームウェアに切り替えられてしまった場合は、まず公式アプリで復旧させてください。
+ハブが起動しない、真っ暗なまま、またはスロット番号が表示されない場合は、まず公式アプリで復旧させてください。同じ手順で、SPIKE App 3 ファームウェアのハブを Robot Inventor または SPIKE Legacy のファームウェアに戻せます。
 
 1. MINDSTORMS Robot Inventor アプリ（SPIKE Prime のハブなら SPIKE Legacy アプリ）を開き、USB ケーブルでハブを接続します。
 2. ハブの更新（**Update hub firmware**）を開始します。ファームウェア、ハブソフトウェア、ロボットサウンドが書き直され、約 6 分かかります。実行中はハブを外さないでください。

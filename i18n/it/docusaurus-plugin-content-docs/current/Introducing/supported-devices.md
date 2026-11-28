@@ -18,7 +18,7 @@ Note:
 
 - Un profilo ha 5 slot per gli hub: 2 sono gratuiti, altri 3 si ottengono acquistando slot aggiuntivi o con [MocPilot Pro](/docs/Application/Account/Pro).
 - Gli hub **Mould King** ricevono solo comandi (niente sensori, nessun riscontro). In un profilo si può usare un solo tipo di Mould King: fino a 3 hub Mould King 4.0 oppure 1 Mould King 6.0.
-- L'hub **Robot Inventor** (LEGO® Large Hub) e l'hub **SPIKE Prime** (beta, firmware SPIKE Legacy) usano il Bluetooth classico e non sono disponibili su iPhone e iPad. Su Windows e Mac si collegano anche con un cavo USB. Vedi [Hub MINDSTORMS Robot Inventor](/docs/Application/Hubs/RobotInventorHub).
+- L'hub **Robot Inventor** (LEGO® Large Hub) e l'hub **SPIKE Prime** con il firmware SPIKE Legacy (beta) usano il Bluetooth classico e non sono disponibili su iPhone e iPad. Su Windows e Mac si collegano anche con un cavo USB. Un hub SPIKE Prime o Robot Inventor con il firmware **SPIKE App 3** si collega via Bluetooth Low Energy su tutti i dispositivi, iPhone e iPad compresi. Vedi [Hub MINDSTORMS Robot Inventor](/docs/Application/Hubs/RobotInventorHub).
 - L'hub SPIKE Prime con il firmware SPIKE Legacy è contrassegnato come **Beta** nell'app: il suo supporto è nuovo e non è ancora stato verificato su tutti gli hub.
 - L'aggiornamento e il ripristino del firmware sono disponibili per Technic Hub, Technic Move Hub, BOOST Move Hub e City Hub. Vedi [Aggiornamento del firmware](/docs/Application/Hubs/FirmwareUpdating).
 - Cosa sa fare ogni hub oltre a motori e luci è descritto in [Funzioni specifiche degli hub](/docs/Application/Hubs/HubFunctions).

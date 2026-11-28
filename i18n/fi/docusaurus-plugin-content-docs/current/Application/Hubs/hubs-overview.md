@@ -32,6 +32,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 | LEGO® WeDo 2.0 Smart Hub | 2 porttia |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 porttia, valomatriisi, kaiutin, gyroskooppi; Bluetooth tai USB; ei iPhonessa eikä iPadissa |
 | LEGO® SPIKE™ Prime Hub (45601) | beta; sama hubi kuin Robot Inventor, SPIKE Legacy -laiteohjelmistolla; Bluetooth tai USB; ei iPhonessa eikä iPadissa |
+| LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | SPIKE Prime- tai Robot Inventor -hubi SPIKE App 3 -laiteohjelmistolla; Bluetooth Low Energy, myös iPhonessa ja iPadissa; [suoratoisto ja lataus](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 porttia, tehotilat |
 | BuWizz 3.0 Pro | 6 porttia, porttien väri-LEDit |
 | SBrick, SBrick Plus | 4 porttia, nopeuden ohjaus, ei asennon ohjausta |

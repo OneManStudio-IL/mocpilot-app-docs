@@ -1,7 +1,7 @@
 ---
 id: RobotInventorHub
 title: MINDSTORMS Robot Inventor 集线器
-description: "通过蓝牙或 USB 连接 LEGO MINDSTORMS Robot Inventor（51515）或 SPIKE Prime 集线器，使用它的积木，并在集线器无法工作时将其恢复。"
+description: "通过蓝牙或 USB 连接 LEGO MINDSTORMS Robot Inventor（51515）或 SPIKE Prime 集线器（也支持 SPIKE App 3 固件），使用它的积木，并在集线器无法工作时将其恢复。"
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 LEGO® MINDSTORMS® Robot Inventor 套装（51515）的集线器是 **LEGO® Technic™ Large Hub**（88016）：六个端口 A–F、5×5 灯光点阵、扬声器、陀螺仪和加速度计。MOCPilot 用与 Robot Inventor 应用相同的积木来驱动它，此外还有 MOCPilot 提供的一切：仪表板、游戏手柄以及配置文件中的其他集线器。
 
-**SPIKE™ Prime 集线器**（45601）是同样的硬件，搭载 LEGO® Education 固件。MOCPilot 支持装有 **SPIKE Legacy** 固件的 SPIKE Prime 集线器（测试版）；请参阅[固件](#firmware)。
+**SPIKE™ Prime 集线器**（45601）是同样的硬件，搭载 LEGO® Education 固件。MOCPilot 支持两种 SPIKE 固件：当前的 **SPIKE App 3** 固件，在所有设备上（包括 iPhone 和 iPad）通过低功耗蓝牙连接（请参阅 [SPIKE App 3 固件](#spike-app-3)），以及较早的 **SPIKE Legacy** 固件（测试版）。请参阅[固件](#firmware)。
 
 ## 它能做什么 {#features}
 
@@ -22,7 +22,7 @@ LEGO® MINDSTORMS® Robot Inventor 套装（51515）的集线器是 **LEGO® Tec
 
 ## 连接集线器 {#connect}
 
-像平常一样添加集线器（[添加并连接集线器](/docs/Application/Hubs/ConnectingHubs)），然后选择 **Lego® Large Hub**（或 **LEGO® SPIKE™ Prime Hub**）。在电脑上，连接页面顶部有 **蓝牙 / USB** 选择器。MOCPilot 会为这种集线器型号记住你的选择。
+像平常一样添加集线器（[添加并连接集线器](/docs/Application/Hubs/ConnectingHubs)），然后选择 **Lego® Large Hub**（SPIKE Legacy 固件选择 **LEGO® SPIKE™ Prime Hub**；SPIKE App 3 固件请参阅 [SPIKE App 3 固件](#spike-app-3)）。在电脑上，连接页面顶部有 **蓝牙 / USB** 选择器。MOCPilot 会为这种集线器型号记住你的选择。
 
 ### 通过蓝牙 {#bluetooth}
 
@@ -99,18 +99,29 @@ Robot Inventor 应用中的控制、运算符、变量、列表和我的模块�
 
 如果写入失败，状态行会说明原因，例如 **集线器空间不足** 或 **集线器没有响应**。请重试；如果一直失败，请重启集线器。
 
+## SPIKE App 3 固件 {#spike-app-3}
+
+SPIKE App 3 是当前 LEGO® Education SPIKE™ 应用安装的固件。MOCPilot 把它作为一种单独的集线器类型来支持：**LEGO® SPIKE™ Prime Hub (SPIKE App 3)**。它适用于 SPIKE Prime 集线器（45601），也适用于已由 SPIKE 应用装上此固件的 Robot Inventor 集线器（51515）。
+
+- **连接**：在所有设备上通过低功耗蓝牙连接，包括 iPhone 和 iPad。无需在蓝牙设置中配对集线器：打开集线器，然后在 MOCPilot 中点按**扫描**。此固件不能用 USB 线连接。
+- **实时运行插槽。** 此固件没有自己的实时运行模式，因此 MOCPilot 会把一个小的接收程序写入集线器的一个程序插槽（0–19）并启动它。添加集线器时，MOCPilot 会询问使用哪个插槽（建议使用 19）。该插槽中原有的内容会被清除。以后你可以在编辑器的[插槽卡片](#slot-card)中（**实时运行**）更改插槽：接收程序会移到新的插槽。
+- **下载**的工作方式与[在集线器上运行程序](#download)中所述相同：用箭头选择一个插槽（不能是实时运行插槽），然后点按**运行**；或者点按下载按钮，只写入程序而不启动它。程序会保留在集线器上。集线器启动已下载的程序大约需要 2 秒。把卡片切换回**实时运行**会再次启动接收程序。
+- **集线器按钮。** 集线器保持连接时，你可以用它自己的按钮启动其插槽中的程序。当你在**实时运行**模式下点按**运行**时，MOCPilot 会保持连接并重新接管集线器（再次启动接收程序）。中间按钮归固件使用：它会停止正在运行的程序。
+- **积木**：通用电机积木和电机功率、运动（电机对）、5×5 灯光点阵（图片、动画、文字、像素、方向）、蜂鸣和音符、音量、颜色、距离和力传感器、距离传感器灯光、集线器的左右按钮、手势、方向、倾斜、加速度、陀螺仪、电池和中间按钮灯光，以及除下面所列之外的其他 [Robot Inventor 积木](#blocks)。快速连接和集线器监视器的工作方式与 Robot Inventor 集线器相同。
+- **不可用**：此固件不支持 Robot Inventor 应用的机器人声音和其他声音文件、集线器之间的无线电、电机卡死检测以及重命名集线器。
+
 ## 固件 {#firmware}
 
 MOCPilot 使用集线器自带的 LEGO 固件，不会替换它：
 
 - **Robot Inventor 集线器**：MINDSTORMS Robot Inventor 应用的固件。最新版本是固件 1.5.6，集线器软件 3.2.36。
-- **SPIKE Prime 集线器**：**SPIKE Legacy** 固件（SPIKE 2 应用使用的固件）。不支持较新的 **SPIKE App 3** 固件：MOCPilot 发现这样的集线器时会提示。请用 LEGO® Education SPIKE™ Legacy 应用安装 SPIKE Legacy 固件，然后重新连接。
+- **SPIKE Prime 集线器**：当前 SPIKE 应用的 **SPIKE App 3** 固件（以 **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** 添加集线器，请参阅 [SPIKE App 3 固件](#spike-app-3)），或 SPIKE 2 应用较早的 **SPIKE Legacy** 固件（以 **LEGO® SPIKE™ Prime Hub** 添加，测试版）。装有 SPIKE App 3 固件的 Robot Inventor 集线器同样以 **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** 添加。
 
 集线器准备就绪时，它的灯光点阵上会显示一个程序插槽编号。
 
 ## 如果集线器无法启动 {#restore}
 
-如果集线器无法启动、一直不亮、不显示插槽编号，或者被刷成了 SPIKE App 3 固件，请先用官方应用恢复它：
+如果集线器无法启动、一直不亮或不显示插槽编号，请先用官方应用恢复它。同样的步骤也可以把集线器从 SPIKE App 3 固件恢复为 Robot Inventor 或 SPIKE Legacy 固件：
 
 1. 打开 MINDSTORMS Robot Inventor 应用（SPIKE Prime 集线器则打开 SPIKE Legacy 应用），并用 USB 线连接集线器。
 2. 开始更新集线器（**Update hub firmware**）。它会重新写入固件、集线器软件和机器人声音，大约需要 6 分钟。更新期间不要拔下集线器。

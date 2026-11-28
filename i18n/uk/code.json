@@ -493,6 +493,10 @@
     "message": "Beta. Прошивка SPIKE Legacy. Недоступно на iPhone та iPad",
     "description": "Shown in supported hubs table for SPIKE Prime Hub"
   },
+  "supportedDevices.spike3Hub.comment": {
+    "message": "Прошивка SPIKE App 3, також на хабі Robot Inventor. Bluetooth Low Energy, зокрема на iPhone та iPad",
+    "description": "Shown in supported hubs table for SPIKE Prime Hub with the SPIKE App 3 firmware"
+  },
   "supportedDevices.spikeEssentialHub.comment": {
     "message": "Beta",
     "description": "Shown in supported hubs table for SPIKE Essential Hub"

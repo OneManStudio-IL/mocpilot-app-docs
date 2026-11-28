@@ -1,7 +1,7 @@
 ---
 id: RobotInventorHub
 title: Hub MINDSTORMS Robot Inventor
-description: "Collega l'hub LEGO MINDSTORMS Robot Inventor (51515) o SPIKE Prime via Bluetooth o USB, usa i suoi blocchi e ripristina l'hub se smette di funzionare."
+description: "Collega l'hub LEGO MINDSTORMS Robot Inventor (51515) o SPIKE Prime via Bluetooth o USB, anche con il firmware SPIKE App 3, usa i suoi blocchi e ripristina l'hub se smette di funzionare."
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 L'hub del set LEGO® MINDSTORMS® Robot Inventor (51515) è il **LEGO® Technic™ Large Hub** (88016): sei porte A–F, una matrice di luci 5×5, un altoparlante, un giroscopio e un accelerometro. MOCPilot lo controlla con gli stessi blocchi dell'app Robot Inventor, più tutto ciò che aggiunge MOCPilot: la dashboard, il gamepad e gli altri hub del profilo.
 
-L'**hub SPIKE™ Prime** (45601) è lo stesso hardware con il firmware LEGO® Education. MOCPilot lo supporta con il firmware **SPIKE Legacy** (beta); vedi [Firmware](#firmware).
+L'**hub SPIKE™ Prime** (45601) è lo stesso hardware con il firmware LEGO® Education. MOCPilot supporta entrambi i firmware SPIKE: il firmware attuale **SPIKE App 3**, via Bluetooth Low Energy su tutti i dispositivi, iPhone e iPad compresi (vedi [Firmware SPIKE App 3](#spike-app-3)), e il vecchio firmware **SPIKE Legacy** (beta). Vedi [Firmware](#firmware).
 
 ## Cosa può fare {#features}
 
@@ -22,7 +22,7 @@ Un programma a blocchi può essere eseguito in due modi: in **streaming**, in cu
 
 ## Collegare l'hub {#connect}
 
-Aggiungi l'hub come al solito ([Aggiungere e collegare un hub](/docs/Application/Hubs/ConnectingHubs)) e scegli **Lego® Large Hub** (o **LEGO® SPIKE™ Prime Hub**). Su un computer la pagina di connessione ha in alto un selettore **Bluetooth / USB**. MOCPilot ricorda la tua scelta per questo modello di hub.
+Aggiungi l'hub come al solito ([Aggiungere e collegare un hub](/docs/Application/Hubs/ConnectingHubs)) e scegli **Lego® Large Hub** (o **LEGO® SPIKE™ Prime Hub** per il firmware SPIKE Legacy; per il firmware SPIKE App 3 vedi [Firmware SPIKE App 3](#spike-app-3)). Su un computer la pagina di connessione ha in alto un selettore **Bluetooth / USB**. MOCPilot ricorda la tua scelta per questo modello di hub.
 
 ### Via Bluetooth {#bluetooth}
 
@@ -99,18 +99,29 @@ Alcuni blocchi hanno bisogno dell'app e non possono girare sull'hub da solo: i b
 
 Se la scrittura non riesce, la riga di stato dice perché, per esempio **Spazio insufficiente sull’hub** o **L’hub non ha risposto**. Riprova, oppure riavvia l'hub se continua a non riuscire.
 
+## Firmware SPIKE App 3 {#spike-app-3}
+
+SPIKE App 3 è il firmware che installa l'attuale app LEGO® Education SPIKE™. MOCPilot lo supporta come tipo di hub separato, **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**: l'hub SPIKE Prime (45601) e anche l'hub Robot Inventor (51515), dopo che l'app SPIKE vi ha installato questo firmware.
+
+- **Connessione**: Bluetooth Low Energy su tutti i dispositivi, iPhone e iPad compresi. Non devi associare l'hub nelle impostazioni Bluetooth: accendilo e tocca **Scansiona** in MOCPilot. Questo firmware non si collega con un cavo USB.
+- **Slot dello streaming.** Il firmware non ha una modalità streaming propria, quindi MOCPilot scrive un piccolo programma ricevitore in uno degli slot programma dell'hub (0–19) e lo avvia. Quando aggiungi l'hub, MOCPilot chiede quale slot usare (propone il 19). Il contenuto di quello slot viene cancellato. Puoi cambiare lo slot più tardi nella [scheda dello slot](#slot-card) dell'editor (**Streaming**): il ricevitore si sposta nel nuovo slot.
+- Il **download** funziona come descritto in [Eseguire il programma sull'hub](#download): scegli uno slot con le frecce (non quello dello streaming) e tocca **Avvia**, oppure il pulsante di download per scrivere il programma senza avviarlo. Il programma resta sull'hub. L'hub impiega circa 2 secondi ad avviare un programma scaricato. Riportando la scheda su **Streaming** il ricevitore si riavvia.
+- **Pulsanti dell'hub.** Mentre l'hub è collegato, puoi avviare i programmi nei suoi slot con i suoi pulsanti. MOCPilot mantiene la connessione e riprende il controllo dell'hub (riavvia il ricevitore) quando tocchi **Avvia** in **Streaming**. Il pulsante centrale appartiene al firmware: ferma il programma in esecuzione.
+- **Blocchi**: i blocchi generali dei motori e la potenza del motore, il movimento (coppie di motori), la matrice di luci 5×5 (immagini, animazioni, testo, pixel, orientamento), bip e note, il volume, i sensori di colore e di distanza e il Force Sensor, le luci del sensore di distanza, i pulsanti sinistro e destro dell'hub, i gesti, l'orientamento, l'inclinazione, l'accelerazione, il giroscopio, la batteria e la luce del pulsante centrale, e gli altri [blocchi Robot Inventor](#blocks) tranne quelli indicati sotto. I Collegamenti rapidi e il monitor dell'hub funzionano come con l'hub Robot Inventor.
+- **Non disponibili** con questo firmware: i suoni robot e gli altri file audio dell'app Robot Inventor, la radio tra hub, il rilevamento del blocco dei motori e la rinomina dell'hub.
+
 ## Firmware {#firmware}
 
 MOCPilot funziona con il firmware LEGO dell'hub e non lo sostituisce:
 
 - **Hub Robot Inventor**: il firmware dell'app MINDSTORMS Robot Inventor. L'ultima versione è il firmware 1.5.6 con il software dell'hub 3.2.36.
-- **Hub SPIKE Prime**: il firmware **SPIKE Legacy** (quello dell'app SPIKE 2). Il firmware più recente **SPIKE App 3** non è supportato: MOCPilot lo segnala quando trova un hub di questo tipo. Installa il firmware SPIKE Legacy con l'app LEGO® Education SPIKE™ Legacy, poi connettiti di nuovo.
+- **Hub SPIKE Prime**: il firmware **SPIKE App 3** dell'attuale app SPIKE (aggiungi l'hub come **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, vedi [Firmware SPIKE App 3](#spike-app-3)) oppure il vecchio firmware **SPIKE Legacy** dell'app SPIKE 2 (aggiungilo come **LEGO® SPIKE™ Prime Hub**, beta). Anche un hub Robot Inventor con il firmware SPIKE App 3 si aggiunge come **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Quando l'hub è pronto, mostra un numero di slot programma sulla sua matrice di luci.
 
 ## Se l'hub non si avvia {#restore}
 
-Se l'hub non si avvia, resta spento, non mostra un numero di slot o è stato passato al firmware SPIKE App 3, ripristinalo prima con l'app ufficiale:
+Se l'hub non si avvia, resta spento o non mostra un numero di slot, ripristinalo prima con l'app ufficiale. Gli stessi passaggi riportano un hub dal firmware SPIKE App 3 al firmware Robot Inventor o SPIKE Legacy:
 
 1. Apri l'app MINDSTORMS Robot Inventor (l'app SPIKE Legacy per un hub SPIKE Prime) e collega l'hub con il cavo USB.
 2. Avvia l'aggiornamento dell'hub (**Update hub firmware**). Riscrive il firmware, il software dell'hub e i suoni robot e richiede circa 6 minuti. Non scollegare l'hub mentre è in corso.

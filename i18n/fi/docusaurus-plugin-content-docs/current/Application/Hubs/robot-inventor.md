@@ -1,7 +1,7 @@
 ---
 id: RobotInventorHub
 title: MINDSTORMS Robot Inventor -hubi
-description: "Yhdistä LEGO MINDSTORMS Robot Inventor (51515)- tai SPIKE Prime -hubi Bluetoothilla tai USB:llä, käytä sen lohkoja ja palauta hubi toimintaan, jos se lakkaa toimimasta."
+description: "Yhdistä LEGO MINDSTORMS Robot Inventor (51515)- tai SPIKE Prime -hubi Bluetoothilla tai USB:llä, myös SPIKE App 3 -laiteohjelmistolla, käytä sen lohkoja ja palauta hubi toimintaan, jos se lakkaa toimimasta."
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 LEGO® MINDSTORMS® Robot Inventor -sarjan (51515) hubi on **LEGO® Technic™ Large Hub** (88016): kuusi porttia A–F, 5×5-valomatriisi, kaiutin, gyroskooppi ja kiihtyvyysanturi. MOCPilot ohjaa sitä samoilla lohkoilla kuin Robot Inventor -sovellus, ja lisäksi käytössä on kaikki, mitä MOCPilot tuo mukanaan: kojelauta, peliohjain ja profiilin muut hubit.
 
-**SPIKE™ Prime -hubi** (45601) on samaa laitteistoa LEGO® Education -laiteohjelmistolla. MOCPilot tukee sitä **SPIKE Legacy** -laiteohjelmistolla (beta); katso [Laiteohjelmisto](#firmware).
+**SPIKE™ Prime -hubi** (45601) on samaa laitteistoa LEGO® Education -laiteohjelmistolla. MOCPilot tukee molempia SPIKE-laiteohjelmistoja: nykyistä **SPIKE App 3** -laiteohjelmistoa Bluetooth Low Energyn kautta kaikilla laitteilla, myös iPhonessa ja iPadissa (katso [SPIKE App 3 -laiteohjelmisto](#spike-app-3)), ja vanhempaa **SPIKE Legacy** -laiteohjelmistoa (beta). Katso [Laiteohjelmisto](#firmware).
 
 ## Mitä se osaa {#features}
 
@@ -22,7 +22,7 @@ Lohko-ohjelman voi suorittaa kahdella tavalla: **suoratoistona**, jolloin MOCPil
 
 ## Hubin yhdistäminen {#connect}
 
-Lisää hubi tavalliseen tapaan ([Hubin lisääminen ja yhdistäminen](/docs/Application/Hubs/ConnectingHubs)) ja valitse **Lego® Large Hub** (tai **LEGO® SPIKE™ Prime Hub**). Tietokoneella yhteyssivun yläosassa on valitsin **Bluetooth / USB**. MOCPilot muistaa valintasi tälle hubimallille.
+Lisää hubi tavalliseen tapaan ([Hubin lisääminen ja yhdistäminen](/docs/Application/Hubs/ConnectingHubs)) ja valitse **Lego® Large Hub** (tai **LEGO® SPIKE™ Prime Hub** SPIKE Legacy -laiteohjelmistolle; SPIKE App 3 -laiteohjelmistosta katso [SPIKE App 3 -laiteohjelmisto](#spike-app-3)). Tietokoneella yhteyssivun yläosassa on valitsin **Bluetooth / USB**. MOCPilot muistaa valintasi tälle hubimallille.
 
 ### Bluetoothilla {#bluetooth}
 
@@ -99,18 +99,29 @@ Jotkin lohkot tarvitsevat sovellusta eivätkä toimi hubissa yksinään: kojelau
 
 Jos kirjoittaminen epäonnistuu, tilarivi kertoo syyn, esimerkiksi **Hubissa ei ole tarpeeksi tilaa** tai **Hubi ei vastannut**. Yritä uudelleen tai käynnistä hubi uudelleen, jos virhe toistuu.
 
+## SPIKE App 3 -laiteohjelmisto {#spike-app-3}
+
+SPIKE App 3 on laiteohjelmisto, jonka nykyinen LEGO® Education SPIKE™ -sovellus asentaa. MOCPilot tukee sitä erillisenä hubityyppinä, **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**: SPIKE Prime -hubia (45601) ja myös Robot Inventor -hubia (51515), kun SPIKE-sovellus on asentanut siihen tämän laiteohjelmiston.
+
+- **Yhteys**: Bluetooth Low Energy kaikilla laitteilla, myös iPhonessa ja iPadissa. Hubista ei muodosteta laiteparia Bluetooth-asetuksissa: kytke hubi päälle ja napauta MOCPilotissa **Skannaa**. Tällä laiteohjelmistolla hubia ei voi yhdistää USB-kaapelilla.
+- **Suoratoistopaikka.** Laiteohjelmistossa ei ole omaa suoratoistotilaa, joten MOCPilot kirjoittaa pienen vastaanotinohjelman johonkin hubin ohjelmapaikoista (0–19) ja käynnistää sen. Kun lisäät hubin, MOCPilot kysyy, mitä paikkaa käytetään (se ehdottaa paikkaa 19). Paikassa ollut sisältö poistetaan. Voit vaihtaa paikan myöhemmin editorin [paikkakortissa](#slot-card) (**Suoratoisto**): vastaanotin siirtyy uuteen paikkaan.
+- **Lataus** toimii kuten kohdassa [Ohjelman suorittaminen hubissa](#download) kuvataan: valitse paikka nuolilla (ei suoratoistopaikkaa) ja napauta **Suorita** tai latauspainiketta, joka kirjoittaa ohjelman käynnistämättä sitä. Ohjelma jää hubiin. Hubi tarvitsee noin 2 sekuntia ladatun ohjelman käynnistämiseen. Kun vaihdat kortin takaisin tilaan **Suoratoisto**, vastaanotin käynnistyy uudelleen.
+- **Hubin painikkeet.** Kun hubi on yhdistettynä, voit käynnistää sen paikoissa olevat ohjelmat sen omilla painikkeilla. MOCPilot pitää yhteyden ja ottaa hubin takaisin hallintaansa (käynnistää vastaanottimen uudelleen), kun napautat **Suorita** tilassa **Suoratoisto**. Keskipainike kuuluu laiteohjelmistolle: se pysäyttää käynnissä olevan ohjelman.
+- **Lohkot**: yleiset moottorilohkot ja moottorin teho, liike (moottoriparit), 5×5-valomatriisi (kuvat, animaatiot, teksti, pikselit, suunta), piippaukset ja nuotit, äänenvoimakkuus, väri-, etäisyys- ja voima-anturit, etäisyysanturin valot, hubin vasen ja oikea painike, eleet, suunta, kallistus, kiihtyvyys, gyroskooppi, akku ja keskipainikkeen valo sekä muut [Robot Inventor -lohkot](#blocks) alla lueteltuja lukuun ottamatta. Pikalinkit ja hubin seuranta toimivat kuten Robot Inventor -hubin kanssa.
+- **Ei käytettävissä** tällä laiteohjelmistolla: Robot Inventor -sovelluksen robottiäänet ja muut äänitiedostot, hubien välinen radio, moottorin jumiutumisen tunnistus ja hubin nimeäminen uudelleen.
+
 ## Laiteohjelmisto {#firmware}
 
 MOCPilot toimii hubin oman LEGO-laiteohjelmiston kanssa eikä korvaa sitä:
 
 - **Robot Inventor -hubi**: MINDSTORMS Robot Inventor -sovelluksen laiteohjelmisto. Viimeisin versio on laiteohjelmisto 1.5.6 ja hubiohjelmisto 3.2.36.
-- **SPIKE Prime -hubi**: **SPIKE Legacy** -laiteohjelmisto (SPIKE 2 -sovelluksen laiteohjelmisto). Uudempaa **SPIKE App 3** -laiteohjelmistoa ei tueta: MOCPilot ilmoittaa siitä, kun se löytää tällaisen hubin. Asenna SPIKE Legacy -laiteohjelmisto LEGO® Education SPIKE™ Legacy -sovelluksella ja yhdistä sitten uudelleen.
+- **SPIKE Prime -hubi**: nykyisen SPIKE-sovelluksen **SPIKE App 3** -laiteohjelmisto (lisää hubi nimellä **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, katso [SPIKE App 3 -laiteohjelmisto](#spike-app-3)) tai SPIKE 2 -sovelluksen vanhempi **SPIKE Legacy** -laiteohjelmisto (lisää se nimellä **LEGO® SPIKE™ Prime Hub**, beta). Robot Inventor -hubi, jossa on SPIKE App 3 -laiteohjelmisto, lisätään myös nimellä **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Kun hubi on valmis, se näyttää ohjelmapaikan numeron valomatriisissaan.
 
 ## Jos hubi ei käynnisty {#restore}
 
-Jos hubi ei käynnisty, pysyy pimeänä, ei näytä paikan numeroa tai siihen on vaihdettu SPIKE App 3 -laiteohjelmisto, palauta se ensin virallisella sovelluksella:
+Jos hubi ei käynnisty, pysyy pimeänä tai ei näytä paikan numeroa, palauta se ensin virallisella sovelluksella. Samoilla vaiheilla saat hubin SPIKE App 3 -laiteohjelmistosta takaisin Robot Inventor- tai SPIKE Legacy -laiteohjelmistoon:
 
 1. Avaa MINDSTORMS Robot Inventor -sovellus (SPIKE Prime -hubille SPIKE Legacy -sovellus) ja yhdistä hubi USB-kaapelilla.
 2. Käynnistä hubin päivitys (**Update hub firmware**). Se kirjoittaa uudelleen laiteohjelmiston, hubiohjelmiston ja robottiäänet ja kestää noin 6 minuuttia. Älä irrota hubia sen aikana.

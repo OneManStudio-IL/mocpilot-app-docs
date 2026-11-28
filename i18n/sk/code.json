@@ -493,6 +493,10 @@
     "message": "Beta. Firmvér SPIKE Legacy. Nie je dostupné na iPhone a iPade",
     "description": "Shown in supported hubs table for SPIKE Prime Hub"
   },
+  "supportedDevices.spike3Hub.comment": {
+    "message": "Firmvér SPIKE App 3, aj na hube Robot Inventor. Bluetooth Low Energy, aj na iPhone a iPade",
+    "description": "Shown in supported hubs table for SPIKE Prime Hub with the SPIKE App 3 firmware"
+  },
   "supportedDevices.spikeEssentialHub.comment": {
     "message": "Beta",
     "description": "Shown in supported hubs table for SPIKE Essential Hub"

@@ -1,7 +1,7 @@
 ---
 id: RobotInventorHub
 title: MINDSTORMS Robot Inventor-huben
-description: "Koble til huben i LEGO MINDSTORMS Robot Inventor (51515) eller SPIKE Prime via Bluetooth eller USB, bruk blokkene og få huben til å virke igjen hvis den slutter å fungere."
+description: "Koble til huben i LEGO MINDSTORMS Robot Inventor (51515) eller SPIKE Prime via Bluetooth eller USB, også med fastvaren SPIKE App 3, bruk blokkene og få huben til å virke igjen hvis den slutter å fungere."
 ---
 
 import Screenshot from '@site/src/components/Screenshot';
@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Huben i LEGO® MINDSTORMS® Robot Inventor-settet (51515) er **LEGO® Technic™ Large Hub** (88016): seks porter A–F, en 5×5-lysmatrise, en høyttaler, et gyroskop og et akselerometer. MOCPilot styrer den med de samme blokkene som Robot Inventor-appen, pluss alt MOCPilot legger til: dashboardet, spillkontrolleren og de andre hubbene i profilen.
 
-**SPIKE™ Prime-huben** (45601) er samme maskinvare med LEGO® Education-fastvare. MOCPilot støtter den med fastvaren **SPIKE Legacy** (beta); se [Fastvare](#firmware).
+**SPIKE™ Prime-huben** (45601) er samme maskinvare med LEGO® Education-fastvare. MOCPilot støtter begge SPIKE-fastvarene: den nåværende fastvaren **SPIKE App 3**, via Bluetooth Low Energy på alle enheter, også iPhone og iPad (se [SPIKE App 3-fastvare](#spike-app-3)), og den eldre fastvaren **SPIKE Legacy** (beta). Se [Fastvare](#firmware).
 
 ## Hva den kan gjøre {#features}
 
@@ -22,7 +22,7 @@ Et blokkprogram kan kjøres på to måter: **strømming**, der MOCPilot kjører 
 
 ## Koble til huben {#connect}
 
-Legg til huben som vanlig ([Legg til og koble til en hub](/docs/Application/Hubs/ConnectingHubs)) og velg **Lego® Large Hub** (eller **LEGO® SPIKE™ Prime Hub**). På en datamaskin har tilkoblingssiden en **Bluetooth / USB**-velger øverst. MOCPilot husker valget ditt for denne hubmodellen.
+Legg til huben som vanlig ([Legg til og koble til en hub](/docs/Application/Hubs/ConnectingHubs)) og velg **Lego® Large Hub** (eller **LEGO® SPIKE™ Prime Hub** for fastvaren SPIKE Legacy; for fastvaren SPIKE App 3, se [SPIKE App 3-fastvare](#spike-app-3)). På en datamaskin har tilkoblingssiden en **Bluetooth / USB**-velger øverst. MOCPilot husker valget ditt for denne hubmodellen.
 
 ### Via Bluetooth {#bluetooth}
 
@@ -99,18 +99,29 @@ Noen blokker trenger appen og kan ikke kjøre på huben alene: dashboard- og spi
 
 Hvis skrivingen mislykkes, viser statuslinjen hvorfor, for eksempel **Ikke nok plass på huben** eller **Huben svarte ikke**. Prøv igjen, eller start huben på nytt hvis det fortsetter å mislykkes.
 
+## SPIKE App 3-fastvare {#spike-app-3}
+
+SPIKE App 3 er fastvaren som den nåværende LEGO® Education SPIKE™-appen installerer. MOCPilot støtter den som en egen hubtype, **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**: SPIKE Prime-huben (45601), og også Robot Inventor-huben (51515) når SPIKE-appen har lagt denne fastvaren på den.
+
+- **Tilkobling**: Bluetooth Low Energy på alle enheter, også iPhone og iPad. Du parer ikke huben i Bluetooth-innstillingene: slå den på og trykk på **Skann** i MOCPilot. Denne fastvaren kobler ikke til med en USB-kabel.
+- **Strømmeplass.** Fastvaren har ingen egen strømmemodus, så MOCPilot skriver et lite mottakerprogram til en av programplassene på huben (0–19) og starter det. Når du legger til huben, spør MOCPilot hvilken plass som skal brukes (den foreslår 19). Det som lå på den plassen, blir slettet. Du kan bytte plass senere i [plasskortet](#slot-card) i editoren (**Strømming**): mottakeren flytter til den nye plassen.
+- **Nedlasting** fungerer som beskrevet i [Kjøre programmet på huben](#download): velg en plass med pilene (ikke strømmeplassen) og trykk på **Kjør**, eller på nedlastingsknappen for å skrive programmet uten å starte det. Programmet blir liggende på huben. Huben trenger omtrent 2 sekunder på å starte et nedlastet program. Når du setter kortet tilbake til **Strømming**, starter mottakeren igjen.
+- **Hubknapper.** Mens huben er tilkoblet, kan du starte programmene på plassene med hubens egne knapper. MOCPilot holder på tilkoblingen og tar huben tilbake (starter mottakeren igjen) når du trykker på **Kjør** i **Strømming**. Midtknappen tilhører fastvaren: den stopper programmet som kjører.
+- **Blokker**: de generelle motorblokkene og motorkraft, bevegelse (motorpar), 5×5-lysmatrisen (bilder, animasjoner, tekst, piksler, orientering), pip og noter, volum, farge-, avstands- og kraftsensoren, lysene på avstandssensoren, hubens venstre- og høyreknapp, gester, orientering, helling, akselerasjon, gyroskopet, batteriet og lyset i midtknappen, og de andre [Robot Inventor-blokkene](#blocks) unntatt de nedenfor. Hurtigkoblinger og hubmonitoren fungerer som med Robot Inventor-huben.
+- **Ikke tilgjengelig** med denne fastvaren: robotlydene og de andre lydfilene fra Robot Inventor-appen, radio mellom hubber, stall-deteksjon for motorer og å gi huben nytt navn.
+
 ## Fastvare {#firmware}
 
 MOCPilot fungerer med hubens egen LEGO-fastvare og erstatter den ikke:
 
 - **Robot Inventor-huben**: fastvaren fra MINDSTORMS Robot Inventor-appen. Siste versjon er fastvare 1.5.6 med hubprogramvare 3.2.36.
-- **SPIKE Prime-huben**: fastvaren **SPIKE Legacy** (den fra SPIKE 2-appen). Den nyere fastvaren **SPIKE App 3** støttes ikke: MOCPilot sier fra når den finner en slik hub. Installer SPIKE Legacy-fastvaren med appen LEGO® Education SPIKE™ Legacy og koble til på nytt.
+- **SPIKE Prime-huben**: fastvaren **SPIKE App 3** fra den nåværende SPIKE-appen (legg til huben som **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, se [SPIKE App 3-fastvare](#spike-app-3)) eller den eldre fastvaren **SPIKE Legacy** fra SPIKE 2-appen (legg den til som **LEGO® SPIKE™ Prime Hub**, beta). En Robot Inventor-hub med fastvaren SPIKE App 3 legges også til som **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Når huben er klar, viser den et programplassnummer på lysmatrisen.
 
 ## Hvis huben ikke starter {#restore}
 
-Hvis huben ikke starter, forblir mørk, ikke viser noe plassnummer eller er byttet til fastvaren SPIKE App 3, gjenoppretter du den først med den offisielle appen:
+Hvis huben ikke starter, forblir mørk eller ikke viser noe plassnummer, gjenoppretter du den først med den offisielle appen. De samme trinnene fører en hub fra fastvaren SPIKE App 3 tilbake til Robot Inventor- eller SPIKE Legacy-fastvaren:
 
 1. Åpne MINDSTORMS Robot Inventor-appen (SPIKE Legacy-appen for en SPIKE Prime-hub) og koble til huben med USB-kabelen.
 2. Start huboppdateringen (**Update hub firmware**). Den skriver fastvaren, hubprogramvaren og robotlydene på nytt og tar omtrent 6 minutter. Ikke koble fra huben mens den pågår.

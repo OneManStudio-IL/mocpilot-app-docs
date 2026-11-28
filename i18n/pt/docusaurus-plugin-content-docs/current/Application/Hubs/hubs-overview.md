@@ -32,6 +32,7 @@ O **hub** é o bloco Bluetooth do seu modelo: motores, luzes e sensores são con
 | LEGO® WeDo 2.0 Smart Hub | 2 portas |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 portas, matriz de luzes, alto-falante, giroscópio; Bluetooth ou USB; não disponível no iPhone e no iPad |
 | LEGO® SPIKE™ Prime Hub (45601) | beta; o mesmo hub do Robot Inventor com o firmware SPIKE Legacy; Bluetooth ou USB; não disponível no iPhone e no iPad |
+| LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | o hub SPIKE Prime ou Robot Inventor com o firmware SPIKE App 3; Bluetooth Low Energy, também no iPhone e no iPad; [streaming e transferência](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 portas, modos de potência |
 | BuWizz 3.0 Pro | 6 portas, LEDs de cor nas portas |
 | SBrick, SBrick Plus | 4 portas, controle de velocidade, sem controle de posição |

@@ -18,7 +18,7 @@ Att tänka på:
 
 - En profil har 5 hubbplatser: 2 är gratis, och 3 till får du genom att köpa extra hubbplatser eller med [MocPilot Pro](/docs/Application/Account/Pro).
 - **Mould King**-hubbar tar bara emot kommandon (inga sensorer, ingen återkoppling). Bara en typ av Mould King kan användas i en profil: upp till 3 Mould King 4.0-hubbar eller 1 Mould King 6.0.
-- **Robot Inventor**-hubben (LEGO® Large Hub) och **SPIKE Prime**-hubben (beta, SPIKE Legacy-firmware) använder klassisk Bluetooth och är inte tillgängliga på iPhone och iPad. På Windows och Mac kan de också anslutas med en USB-kabel. Se [MINDSTORMS Robot Inventor-hubben](/docs/Application/Hubs/RobotInventorHub).
+- **Robot Inventor**-hubben (LEGO® Large Hub) och **SPIKE Prime**-hubben med SPIKE Legacy-firmware (beta) använder klassisk Bluetooth och är inte tillgängliga på iPhone och iPad. På Windows och Mac kan de också anslutas med en USB-kabel. En SPIKE Prime- eller Robot Inventor-hubb med **SPIKE App 3**-firmware ansluts via Bluetooth Low Energy på alla enheter, även iPhone och iPad. Se [MINDSTORMS Robot Inventor-hubben](/docs/Application/Hubs/RobotInventorHub).
 - SPIKE Prime-hubben med SPIKE Legacy-firmware är märkt med **Beta** i appen: stödet för den är nytt och har ännu inte kontrollerats på alla hubbar.
 - Firmwareuppdatering och återställning finns för Technic Hub, Technic Move Hub, BOOST Move Hub och City Hub. Se [Uppdatera firmware](/docs/Application/Hubs/FirmwareUpdating).
 - Vad varje hubb kan göra utöver motorer och lampor beskrivs i [Hubbspecifika funktioner](/docs/Application/Hubs/HubFunctions).

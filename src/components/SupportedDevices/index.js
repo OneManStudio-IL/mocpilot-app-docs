@@ -74,6 +74,17 @@ const devices = [
     }),
   },
   {
+    name: 'LEGO® SPIKE™ Prime Hub (SPIKE App 3)',
+    partNumber: '45601',
+    imgSrc: 'img/devices/spike_hub_p.webp',
+    alt: 'SPIKE Prime Hub (SPIKE App 3)',
+    comment: translate({
+      id: 'supportedDevices.spike3Hub.comment',
+      message: 'SPIKE App 3 firmware, also on a Robot Inventor hub. Bluetooth Low Energy, iPhone and iPad too',
+      description: 'Shown in supported hubs table for SPIKE Prime Hub with the SPIKE App 3 firmware',
+    }),
+  },
+  {
     name: 'BuWizz® 2.0 Hub',
     partNumber: '',
     imgSrc: 'img/devices/buwizz2_hub_p.webp',

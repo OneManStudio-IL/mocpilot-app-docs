@@ -32,6 +32,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 | LEGO® WeDo 2.0 Smart Hub | 2 porty |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 portov, svetelná matica, reproduktor, gyroskop; Bluetooth alebo USB; nie na iPhone a iPade |
 | LEGO® SPIKE™ Prime Hub (45601) | beta; rovnaký hub ako Robot Inventor s firmvérom SPIKE Legacy; Bluetooth alebo USB; nie na iPhone a iPade |
+| LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | hub SPIKE Prime alebo Robot Inventor s firmvérom SPIKE App 3; Bluetooth Low Energy, aj na iPhone a iPade; [streamovanie a nahratie](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 porty, výkonové režimy |
 | BuWizz 3.0 Pro | 6 portov, farebné LED portov |
 | SBrick, SBrick Plus | 4 porty, riadenie rýchlosti, bez riadenia polohy |
