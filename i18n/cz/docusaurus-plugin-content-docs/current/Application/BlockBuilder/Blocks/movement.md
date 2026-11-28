@@ -12,7 +12,7 @@ Bloky pohybu řídí robota se dvěma koly, z nichž každé pohání vlastní m
 
 ## Jak pohyb funguje {#how-movement-works}
 
-- **Pohybové motory.** Ve výchozím stavu je levé kolo na portu **A** a pravé na portu **B**. Jiné porty vyberete blokem [nastavit pohybové motory na](#block_ri_move_set_pair). Na robotovi jsou oba motory otočené proti sobě, proto MOCPilot točí pravým opačně: kladná rychlost robota vždy veze vpřed.
+- **Pohybové motory.** Ve výchozím stavu je levé kolo na portu **A** a pravé na portu **B**. Jiné porty vyberete blokem [nastavit pohybové motory na](#block_ri_move_set_pair). Na robotovi jsou oba motory otočené proti sobě, proto MOCPilot točí pravým opačně: kladná rychlost robota vždy veze vpřed. Na hubu SPIKE Prime s firmwarem SPIKE Legacy musí být oba motory stejného typu.
 - **Rychlost pohybu.** Bloky bez vlastní rychlosti používají rychlost pohybu: **50 %**, dokud ji nezmění blok [nastavit rychlost pohybu na](#block_ri_move_set_speed).
 - **Zatáčení** je číslo od −100 do 100. **0** jede rovně. Kladné hodnoty zatáčejí doprava, záporné doleva: vnitřní kolo zpomalí, a to tím víc, čím blíž je zatáčení k ±100 (při 50 se točí poloviční rychlostí). Při **100** nebo **−100** se kola točí opačně a robot se otáčí na místě.
 - **Jednotky.** Vzdálenost může být v `cm`, `palce`, `otáčky` nebo `stupně` motorů a mnoho bloků přijímá i `sekundy`. Centimetry a palce se počítají z dráhy na jednu otáčku motoru: ve výchozím stavu **17,5 cm** (kolo Robot Inventor), mění se blokem [nastavit 1 otáčku motoru na](#block_ri_move_set_distance). Záporná vzdálenost veze robota opačně.

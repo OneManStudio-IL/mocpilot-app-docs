@@ -343,7 +343,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ### Радіозв’язок між хабами {#robot-inventor-radio}
 
-Хаби Robot Inventor можуть надсилати один одному короткі сигнали по радіо, без участі MOCPilot. Сигнал має назву й значення.
+Хаби Robot Inventor можуть надсилати один одному короткі сигнали по радіо, без участі MOCPilot. Сигнал має назву й значення. Радіо є лише в прошивці Robot Inventor: у хаба SPIKE Prime (прошивки SPIKE Legacy і SPIKE App 3) його немає.
 
 #### `надіслати сигнал хаба … з …` (Гуру) {#block_ri_radio_transmit}
 

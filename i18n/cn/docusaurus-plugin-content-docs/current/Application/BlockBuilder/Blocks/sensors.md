@@ -413,7 +413,7 @@ WeDo 2.0 运动传感器测得的距离满足条件时返回 `true`。
 
 ### 集线器之间的无线电 {#robot-inventor-radio}
 
-Robot Inventor 集线器之间可以通过无线方式互相发送简短的信号，中间不需要 MOCPilot。信号有一个名称和一个数值。
+Robot Inventor 集线器之间可以通过无线方式互相发送简短的信号，中间不需要 MOCPilot。信号有一个名称和一个数值。只有 Robot Inventor 固件有无线电：SPIKE Prime 集线器（SPIKE Legacy 和 SPIKE App 3 固件）没有。
 
 #### `集线器发送信号 … 与 …`（大师） {#block_ri_radio_transmit}
 

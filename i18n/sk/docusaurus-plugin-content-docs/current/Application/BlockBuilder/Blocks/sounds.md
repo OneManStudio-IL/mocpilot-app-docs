@@ -96,11 +96,15 @@ Spustí pípanie zadanej noty a hneď pokračuje ďalej. Pípanie znie, kým nep
 
 Prehrá jeden zo zvukov robota uložených v hube (Affirmative, Laser, Hello, Tadaa a ďalších 80) a čaká, kým neskončí. Zvuky sú súčasťou softvéru hubu; ak hub mlčí, pozrite [Keď sa hub nespustí](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Huby: iba firmvér Robot Inventor. Hub SPIKE Prime (firmvér SPIKE Legacy aj SPIKE App 3) nemá zvuky robota.
+
 ### `spustiť zvuk …` (Začiatočník) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Spustí zvuk robota v hube a hneď pokračuje ďalej.
+
+- Huby: iba firmvér Robot Inventor, ako **prehrať zvuk … až do konca**.
 
 ### `zastaviť všetky zvuky` (hub) (Začiatočník) {#block_ri_sound_stop}
 

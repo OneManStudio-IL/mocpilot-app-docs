@@ -343,7 +343,7 @@ WeDo 2.0 傾きセンサーのデータとして、傾き角度または傾い�
 
 ### ハブ間の無線通信 {#robot-inventor-radio}
 
-Robot Inventor のハブどうしは、MOCPilot を介さずに無線で短い信号を送り合えます。信号には名前と値があります。
+Robot Inventor のハブどうしは、MOCPilot を介さずに無線で短い信号を送り合えます。信号には名前と値があります。無線通信があるのは Robot Inventor のファームウェアだけです。SPIKE Prime のハブ（SPIKE Legacy と SPIKE App 3 のファームウェア）にはありません。
 
 #### `ハブの信号を送信 … と …` (達人) {#block_ri_radio_transmit}
 

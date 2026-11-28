@@ -31,7 +31,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 | LEGO® Remote Control (88010) | 它的按钮可作为输入 |
 | LEGO® WeDo 2.0 Smart Hub | 2 个端口 |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 个端口，灯光点阵，扬声器，陀螺仪；蓝牙或 USB；不支持 iPhone 和 iPad |
-| LEGO® SPIKE™ Prime Hub (45601) | 测试版；与 Robot Inventor 相同的集线器，搭载 SPIKE Legacy 固件；蓝牙或 USB；不支持 iPhone 和 iPad |
+| LEGO® SPIKE™ Prime Hub (45601) | 与 Robot Inventor 相同的集线器，搭载 SPIKE Legacy 固件；蓝牙或 USB；不支持 iPhone 和 iPad |
 | LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | 装有 SPIKE App 3 固件的 SPIKE Prime 或 Robot Inventor 集线器；低功耗蓝牙，也支持 iPhone 和 iPad；[实时运行和下载](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 个端口，功率模式 |
 | BuWizz 3.0 Pro | 6 个端口，端口彩色 LED |

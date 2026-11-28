@@ -12,7 +12,7 @@ Rörelseblock kör en robot med två hjul, som vart och ett drivs av en egen mot
 
 ## Så fungerar rörelse {#how-movement-works}
 
-- **Rörelsemotorer.** Som standard sitter det vänstra hjulet på port **A** och det högra på port **B**. Använd [ställ in rörelsemotorer på](#block_ri_move_set_pair) för att välja andra portar. På en robot är de två motorerna vända mot varandra, så MOCPilot vrider den högra åt andra hållet: en positiv hastighet kör alltid roboten framåt.
+- **Rörelsemotorer.** Som standard sitter det vänstra hjulet på port **A** och det högra på port **B**. Använd [ställ in rörelsemotorer på](#block_ri_move_set_pair) för att välja andra portar. På en robot är de två motorerna vända mot varandra, så MOCPilot vrider den högra åt andra hållet: en positiv hastighet kör alltid roboten framåt. På en SPIKE Prime-hubb med SPIKE Legacy-firmware måste båda motorerna vara av samma typ.
 - **Rörelsehastighet.** Block utan egen hastighet använder rörelsehastigheten: **50 %** tills [ställ in rörelsehastighet till](#block_ri_move_set_speed) ändrar den.
 - **Styrning** är ett tal från −100 till 100. **0** kör rakt fram. Positiva värden svänger åt höger, negativa åt vänster: det inre hjulet saktar in, mer ju närmare ±100 styrningen kommer (vid 50 går det med halv hastighet). Vid **100** eller **−100** snurrar hjulen åt motsatta håll och roboten snurrar på stället.
 - **Enheter.** Sträckor kan anges i `cm`, `tum`, `rotationer` eller `grader` av motorerna, och många block tar också `sekunder`. Centimeter och tum använder sträckan per motorvarv: **17,5 cm** som standard (Robot Inventor-hjulet), som ändras med [ställ in 1 motorvarv till](#block_ri_move_set_distance). En negativ sträcka kör åt andra hållet.

@@ -343,7 +343,7 @@ Liefert die Beschleunigung des Hubs entlang der Achse `x`, `y` oder `z`, so wie 
 
 ### Funk zwischen Hubs {#robot-inventor-radio}
 
-Robot-Inventor-Hubs können einander kurze Signale per Funk senden, ohne MOCPilot dazwischen. Ein Signal hat einen Namen und einen Wert.
+Robot-Inventor-Hubs können einander kurze Signale per Funk senden, ohne MOCPilot dazwischen. Ein Signal hat einen Namen und einen Wert. Funk hat nur die Firmware von Robot Inventor: Der SPIKE-Prime-Hub (Firmware SPIKE Legacy und SPIKE App 3) hat ihn nicht.
 
 #### `Hub-Signal senden … mit …` (Guru) {#block_ri_radio_transmit}
 

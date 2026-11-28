@@ -96,11 +96,15 @@ Startar ett pip med angiven ton och går direkt vidare. Pipet hörs tills **stop
 
 Spelar ett av robotljuden som finns lagrade på hubben (Affirmative, Laser, Hello, Tadaa och 80 till) och väntar tills det tar slut. Ljuden följer med hubbprogramvaran; om hubben är tyst, se [Om hubben inte startar](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubbar: bara Robot Inventor-firmwaren. SPIKE Prime-hubben (SPIKE Legacy- och SPIKE App 3-firmware) har inga robotljud.
+
 ### `starta ljud …` (Nybörjare) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Startar ett av hubbens robotljud och går direkt vidare.
+
+- Hubbar: bara Robot Inventor-firmwaren, som **spela ljud … tills klart**.
 
 ### `stoppa alla ljud` (hubb) (Nybörjare) {#block_ri_sound_stop}
 

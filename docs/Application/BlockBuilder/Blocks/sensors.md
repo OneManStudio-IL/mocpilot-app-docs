@@ -343,7 +343,7 @@ Returns the hub's acceleration along the `x`, `y` or `z` axis, as the hub report
 
 ### Hub-to-hub radio {#robot-inventor-radio}
 
-Robot Inventor hubs can send short signals to each other over the air, without MOCPilot in between. A signal has a name and a value.
+Robot Inventor hubs can send short signals to each other over the air, without MOCPilot in between. A signal has a name and a value. Only the Robot Inventor firmware has the radio: the SPIKE Prime hub (SPIKE Legacy and SPIKE App 3 firmware) doesn't.
 
 #### `hub transmit signal … with …` (Guru) {#block_ri_radio_transmit}
 

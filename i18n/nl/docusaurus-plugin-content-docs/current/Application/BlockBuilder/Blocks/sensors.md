@@ -343,7 +343,7 @@ Geeft de versnelling van de hub langs de as `x`, `y` of `z` terug, zoals de hub 
 
 ### Radio tussen hubs {#robot-inventor-radio}
 
-Robot Inventor-hubs kunnen elkaar via de radio korte signalen sturen, zonder MOCPilot ertussen. Een signaal heeft een naam en een waarde.
+Robot Inventor-hubs kunnen elkaar via de radio korte signalen sturen, zonder MOCPilot ertussen. Een signaal heeft een naam en een waarde. Alleen de firmware van Robot Inventor heeft de radio: de SPIKE Prime-hub (firmware SPIKE Legacy en SPIKE App 3) niet.
 
 #### `verzend hubsignaal … met …` (Guru) {#block_ri_radio_transmit}
 

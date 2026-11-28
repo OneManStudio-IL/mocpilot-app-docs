@@ -343,7 +343,7 @@ Restituisce l'accelerazione dell'hub lungo l'asse `x`, `y` o `z`, così come la 
 
 ### Radio tra hub {#robot-inventor-radio}
 
-Gli hub Robot Inventor possono inviarsi brevi segnali via radio, senza passare da MOCPilot. Un segnale ha un nome e un valore.
+Gli hub Robot Inventor possono inviarsi brevi segnali via radio, senza passare da MOCPilot. Un segnale ha un nome e un valore. Solo il firmware Robot Inventor ha la radio: l'hub SPIKE Prime (firmware SPIKE Legacy e SPIKE App 3) non ce l'ha.
 
 #### `trasmetti segnale hub … con …` (Guru) {#block_ri_radio_transmit}
 

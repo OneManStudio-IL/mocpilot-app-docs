@@ -12,7 +12,7 @@ Liikelohkot ajavat robottia, jossa on kaksi pyörää ja kummallakin oma moottor
 
 ## Miten liike toimii {#how-movement-works}
 
-- **Liikemoottorit.** Oletuksena vasen pyörä on portissa **A** ja oikea portissa **B**. Valitse muut portit lohkolla [aseta liikemoottorit](#block_ri_move_set_pair). Robotissa moottorit ovat vastakkain, joten MOCPilot pyörittää oikeaa toiseen suuntaan: positiivinen nopeus ajaa robottia aina eteenpäin.
+- **Liikemoottorit.** Oletuksena vasen pyörä on portissa **A** ja oikea portissa **B**. Valitse muut portit lohkolla [aseta liikemoottorit](#block_ri_move_set_pair). Robotissa moottorit ovat vastakkain, joten MOCPilot pyörittää oikeaa toiseen suuntaan: positiivinen nopeus ajaa robottia aina eteenpäin. SPIKE Prime -hubissa, jossa on SPIKE Legacy -laiteohjelmisto, molempien moottorien on oltava samaa tyyppiä.
 - **Liikenopeus.** Lohkot, joilla ei ole omaa nopeutta, käyttävät liikenopeutta: **50 %**, kunnes [aseta liikenopeus](#block_ri_move_set_speed) muuttaa sen.
 - **Ohjaus** on luku väliltä −100–100. **0** ajaa suoraan. Positiiviset arvot kääntävät oikealle, negatiiviset vasemmalle: sisempi pyörä hidastaa sitä enemmän, mitä lähempänä ±100 ohjaus on (arvolla 50 se pyörii puolella nopeudella). Arvolla **100** tai **−100** pyörät pyörivät vastakkaisiin suuntiin ja robotti pyörii paikallaan.
 - **Yksiköt.** Matkat voi antaa yksikössä `cm`, `tuumaa`, `kierrokset` tai moottorien `astetta`, ja monet lohkot hyväksyvät myös yksikön `sekunnit`. Senttimetrit ja tuumat lasketaan matkasta moottorin kierrosta kohden: oletuksena **17,5 cm** (Robot Inventorin pyörä), ja sen voi muuttaa lohkolla [aseta 1 moottorin kierros](#block_ri_move_set_distance). Negatiivinen matka ajaa toiseen suuntaan.

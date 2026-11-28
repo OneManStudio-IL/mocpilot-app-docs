@@ -413,7 +413,7 @@ Vrací zrychlení hubu podél osy `x`, `y` nebo `z` tak, jak ho hub hlásí.
 
 ### Rádio mezi huby {#robot-inventor-radio}
 
-Huby Robot Inventor si mohou bezdrátově posílat krátké signály, bez MOCPilotu jako prostředníka. Signál má název a hodnotu.
+Huby Robot Inventor si mohou bezdrátově posílat krátké signály, bez MOCPilotu jako prostředníka. Signál má název a hodnotu. Rádio má jen firmware Robot Inventor: hub SPIKE Prime (firmware SPIKE Legacy a SPIKE App 3) ho nemá.
 
 #### `vyslat signál hubu … s …` (Guru) {#block_ri_radio_transmit}
 

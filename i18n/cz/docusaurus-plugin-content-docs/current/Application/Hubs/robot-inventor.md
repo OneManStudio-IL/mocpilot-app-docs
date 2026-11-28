@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Hub sady LEGO® MINDSTORMS® Robot Inventor (51515) je **LEGO® Technic™ Large Hub** (88016): šest portů A–F, světelná matice 5×5, reproduktor, gyroskop a akcelerometr. MOCPilot ho ovládá stejnými bloky jako aplikace Robot Inventor a přidává k tomu vše, co nabízí sám: panel, herní ovladač a další huby profilu.
 
-**Hub SPIKE™ Prime** (45601) je stejný hardware s firmwarem LEGO® Education. MOCPilot podporuje oba firmwary SPIKE: aktuální firmware **SPIKE App 3**, přes Bluetooth Low Energy na každém zařízení včetně iPhonu a iPadu (viz [Firmware SPIKE App 3](#spike-app-3)), a starší firmware **SPIKE Legacy** (beta). Viz [Firmware](#firmware).
+**Hub SPIKE™ Prime** (45601) je stejný hardware s firmwarem LEGO® Education. MOCPilot podporuje oba firmwary SPIKE: aktuální firmware **SPIKE App 3**, přes Bluetooth Low Energy na každém zařízení včetně iPhonu a iPadu (viz [Firmware SPIKE App 3](#spike-app-3)), a starší firmware **SPIKE Legacy**. Viz [Firmware](#firmware).
 
 ## Co umí {#features}
 
@@ -61,6 +61,8 @@ Když má profil hub Robot Inventor nebo SPIKE Prime, paleta Logických bloků d
 | [Události](/docs/Application/BlockBuilder/Blocks/Events#robot-inventor-events) | když hubem zatřesete nebo na něj poklepete, když leží na některé straně, když je nakloněný, když je stisknut senzor síly, když dorazí rádiový signál |
 
 Bloky ovládání, operátorů, proměnných, seznamů a Mých bloků z aplikace Robot Inventor jsou stejné jako [základní bloky](/docs/Application/BlockBuilder/Blocks/BlocksIntroducing) MOCPilotu. Bloky, které už pokrývají obecné bloky hubů (rychlost a poloha motoru, senzory barev a vzdálenosti, světelná matice, tlačítko hubu, časovač), jsou ve svých obvyklých kategoriích.
+
+Hub SPIKE Prime nemá zvuky robota ani jiné zvukové soubory a nemá rádio mezi huby, proto jsou bloky **přehrát zvuk** a **spustit zvuk** a bloky rádia jen pro firmware Robot Inventor. S firmwarem SPIKE Legacy musí být oba [pohybové motory](/docs/Application/BlockBuilder/Blocks/Movement) stejného typu.
 
 ## Spuštění programu v hubu {#download}
 
@@ -115,7 +117,7 @@ SPIKE App 3 je firmware, který instaluje aktuální aplikace LEGO® Education S
 MOCPilot pracuje s vlastním firmwarem LEGO v hubu a nenahrazuje ho:
 
 - **Hub Robot Inventor**: firmware aplikace MINDSTORMS Robot Inventor. Poslední verze je firmware 1.5.6 se softwarem hubu 3.2.36.
-- **Hub SPIKE Prime**: firmware **SPIKE App 3** z aktuální aplikace SPIKE (hub přidejte jako **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, viz [Firmware SPIKE App 3](#spike-app-3)) nebo starší firmware **SPIKE Legacy** z aplikace SPIKE 2 (přidejte ho jako **LEGO® SPIKE™ Prime Hub**, beta). Hub Robot Inventor s firmwarem SPIKE App 3 se také přidává jako **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
+- **Hub SPIKE Prime**: firmware **SPIKE App 3** z aktuální aplikace SPIKE (hub přidejte jako **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, viz [Firmware SPIKE App 3](#spike-app-3)) nebo starší firmware **SPIKE Legacy** z aplikace SPIKE 2 (přidejte ho jako **LEGO® SPIKE™ Prime Hub**). Hub Robot Inventor s firmwarem SPIKE App 3 se také přidává jako **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Když je hub připravený, ukazuje na světelné matici číslo programového slotu.
 

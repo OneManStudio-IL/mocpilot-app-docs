@@ -343,7 +343,7 @@ Returnerer hubbens acceleration langs aksen `x`, `y` eller `z`, sådan som hubbe
 
 ### Radio mellem hubs {#robot-inventor-radio}
 
-Robot Inventor-hubs kan sende korte signaler til hinanden via radio, uden at MOCPilot er involveret. Et signal har et navn og en værdi.
+Robot Inventor-hubs kan sende korte signaler til hinanden via radio, uden at MOCPilot er involveret. Et signal har et navn og en værdi. Kun Robot Inventor-firmwaren har radioen: SPIKE Prime-hubben (firmwarerne SPIKE Legacy og SPIKE App 3) har den ikke.
 
 #### `send hub-signal … med …` (Guru) {#block_ri_radio_transmit}
 

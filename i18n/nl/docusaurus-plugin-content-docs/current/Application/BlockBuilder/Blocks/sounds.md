@@ -96,11 +96,15 @@ Start een pieptoon van de opgegeven noot en gaat meteen door. De pieptoon klinkt
 
 Speelt een van de robotgeluiden die op de hub zijn opgeslagen (Affirmative, Laser, Hello, Tadaa en nog 80 andere) en wacht tot het afgelopen is. De geluiden horen bij de hubsoftware; als de hub stil blijft, zie [Als de hub niet opstart](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubs: alleen de firmware van Robot Inventor. De SPIKE Prime-hub (firmware SPIKE Legacy en SPIKE App 3) heeft geen robotgeluiden.
+
 ### `start geluid …` (Beginner) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Start een robotgeluid van de hub en gaat meteen door.
+
+- Hubs: alleen de firmware van Robot Inventor, net als **speel geluid … tot het klaar is**.
 
 ### `stop alle geluiden` (hub) (Beginner) {#block_ri_sound_stop}
 

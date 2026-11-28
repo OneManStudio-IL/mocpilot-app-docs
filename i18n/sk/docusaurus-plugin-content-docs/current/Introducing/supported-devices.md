@@ -18,8 +18,7 @@ Poznámky:
 
 - Profil má 5 slotov pre huby: 2 sú zadarmo, ďalšie 3 získate nákupom dodatočného slotu pre hub alebo s [MocPilot Pro](/docs/Application/Account/Pro).
 - Huby **Mould King** iba prijímajú príkazy (bez senzorov, bez spätnej väzby). V jednom profile môžete použiť iba jeden typ Mould King: až 3 huby Mould King 4.0 alebo 1 Mould King 6.0.
-- Hub **Robot Inventor** (LEGO® Large Hub) a hub **SPIKE Prime** s firmvérom SPIKE Legacy (beta) používajú klasický Bluetooth a na iPhone a iPade nie sú k dispozícii. Vo Windows a na Macu sa pripájajú aj káblom USB. Hub SPIKE Prime alebo Robot Inventor s firmvérom **SPIKE App 3** sa pripája cez Bluetooth Low Energy na každom zariadení vrátane iPhonu a iPadu. Pozrite [Hub MINDSTORMS Robot Inventor](/docs/Application/Hubs/RobotInventorHub).
-- Hub SPIKE Prime s firmvérom SPIKE Legacy je v aplikácii označený ako **Beta**: jeho podpora je nová a zatiaľ nebola overená na všetkých huboch.
+- Hub **Robot Inventor** (LEGO® Large Hub) a hub **SPIKE Prime** s firmvérom SPIKE Legacy používajú klasický Bluetooth a na iPhone a iPade nie sú k dispozícii. Vo Windows a na Macu sa pripájajú aj káblom USB. Hub SPIKE Prime alebo Robot Inventor s firmvérom **SPIKE App 3** sa pripája cez Bluetooth Low Energy na každom zariadení vrátane iPhonu a iPadu. Pozrite [Hub MINDSTORMS Robot Inventor](/docs/Application/Hubs/RobotInventorHub).
 - Aktualizácia a obnova firmvéru sú k dispozícii pre Technic Hub, Technic Move Hub, BOOST Move Hub a City Hub. Pozrite si [Aktualizácia firmvéru](/docs/Application/Hubs/FirmwareUpdating).
 - Čo jednotlivé huby dokážu okrem motorov a svetiel, je popísané v časti [Funkcie jednotlivých hubov](/docs/Application/Hubs/HubFunctions).
 

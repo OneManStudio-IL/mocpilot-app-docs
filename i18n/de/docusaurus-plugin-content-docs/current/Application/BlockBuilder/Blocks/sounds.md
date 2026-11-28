@@ -96,11 +96,15 @@ Startet einen Piepton der angegebenen Note und geht sofort weiter. Der Piepton k
 
 Spielt einen der auf dem Hub gespeicherten Roboterklänge ab (Affirmative, Laser, Hello, Tadaa und 80 weitere) und wartet, bis er endet. Die Klänge gehören zur Hub-Software; bleibt der Hub stumm, siehe [Wenn der Hub nicht startet](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubs: nur die Firmware von Robot Inventor. Der SPIKE-Prime-Hub (Firmware SPIKE Legacy und SPIKE App 3) hat keine Roboterklänge.
+
 ### `Klang starten …` (Anfänger) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Startet einen Roboterklang des Hubs und geht sofort weiter.
+
+- Hubs: nur die Firmware von Robot Inventor, wie **Klang abspielen … bis zum Ende**.
 
 ### `alle Klänge stoppen` (Hub) (Anfänger) {#block_ri_sound_stop}
 

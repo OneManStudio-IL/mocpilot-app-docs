@@ -96,11 +96,15 @@ Inicia um bipe da nota indicada e continua na hora. O bipe soa até **parar todo
 
 Toca um dos sons de robô gravados no hub (Affirmative, Laser, Hello, Tadaa e mais 80) e espera até ele terminar. Os sons vêm com o software do hub; se o hub ficar em silêncio, veja [Se o hub não iniciar](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubs: só o firmware Robot Inventor. O hub SPIKE Prime (firmware SPIKE Legacy e SPIKE App 3) não tem sons de robô.
+
 ### `iniciar som …` (Iniciante) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Inicia um som de robô do hub e continua na hora.
+
+- Hubs: só o firmware Robot Inventor, como **tocar som … até terminar**.
 
 ### `parar todos os sons` (hub) (Iniciante) {#block_ri_sound_stop}
 

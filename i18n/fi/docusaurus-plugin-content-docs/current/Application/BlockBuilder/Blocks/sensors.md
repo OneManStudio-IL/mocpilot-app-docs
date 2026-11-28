@@ -343,7 +343,7 @@ Palauttaa hubin kiihtyvyyden akselin `x`, `y` tai `z` suunnassa sellaisena kuin 
 
 ### Hubien välinen radio {#robot-inventor-radio}
 
-Robot Inventor -hubit voivat lähettää toisilleen lyhyitä signaaleja langattomasti ilman MOCPilotia välissä. Signaalilla on nimi ja arvo.
+Robot Inventor -hubit voivat lähettää toisilleen lyhyitä signaaleja langattomasti ilman MOCPilotia välissä. Signaalilla on nimi ja arvo. Radio on vain Robot Inventor -laiteohjelmistossa: SPIKE Prime -hubissa (SPIKE Legacy- ja SPIKE App 3 -laiteohjelmisto) sitä ei ole.
 
 #### `lähetä hubin signaali … kanssa …` (Guru) {#block_ri_radio_transmit}
 

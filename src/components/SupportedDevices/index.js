@@ -69,7 +69,7 @@ const devices = [
     alt: 'SPIKE Prime Hub',
     comment: translate({
       id: 'supportedDevices.spikePrimeHub.comment',
-      message: 'Beta. SPIKE Legacy firmware. Not available on iPhone and iPad',
+      message: 'SPIKE Legacy firmware. Not available on iPhone and iPad',
       description: 'Shown in supported hubs table for SPIKE Prime Hub',
     }),
   },

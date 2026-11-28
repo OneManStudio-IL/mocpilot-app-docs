@@ -96,11 +96,15 @@ Starts a beep of the given note and goes on at once. The beep sounds until **sto
 
 Plays one of the robot sounds stored on the hub (Affirmative, Laser, Hello, Tadaa and 80 more) and waits until it ends. The sounds come with the hub software; if the hub is silent, see [If the hub doesn't start](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubs: Robot Inventor firmware only. The SPIKE Prime hub (SPIKE Legacy and SPIKE App 3 firmware) has no robot sounds.
+
 ### `start sound …` (Beginner) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Starts a robot sound of the hub and goes on at once.
+
+- Hubs: Robot Inventor firmware only, as **play sound … until done**.
 
 ### `stop all sounds` (hub) (Beginner) {#block_ri_sound_stop}
 

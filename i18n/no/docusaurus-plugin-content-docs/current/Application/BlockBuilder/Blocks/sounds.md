@@ -96,11 +96,15 @@ Starter et pip med angitt note og går videre med en gang. Pipet høres til **st
 
 Spiller en av robotlydene som er lagret på huben (Affirmative, Laser, Hello, Tadaa og 80 til) og venter til den er ferdig. Lydene følger med hubprogramvaren; hvis huben er stille, se [Hvis huben ikke starter](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubber: bare Robot Inventor-fastvaren. SPIKE Prime-huben (SPIKE Legacy- og SPIKE App 3-fastvaren) har ingen robotlyder.
+
 ### `start lyd …` (Nybegynner) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Starter en av hubens robotlyder og går videre med en gang.
+
+- Hubber: bare Robot Inventor-fastvaren, som **spill lyd … til ferdig**.
 
 ### `stopp alle lyder` (hub) (Nybegynner) {#block_ri_sound_stop}
 

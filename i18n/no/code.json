@@ -490,7 +490,7 @@
     "description": "Shown in supported hubs table for Large Hub"
   },
   "supportedDevices.spikePrimeHub.comment": {
-    "message": "Beta. SPIKE Legacy-fastvare. Ikke tilgjengelig på iPhone og iPad",
+    "message": "SPIKE Legacy-fastvare. Ikke tilgjengelig på iPhone og iPad",
     "description": "Shown in supported hubs table for SPIKE Prime Hub"
   },
   "supportedDevices.spike3Hub.comment": {

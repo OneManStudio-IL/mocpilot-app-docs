@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Хаб набору LEGO® MINDSTORMS® Robot Inventor (51515) — це **LEGO® Technic™ Large Hub** (88016): шість портів A–F, світлова матриця 5×5, динамік, гіроскоп і акселерометр. MOCPilot керує ним тими самими блоками, що й застосунок Robot Inventor, і додає все своє: панель, геймпад та інші хаби профілю.
 
-**Хаб SPIKE™ Prime** (45601) — це те саме обладнання з прошивкою LEGO® Education. MOCPilot підтримує обидві прошивки SPIKE: поточну прошивку **SPIKE App 3** — через Bluetooth Low Energy на будь-якому пристрої, зокрема на iPhone та iPad (див. [Прошивка SPIKE App 3](#spike-app-3)), — і старішу прошивку **SPIKE Legacy** (бета). Див. [Прошивка](#firmware).
+**Хаб SPIKE™ Prime** (45601) — це те саме обладнання з прошивкою LEGO® Education. MOCPilot підтримує обидві прошивки SPIKE: поточну прошивку **SPIKE App 3** — через Bluetooth Low Energy на будь-якому пристрої, зокрема на iPhone та iPad (див. [Прошивка SPIKE App 3](#spike-app-3)), — і старішу прошивку **SPIKE Legacy**. Див. [Прошивка](#firmware).
 
 ## Можливості {#features}
 
@@ -61,6 +61,8 @@ import Screenshot from '@site/src/components/Screenshot';
 | [Події](/docs/Application/BlockBuilder/Blocks/Events#robot-inventor-events) | коли хаб струснули або по ньому стукнули, коли він лежить на якійсь стороні, нахилений, коли натиснуто датчик сили, коли надійшов радіосигнал |
 
 Блоки контролю, операторів, змінних, списків і Моїх блоків застосунку Robot Inventor збігаються з [основними блоками](/docs/Application/BlockBuilder/Blocks/BlocksIntroducing) MOCPilot. Блоки, які вже є серед загальних блоків хабів (швидкість і положення мотора, датчики кольору й відстані, світлова матриця, кнопка хаба, таймер), розміщено у звичних категоріях.
+
+У хаба SPIKE Prime немає звуків робота та інших звукових файлів, а також радіозв’язку між хабами, тому блоки **відтворити звук** і **запустити звук** і блоки радіозв’язку працюють лише з прошивкою Robot Inventor. З прошивкою SPIKE Legacy два [мотори руху](/docs/Application/BlockBuilder/Blocks/Movement) мають бути одного типу.
 
 ## Запуск програми на хабі {#download}
 
@@ -115,7 +117,7 @@ SPIKE App 3 — це прошивка, яку встановлює поточн�
 MOCPilot працює з рідною прошивкою LEGO і не замінює її:
 
 - **Хаб Robot Inventor**: прошивка застосунку MINDSTORMS Robot Inventor. Остання версія — прошивка 1.5.6 із програмним забезпеченням хаба 3.2.36.
-- **Хаб SPIKE Prime**: прошивка **SPIKE App 3** поточного застосунку SPIKE (додавайте хаб як **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, див. [Прошивка SPIKE App 3](#spike-app-3)) або старіша прошивка **SPIKE Legacy** застосунку SPIKE 2 (додавайте його як **LEGO® SPIKE™ Prime Hub**, бета). Хаб Robot Inventor із прошивкою SPIKE App 3 теж додається як **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
+- **Хаб SPIKE Prime**: прошивка **SPIKE App 3** поточного застосунку SPIKE (додавайте хаб як **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, див. [Прошивка SPIKE App 3](#spike-app-3)) або старіша прошивка **SPIKE Legacy** застосунку SPIKE 2 (додавайте його як **LEGO® SPIKE™ Prime Hub**). Хаб Robot Inventor із прошивкою SPIKE App 3 теж додається як **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Коли хаб готовий, на його світловій матриці видно номер комірки програми.
 

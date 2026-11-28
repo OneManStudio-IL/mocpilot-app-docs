@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 LEGO® MINDSTORMS® Robot Inventor 套装（51515）的集线器是 **LEGO® Technic™ Large Hub**（88016）：六个端口 A–F、5×5 灯光点阵、扬声器、陀螺仪和加速度计。MOCPilot 用与 Robot Inventor 应用相同的积木来驱动它，此外还有 MOCPilot 提供的一切：仪表板、游戏手柄以及配置文件中的其他集线器。
 
-**SPIKE™ Prime 集线器**（45601）是同样的硬件，搭载 LEGO® Education 固件。MOCPilot 支持两种 SPIKE 固件：当前的 **SPIKE App 3** 固件，在所有设备上（包括 iPhone 和 iPad）通过低功耗蓝牙连接（请参阅 [SPIKE App 3 固件](#spike-app-3)），以及较早的 **SPIKE Legacy** 固件（测试版）。请参阅[固件](#firmware)。
+**SPIKE™ Prime 集线器**（45601）是同样的硬件，搭载 LEGO® Education 固件。MOCPilot 支持两种 SPIKE 固件：当前的 **SPIKE App 3** 固件，在所有设备上（包括 iPhone 和 iPad）通过低功耗蓝牙连接（请参阅 [SPIKE App 3 固件](#spike-app-3)），以及较早的 **SPIKE Legacy** 固件。请参阅[固件](#firmware)。
 
 ## 它能做什么 {#features}
 
@@ -61,6 +61,8 @@ LEGO® MINDSTORMS® Robot Inventor 套装（51515）的集线器是 **LEGO® Tec
 | [事件](/docs/Application/BlockBuilder/Blocks/Events#robot-inventor-events) | 当集线器被摇晃或被轻敲、某一面朝上、倾斜时，当力传感器被按下时，当收到无线电信号时 |
 
 Robot Inventor 应用中的控制、运算符、变量、列表和我的模块积木与 MOCPilot 自己的[核心积木](/docs/Application/BlockBuilder/Blocks/BlocksIntroducing)相同。通用集线器积木已经涵盖的积木（电机速度和位置、颜色和距离传感器、灯光点阵、集线器按钮、计时器）位于它们通常的类别中。
+
+SPIKE Prime 集线器没有机器人声音或其他声音文件，也没有集线器之间的无线电，因此 **播放声音** 和 **开始播放声音** 积木以及无线电积木只适用于 Robot Inventor 固件。使用 SPIKE Legacy 固件时，两个[移动电机](/docs/Application/BlockBuilder/Blocks/Movement)必须是同一类型。
 
 ## 在集线器上运行程序 {#download}
 
@@ -115,7 +117,7 @@ SPIKE App 3 是当前 LEGO® Education SPIKE™ 应用安装的固件。MOCPilot
 MOCPilot 使用集线器自带的 LEGO 固件，不会替换它：
 
 - **Robot Inventor 集线器**：MINDSTORMS Robot Inventor 应用的固件。最新版本是固件 1.5.6，集线器软件 3.2.36。
-- **SPIKE Prime 集线器**：当前 SPIKE 应用的 **SPIKE App 3** 固件（以 **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** 添加集线器，请参阅 [SPIKE App 3 固件](#spike-app-3)），或 SPIKE 2 应用较早的 **SPIKE Legacy** 固件（以 **LEGO® SPIKE™ Prime Hub** 添加，测试版）。装有 SPIKE App 3 固件的 Robot Inventor 集线器同样以 **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** 添加。
+- **SPIKE Prime 集线器**：当前 SPIKE 应用的 **SPIKE App 3** 固件（以 **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** 添加集线器，请参阅 [SPIKE App 3 固件](#spike-app-3)），或 SPIKE 2 应用较早的 **SPIKE Legacy** 固件（以 **LEGO® SPIKE™ Prime Hub** 添加）。装有 SPIKE App 3 固件的 Robot Inventor 集线器同样以 **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** 添加。
 
 集线器准备就绪时，它的灯光点阵上会显示一个程序插槽编号。
 

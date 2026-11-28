@@ -96,11 +96,15 @@ Avvia un bip della nota indicata e prosegue subito. Il bip suona fino a **ferma 
 
 Riproduce uno dei suoni robot memorizzati nell'hub (Affirmative, Laser, Hello, Tadaa e altri 80) e attende che finisca. I suoni sono inclusi nel software dell'hub; se l'hub resta muto, vedi [Se l'hub non si avvia](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hub: solo firmware Robot Inventor. L'hub SPIKE Prime (firmware SPIKE Legacy e SPIKE App 3) non ha suoni robot.
+
 ### `avvia suono …` (Principiante) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Avvia un suono robot dell'hub e prosegue subito.
+
+- Hub: solo firmware Robot Inventor, come **riproduci suono … fino alla fine**.
 
 ### `ferma tutti i suoni` (hub) (Principiante) {#block_ri_sound_stop}
 

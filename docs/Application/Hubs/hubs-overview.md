@@ -31,7 +31,7 @@ A **hub** is the Bluetooth brick of your model: motors, lights and sensors plug 
 | LEGO® Remote Control (88010) | its buttons are inputs |
 | LEGO® WeDo 2.0 Smart Hub | 2 ports |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 ports, light matrix, speaker, gyro; Bluetooth or USB; not on iPhone and iPad |
-| LEGO® SPIKE™ Prime Hub (45601) | beta; the same hub as Robot Inventor with the SPIKE Legacy firmware; Bluetooth or USB; not on iPhone and iPad |
+| LEGO® SPIKE™ Prime Hub (45601) | the same hub as Robot Inventor with the SPIKE Legacy firmware; Bluetooth or USB; not on iPhone and iPad |
 | LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | the SPIKE Prime or Robot Inventor hub with the SPIKE App 3 firmware; Bluetooth Low Energy, iPhone and iPad too; [streaming and download](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 ports, power modes |
 | BuWizz 3.0 Pro | 6 ports, port colour LEDs |

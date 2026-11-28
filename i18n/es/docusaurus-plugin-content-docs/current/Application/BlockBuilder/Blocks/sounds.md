@@ -96,11 +96,15 @@ Inicia un pitido de la nota indicada y continúa enseguida. El pitido suena hast
 
 Reproduce uno de los sonidos de robot guardados en el hub (Affirmative, Laser, Hello, Tadaa y 80 más) y espera hasta que termina. Los sonidos vienen con el software del hub; si el hub no suena, consulta [Si el hub no arranca](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubs: solo el firmware de Robot Inventor. El hub SPIKE Prime (firmware SPIKE Legacy y SPIKE App 3) no tiene sonidos de robot.
+
 ### `iniciar sonido …` (Principiante) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Inicia un sonido de robot del hub y continúa enseguida.
+
+- Hubs: solo el firmware de Robot Inventor, como **reproducir sonido … hasta que termine**.
 
 ### `detener todos los sonidos` (hub) (Principiante) {#block_ri_sound_stop}
 

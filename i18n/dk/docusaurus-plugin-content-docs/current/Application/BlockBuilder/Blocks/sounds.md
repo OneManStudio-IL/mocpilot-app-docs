@@ -96,11 +96,15 @@ Starter et bip med den angivne node og fortsætter straks. Bippet lyder indtil *
 
 Afspiller en af de robotlyde, der er gemt på hubben (Affirmative, Laser, Hello, Tadaa og 80 flere), og venter, til den er slut. Lydene følger med hubsoftwaren; hvis hubben er tavs, se [Hvis hubben ikke starter](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubs: kun Robot Inventor-firmwaren. SPIKE Prime-hubben (firmwarerne SPIKE Legacy og SPIKE App 3) har ingen robotlyde.
+
 ### `start lyd …` (Begynder) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Starter en af hubbens robotlyde og fortsætter straks.
+
+- Hubs: kun Robot Inventor-firmwaren, som **afspil lyd … indtil færdig**.
 
 ### `stop alle lyde` (hub) (Begynder) {#block_ri_sound_stop}
 

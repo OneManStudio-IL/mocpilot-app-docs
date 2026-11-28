@@ -12,7 +12,7 @@ Movement blocks drive a robot with two wheels, each turned by its own motor, as 
 
 ## How movement works {#how-movement-works}
 
-- **Movement motors.** By default the left wheel is on port **A** and the right wheel on port **B**. Use [set movement motors to](#block_ri_move_set_pair) to choose other ports. The two motors face each other on a robot, so MOCPilot turns the right one the other way: a positive speed always drives the robot forward.
+- **Movement motors.** By default the left wheel is on port **A** and the right wheel on port **B**. Use [set movement motors to](#block_ri_move_set_pair) to choose other ports. The two motors face each other on a robot, so MOCPilot turns the right one the other way: a positive speed always drives the robot forward. On a SPIKE Prime hub with the SPIKE Legacy firmware, both motors must be of the same type.
 - **Movement speed.** Blocks without their own speed use the movement speed: **50 %** until [set movement speed to](#block_ri_move_set_speed) changes it.
 - **Steering** is a number from −100 to 100. **0** drives straight. Positive values turn right, negative values turn left: the inner wheel slows down, the more the closer the steering gets to ±100 (at 50 it turns at half speed). At **100** or **−100** the wheels turn in opposite directions and the robot spins on the spot.
 - **Units.** Distances can be in `cm`, `inches`, `rotations` or `degrees` of the motors, and many blocks also take `seconds`. Centimetres and inches use the distance per motor rotation: **17.5 cm** by default (the Robot Inventor wheel), changed with [set 1 motor rotation to](#block_ri_move_set_distance). A negative distance drives the other way.

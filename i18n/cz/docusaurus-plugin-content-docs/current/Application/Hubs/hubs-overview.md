@@ -31,7 +31,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 | LEGO® Remote Control (88010) | jeho tlačítka slouží jako vstupy |
 | LEGO® WeDo 2.0 Smart Hub | 2 porty |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 portů, světelná matice, reproduktor, gyroskop; Bluetooth nebo USB; ne na iPhonu a iPadu |
-| LEGO® SPIKE™ Prime Hub (45601) | beta; stejný hub jako Robot Inventor s firmwarem SPIKE Legacy; Bluetooth nebo USB; ne na iPhonu a iPadu |
+| LEGO® SPIKE™ Prime Hub (45601) | stejný hub jako Robot Inventor s firmwarem SPIKE Legacy; Bluetooth nebo USB; ne na iPhonu a iPadu |
 | LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | hub SPIKE Prime nebo Robot Inventor s firmwarem SPIKE App 3; Bluetooth Low Energy, i na iPhonu a iPadu; [streamování a nahrání](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 porty, režimy výkonu |
 | BuWizz 3.0 Pro | 6 portů, barevné LED portů |

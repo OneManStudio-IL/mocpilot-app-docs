@@ -31,7 +31,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 | LEGO® Remote Control (88010) | ボタンが入力になります |
 | LEGO® WeDo 2.0 Smart Hub | 2 ポート |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 ポート、ライトマトリックス、スピーカー、ジャイロ。Bluetooth または USB。iPhone と iPad では使用不可 |
-| LEGO® SPIKE™ Prime Hub (45601) | ベータ版。Robot Inventor と同じハブに SPIKE Legacy ファームウェアを搭載。Bluetooth または USB。iPhone と iPad では使用不可 |
+| LEGO® SPIKE™ Prime Hub (45601) | Robot Inventor と同じハブに SPIKE Legacy ファームウェアを搭載。Bluetooth または USB。iPhone と iPad では使用不可 |
 | LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | SPIKE App 3 ファームウェアを搭載した SPIKE Prime または Robot Inventor のハブ。Bluetooth Low Energy、iPhone と iPad でも使用可。[ストリーミングとダウンロード](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 ポート、パワーモード |
 | BuWizz 3.0 Pro | 6 ポート、ポートのカラー LED |

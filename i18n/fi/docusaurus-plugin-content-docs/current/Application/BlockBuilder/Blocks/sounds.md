@@ -96,11 +96,15 @@ Aloittaa annetun nuotin piippauksen ja jatkaa heti. Piippaus kuuluu, kunnes tule
 
 Soittaa yhden hubiin tallennetuista robottiäänistä (Affirmative, Laser, Hello, Tadaa ja 80 muuta) ja odottaa, kunnes se loppuu. Äänet tulevat hubiohjelmiston mukana; jos hubi on hiljaa, katso [Jos hubi ei käynnisty](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubit: vain Robot Inventor -laiteohjelmisto. SPIKE Prime -hubissa (SPIKE Legacy- ja SPIKE App 3 -laiteohjelmisto) ei ole robottiääniä.
+
 ### `käynnistä ääni …` (Aloittelija) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Käynnistää hubin robottiäänen ja jatkaa heti.
+
+- Hubit: vain Robot Inventor -laiteohjelmisto, kuten **soita ääni … loppuun asti**.
 
 ### `pysäytä kaikki äänet` (hubi) (Aloittelija) {#block_ri_sound_stop}
 

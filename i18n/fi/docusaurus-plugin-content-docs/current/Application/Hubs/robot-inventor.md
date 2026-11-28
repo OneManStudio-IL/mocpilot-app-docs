@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 LEGO® MINDSTORMS® Robot Inventor -sarjan (51515) hubi on **LEGO® Technic™ Large Hub** (88016): kuusi porttia A–F, 5×5-valomatriisi, kaiutin, gyroskooppi ja kiihtyvyysanturi. MOCPilot ohjaa sitä samoilla lohkoilla kuin Robot Inventor -sovellus, ja lisäksi käytössä on kaikki, mitä MOCPilot tuo mukanaan: kojelauta, peliohjain ja profiilin muut hubit.
 
-**SPIKE™ Prime -hubi** (45601) on samaa laitteistoa LEGO® Education -laiteohjelmistolla. MOCPilot tukee molempia SPIKE-laiteohjelmistoja: nykyistä **SPIKE App 3** -laiteohjelmistoa Bluetooth Low Energyn kautta kaikilla laitteilla, myös iPhonessa ja iPadissa (katso [SPIKE App 3 -laiteohjelmisto](#spike-app-3)), ja vanhempaa **SPIKE Legacy** -laiteohjelmistoa (beta). Katso [Laiteohjelmisto](#firmware).
+**SPIKE™ Prime -hubi** (45601) on samaa laitteistoa LEGO® Education -laiteohjelmistolla. MOCPilot tukee molempia SPIKE-laiteohjelmistoja: nykyistä **SPIKE App 3** -laiteohjelmistoa Bluetooth Low Energyn kautta kaikilla laitteilla, myös iPhonessa ja iPadissa (katso [SPIKE App 3 -laiteohjelmisto](#spike-app-3)), ja vanhempaa **SPIKE Legacy** -laiteohjelmistoa. Katso [Laiteohjelmisto](#firmware).
 
 ## Mitä se osaa {#features}
 
@@ -61,6 +61,8 @@ Kun profiilissa on Robot Inventor- tai SPIKE Prime -hubi, Logiikkalohkojen palet
 | [Tapahtumat](/docs/Application/BlockBuilder/Blocks/Events#robot-inventor-events) | kun hubia ravistetaan tai napautetaan, se on kyljellään tai kallistettu, kun voima-anturia painetaan, kun radiosignaali saapuu |
 
 Robot Inventor -sovelluksen hallinta-, operaattori-, muuttuja-, lista- ja Minun lohkot -lohkot ovat samat kuin MOCPilotin omat [peruslohkot](/docs/Application/BlockBuilder/Blocks/BlocksIntroducing). Lohkot, jotka yleiset hubilohkot jo kattavat (moottorin nopeus ja asento, väri- ja etäisyysanturit, valomatriisi, hubin painike, ajastin), ovat tavallisissa luokissaan.
+
+SPIKE Prime -hubissa ei ole robottiääniä tai muita äänitiedostoja eikä hubien välistä radiota, joten lohkot **soita ääni** ja **käynnistä ääni** sekä radiolohkot ovat vain Robot Inventor -laiteohjelmistolle. SPIKE Legacy -laiteohjelmistolla molempien [liikemoottorien](/docs/Application/BlockBuilder/Blocks/Movement) on oltava samaa tyyppiä.
 
 ## Ohjelman suorittaminen hubissa {#download}
 
@@ -115,7 +117,7 @@ SPIKE App 3 on laiteohjelmisto, jonka nykyinen LEGO® Education SPIKE™ -sovell
 MOCPilot toimii hubin oman LEGO-laiteohjelmiston kanssa eikä korvaa sitä:
 
 - **Robot Inventor -hubi**: MINDSTORMS Robot Inventor -sovelluksen laiteohjelmisto. Viimeisin versio on laiteohjelmisto 1.5.6 ja hubiohjelmisto 3.2.36.
-- **SPIKE Prime -hubi**: nykyisen SPIKE-sovelluksen **SPIKE App 3** -laiteohjelmisto (lisää hubi nimellä **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, katso [SPIKE App 3 -laiteohjelmisto](#spike-app-3)) tai SPIKE 2 -sovelluksen vanhempi **SPIKE Legacy** -laiteohjelmisto (lisää se nimellä **LEGO® SPIKE™ Prime Hub**, beta). Robot Inventor -hubi, jossa on SPIKE App 3 -laiteohjelmisto, lisätään myös nimellä **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
+- **SPIKE Prime -hubi**: nykyisen SPIKE-sovelluksen **SPIKE App 3** -laiteohjelmisto (lisää hubi nimellä **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, katso [SPIKE App 3 -laiteohjelmisto](#spike-app-3)) tai SPIKE 2 -sovelluksen vanhempi **SPIKE Legacy** -laiteohjelmisto (lisää se nimellä **LEGO® SPIKE™ Prime Hub**). Robot Inventor -hubi, jossa on SPIKE App 3 -laiteohjelmisto, lisätään myös nimellä **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Kun hubi on valmis, se näyttää ohjelmapaikan numeron valomatriisissaan.
 

@@ -490,7 +490,7 @@
     "description": "Shown in supported hubs table for Large Hub"
   },
   "supportedDevices.spikePrimeHub.comment": {
-    "message": "Beta. Firmware SPIKE Legacy. Niet beschikbaar op iPhone en iPad",
+    "message": "Firmware SPIKE Legacy. Niet beschikbaar op iPhone en iPad",
     "description": "Shown in supported hubs table for SPIKE Prime Hub"
   },
   "supportedDevices.spike3Hub.comment": {

@@ -12,7 +12,7 @@ Bloki ruchu sterują robotem z dwoma kołami, z których każde obraca własny s
 
 ## Jak działa ruch {#how-movement-works}
 
-- **Silniki ruchu.** Domyślnie lewe koło jest na porcie **A**, a prawe na porcie **B**. Inne porty wybierzesz blokiem [ustaw silniki ruchu na](#block_ri_move_set_pair). W robocie oba silniki są zwrócone do siebie, dlatego MOCPilot obraca prawy w przeciwną stronę: dodatnia prędkość zawsze prowadzi robota do przodu.
+- **Silniki ruchu.** Domyślnie lewe koło jest na porcie **A**, a prawe na porcie **B**. Inne porty wybierzesz blokiem [ustaw silniki ruchu na](#block_ri_move_set_pair). W robocie oba silniki są zwrócone do siebie, dlatego MOCPilot obraca prawy w przeciwną stronę: dodatnia prędkość zawsze prowadzi robota do przodu. W hubie SPIKE Prime z firmware SPIKE Legacy oba silniki muszą być tego samego typu.
 - **Prędkość ruchu.** Bloki bez własnej prędkości używają prędkości ruchu: **50 %**, dopóki nie zmieni jej blok [ustaw prędkość ruchu na](#block_ri_move_set_speed).
 - **Skręt** to liczba od −100 do 100. **0** oznacza jazdę prosto. Wartości dodatnie skręcają w prawo, ujemne w lewo: wewnętrzne koło zwalnia tym bardziej, im bliżej ±100 jest skręt (przy 50 obraca się z połową prędkości). Przy **100** lub **−100** koła obracają się w przeciwne strony, a robot obraca się w miejscu.
 - **Jednostki.** Odległość można podać w `cm`, `cale`, `obroty` lub `stopnie` silników, a wiele bloków przyjmuje też `sekundy`. Centymetry i cale korzystają z drogi na jeden obrót silnika: domyślnie **17,5 cm** (koło Robot Inventor), zmienia się ją blokiem [ustaw 1 obrót silnika na](#block_ri_move_set_distance). Ujemna odległość prowadzi robota w drugą stronę.

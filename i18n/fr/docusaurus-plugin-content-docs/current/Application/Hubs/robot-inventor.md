@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Le hub de l’ensemble LEGO® MINDSTORMS® Robot Inventor (51515) est le **LEGO® Technic™ Large Hub** (88016) : six ports A–F, une matrice lumineuse 5×5, un haut-parleur, un gyroscope et un accéléromètre. MOCPilot le pilote avec les mêmes blocs que l’application Robot Inventor, plus tout ce qu’apporte MOCPilot : le tableau de bord, la manette de jeu et les autres hubs du profil.
 
-Le **hub SPIKE™ Prime** (45601) est le même matériel avec le firmware LEGO® Education. MOCPilot prend en charge les deux firmwares SPIKE : le firmware actuel **SPIKE App 3**, en Bluetooth Low Energy sur tous les appareils, iPhone et iPad compris (voir [Firmware SPIKE App 3](#spike-app-3)), et l’ancien firmware **SPIKE Legacy** (bêta). Voir [Firmware](#firmware).
+Le **hub SPIKE™ Prime** (45601) est le même matériel avec le firmware LEGO® Education. MOCPilot prend en charge les deux firmwares SPIKE : le firmware actuel **SPIKE App 3**, en Bluetooth Low Energy sur tous les appareils, iPhone et iPad compris (voir [Firmware SPIKE App 3](#spike-app-3)), et l’ancien firmware **SPIKE Legacy**. Voir [Firmware](#firmware).
 
 ## Ce qu’il sait faire {#features}
 
@@ -61,6 +61,8 @@ Lorsque le profil comporte un hub Robot Inventor ou SPIKE Prime, la palette des 
 | [Événements](/docs/Application/BlockBuilder/Blocks/Events#robot-inventor-events) | quand le hub est secoué ou tapoté, posé sur une face, incliné, quand le capteur de force est appuyé, quand un signal radio arrive |
 
 Les blocs de contrôle, d’opérateurs, de variables, de listes et Mes blocs de l’application Robot Inventor sont identiques aux [blocs de base](/docs/Application/BlockBuilder/Blocks/BlocksIntroducing) de MOCPilot. Les blocs que les blocs de hub généraux couvrent déjà (vitesse et position des moteurs, capteurs de couleur et de distance, matrice lumineuse, bouton du hub, minuteur) se trouvent dans leurs catégories habituelles.
+
+Le hub SPIKE Prime n’a ni sons de robot ni autres fichiers sonores, ni radio entre hubs : les blocs **jouer le son** et **démarrer le son** et les blocs radio ne sont donc disponibles qu’avec le firmware Robot Inventor. Avec le firmware SPIKE Legacy, les deux [moteurs de déplacement](/docs/Application/BlockBuilder/Blocks/Movement) doivent être du même type.
 
 ## Exécuter le programme sur le hub {#download}
 
@@ -115,7 +117,7 @@ SPIKE App 3 est le firmware qu’installe l’application actuelle LEGO® Educat
 MOCPilot fonctionne avec le firmware LEGO du hub et ne le remplace pas :
 
 - **Hub Robot Inventor** : le firmware de l’application MINDSTORMS Robot Inventor. La dernière version est le firmware 1.5.6 avec le logiciel du hub 3.2.36.
-- **Hub SPIKE Prime** : le firmware **SPIKE App 3** de l’application SPIKE actuelle (ajoutez le hub comme **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, voir [Firmware SPIKE App 3](#spike-app-3)) ou l’ancien firmware **SPIKE Legacy** de l’application SPIKE 2 (ajoutez-le comme **LEGO® SPIKE™ Prime Hub**, bêta). Un hub Robot Inventor avec le firmware SPIKE App 3 s’ajoute lui aussi comme **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
+- **Hub SPIKE Prime** : le firmware **SPIKE App 3** de l’application SPIKE actuelle (ajoutez le hub comme **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, voir [Firmware SPIKE App 3](#spike-app-3)) ou l’ancien firmware **SPIKE Legacy** de l’application SPIKE 2 (ajoutez-le comme **LEGO® SPIKE™ Prime Hub**). Un hub Robot Inventor avec le firmware SPIKE App 3 s’ajoute lui aussi comme **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Quand le hub est prêt, il affiche un numéro d’emplacement de programme sur sa matrice lumineuse.
 

@@ -31,7 +31,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 | LEGO® Remote Control (88010) | його кнопки є входами |
 | LEGO® WeDo 2.0 Smart Hub | 2 порти |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 портів, світлова матриця, динамік, гіроскоп; Bluetooth або USB; не на iPhone та iPad |
-| LEGO® SPIKE™ Prime Hub (45601) | бета; той самий хаб, що й Robot Inventor, із прошивкою SPIKE Legacy; Bluetooth або USB; не на iPhone та iPad |
+| LEGO® SPIKE™ Prime Hub (45601) | той самий хаб, що й Robot Inventor, із прошивкою SPIKE Legacy; Bluetooth або USB; не на iPhone та iPad |
 | LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | хаб SPIKE Prime або Robot Inventor із прошивкою SPIKE App 3; Bluetooth Low Energy, зокрема на iPhone та iPad; [стрімінг і завантаження](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 порти, режими потужності |
 | BuWizz 3.0 Pro | 6 портів, кольорові світлодіоди портів |

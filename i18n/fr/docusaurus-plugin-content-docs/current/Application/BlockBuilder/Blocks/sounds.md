@@ -96,11 +96,15 @@ Démarre un bip de la note indiquée et continue aussitôt. Le bip retentit jusq
 
 Joue l’un des sons de robot enregistrés sur le hub (Affirmative, Laser, Hello, Tadaa et 80 autres) et attend qu’il se termine. Les sons sont fournis avec le logiciel du hub ; si le hub reste muet, voir [Si le hub ne démarre pas](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Hubs : firmware Robot Inventor uniquement. Le hub SPIKE Prime (firmwares SPIKE Legacy et SPIKE App 3) n’a pas de sons de robot.
+
 ### `démarrer le son …` (Débutant) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Démarre un son de robot du hub et continue aussitôt.
+
+- Hubs : firmware Robot Inventor uniquement, comme **jouer le son … jusqu'à la fin**.
 
 ### `arrêter tous les sons` (hub) (Débutant) {#block_ri_sound_stop}
 

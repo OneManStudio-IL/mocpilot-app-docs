@@ -96,11 +96,15 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Відтворює один зі звуків робота, що зберігаються в хабі (Affirmative, Laser, Hello, Tadaa та ще 80), і чекає, доки він не закінчиться. Звуки входять до програмного забезпечення хаба; якщо хаб мовчить, див. [Якщо хаб не запускається](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Хаби: лише прошивка Robot Inventor. У хаба SPIKE Prime (прошивки SPIKE Legacy і SPIKE App 3) немає звуків робота.
+
 ### `запустити звук …` (Початківець) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Запускає звук робота на хабі й відразу переходить далі.
+
+- Хаби: лише прошивка Robot Inventor, як у **відтворити звук … до кінця**.
 
 ### `зупинити всі звуки` (хаб) (Початківець) {#block_ri_sound_stop}
 

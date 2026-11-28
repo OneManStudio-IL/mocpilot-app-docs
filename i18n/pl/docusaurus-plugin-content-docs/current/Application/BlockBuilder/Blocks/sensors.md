@@ -343,7 +343,7 @@ Zwraca przyspieszenie huba wzdłuż osi `x`, `y` lub `z` w postaci, w jakiej pod
 
 ### Radio między hubami {#robot-inventor-radio}
 
-Huby Robot Inventor mogą wysyłać sobie nawzajem krótkie sygnały drogą radiową, bez pośrednictwa MOCPilot. Sygnał ma nazwę i wartość.
+Huby Robot Inventor mogą wysyłać sobie nawzajem krótkie sygnały drogą radiową, bez pośrednictwa MOCPilot. Sygnał ma nazwę i wartość. Radio ma tylko firmware Robot Inventor: hub SPIKE Prime (firmware SPIKE Legacy i SPIKE App 3) go nie ma.
 
 #### `wyślij sygnał huba … z …` (Guru) {#block_ri_radio_transmit}
 

@@ -12,7 +12,7 @@ Bevegelsesblokker kjører en robot med to hjul, som hver drives av sin egen moto
 
 ## Slik fungerer bevegelse {#how-movement-works}
 
-- **Bevegelsesmotorer.** Som standard sitter det venstre hjulet på port **A** og det høyre på port **B**. Bruk [sett bevegelsesmotorer til](#block_ri_move_set_pair) for å velge andre porter. På en robot vender de to motorene mot hverandre, så MOCPilot dreier den høyre motsatt vei: en positiv hastighet kjører alltid roboten fremover.
+- **Bevegelsesmotorer.** Som standard sitter det venstre hjulet på port **A** og det høyre på port **B**. Bruk [sett bevegelsesmotorer til](#block_ri_move_set_pair) for å velge andre porter. På en robot vender de to motorene mot hverandre, så MOCPilot dreier den høyre motsatt vei: en positiv hastighet kjører alltid roboten fremover. På en SPIKE Prime-hub med SPIKE Legacy-fastvaren må begge motorene være av samme type.
 - **Bevegelseshastighet.** Blokker uten egen hastighet bruker bevegelseshastigheten: **50 %** til [sett bevegelseshastighet til](#block_ri_move_set_speed) endrer den.
 - **Styring** er et tall fra −100 til 100. **0** kjører rett frem. Positive verdier svinger til høyre, negative til venstre: det indre hjulet går saktere, jo mer jo nærmere ±100 styringen kommer (ved 50 går det med halv hastighet). Ved **100** eller **−100** går hjulene hver sin vei, og roboten snurrer på stedet.
 - **Enheter.** Avstander kan angis i `cm`, `tommer`, `rotasjoner` eller `grader` av motorene, og mange blokker tar også `sekunder`. Centimeter og tommer bruker avstanden per motoromdreining: **17,5 cm** som standard (Robot Inventor-hjulet), endret med [sett 1 motoromdreining til](#block_ri_move_set_distance). En negativ avstand kjører motsatt vei.

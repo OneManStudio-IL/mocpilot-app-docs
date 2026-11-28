@@ -96,11 +96,15 @@ Uruchamia sygnał o podanej nucie i od razu przechodzi dalej. Sygnał brzmi do b
 
 Odtwarza jeden z dźwięków robota zapisanych w hubie (Affirmative, Laser, Hello, Tadaa i 80 innych) i czeka, aż się skończy. Dźwięki są częścią oprogramowania huba; jeśli hub milczy, zobacz [Jeśli hub się nie uruchamia](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Huby: tylko firmware Robot Inventor. Hub SPIKE Prime (firmware SPIKE Legacy i SPIKE App 3) nie ma dźwięków robota.
+
 ### `uruchom dźwięk …` (Początkujący) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Uruchamia dźwięk robota w hubie i od razu przechodzi dalej.
+
+- Huby: tylko firmware Robot Inventor, tak jak **zagraj dźwięk … do końca**.
 
 ### `zatrzymaj wszystkie dźwięki` (hub) (Początkujący) {#block_ri_sound_stop}
 

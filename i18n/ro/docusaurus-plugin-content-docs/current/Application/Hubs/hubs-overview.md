@@ -31,7 +31,7 @@ Un **Hub** este cărămida Bluetooth a modelului: motoarele, luminile și senzor
 | LEGO® Remote Control (88010) | butoanele sale sunt intrări |
 | LEGO® WeDo 2.0 Smart Hub | 2 porturi |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 porturi, matrice de lumini, difuzor, giroscop; Bluetooth sau USB; nu este disponibil pe iPhone și iPad |
-| LEGO® SPIKE™ Prime Hub (45601) | beta; același hub ca Robot Inventor, cu firmware-ul SPIKE Legacy; Bluetooth sau USB; nu este disponibil pe iPhone și iPad |
+| LEGO® SPIKE™ Prime Hub (45601) | același hub ca Robot Inventor, cu firmware-ul SPIKE Legacy; Bluetooth sau USB; nu este disponibil pe iPhone și iPad |
 | LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | hubul SPIKE Prime sau Robot Inventor cu firmware-ul SPIKE App 3; Bluetooth Low Energy, inclusiv pe iPhone și iPad; [streaming și descărcare](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 porturi, moduri de putere |
 | BuWizz 3.0 Pro | 6 porturi, LED-uri de culoare pe porturi |

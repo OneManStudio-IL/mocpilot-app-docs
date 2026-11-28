@@ -96,11 +96,15 @@ Pornește un bip cu nota dată și merge imediat mai departe. Bipul sună până
 
 Redă unul dintre sunetele de robot stocate pe hub (Affirmative, Laser, Hello, Tadaa și încă 80) și așteaptă până se termină. Sunetele vin cu software-ul hubului; dacă hubul tace, vezi [Dacă hubul nu pornește](/docs/Application/Hubs/RobotInventorHub#restore).
 
+- Huburi: doar firmware-ul Robot Inventor. Hubul SPIKE Prime (firmware-ul SPIKE Legacy și SPIKE App 3) nu are sunete de robot.
+
 ### `pornește sunetul …` (Începător) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 Pornește un sunet de robot al hubului și merge imediat mai departe.
+
+- Huburi: doar firmware-ul Robot Inventor, ca **redă sunetul … până la final**.
 
 ### `oprește toate sunetele` (hub) (Începător) {#block_ri_sound_stop}
 

@@ -31,7 +31,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 | LEGO® Remote Control (88010) | jego przyciski są wejściami |
 | LEGO® WeDo 2.0 Smart Hub | 2 porty |
 | LEGO® Large Hub / [Robot Inventor](/docs/Application/Hubs/RobotInventorHub) (88016) | 6 portów, matryca świetlna, głośnik, żyroskop; Bluetooth lub USB; niedostępny na iPhonie i iPadzie |
-| LEGO® SPIKE™ Prime Hub (45601) | beta; ten sam hub co Robot Inventor z firmware SPIKE Legacy; Bluetooth lub USB; niedostępny na iPhonie i iPadzie |
+| LEGO® SPIKE™ Prime Hub (45601) | ten sam hub co Robot Inventor z firmware SPIKE Legacy; Bluetooth lub USB; niedostępny na iPhonie i iPadzie |
 | LEGO® SPIKE™ Prime Hub (SPIKE App 3) (45601) | hub SPIKE Prime lub Robot Inventor z firmware SPIKE App 3; Bluetooth Low Energy, także na iPhonie i iPadzie; [streaming i pobieranie](/docs/Application/Hubs/RobotInventorHub#spike-app-3) |
 | BuWizz 2.0 | 4 porty, tryby mocy |
 | BuWizz 3.0 Pro | 6 portów, kolorowe diody LED portów |

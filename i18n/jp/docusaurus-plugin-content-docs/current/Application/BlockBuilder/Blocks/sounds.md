@@ -96,11 +96,15 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ハブに保存されているロボットサウンド（Affirmative、Laser、Hello、Tadaa ほか 80 種類）の 1 つを鳴らし、終わるまで待ちます。サウンドはハブのソフトウェアに含まれています。ハブから音が出ない場合は、[ハブが起動しない場合](/docs/Application/Hubs/RobotInventorHub#restore) を参照してください。
 
+- ハブ：Robot Inventor のファームウェアのみ。SPIKE Prime のハブ（SPIKE Legacy と SPIKE App 3 のファームウェア）にはロボットサウンドがありません。
+
 ### `音を開始 …` (初心者) {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 ハブのロボットサウンドを鳴らし始め、すぐに次へ進みます。
+
+- ハブ：**音を鳴らす … 終わるまで** と同じく、Robot Inventor のファームウェアのみ。
 
 ### `すべての音を止める` (ハブ) (初心者) {#block_ri_sound_stop}
 

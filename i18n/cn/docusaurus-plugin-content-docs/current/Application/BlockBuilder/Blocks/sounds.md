@@ -96,11 +96,15 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 播放集线器上存储的某个机器人声音（Affirmative、Laser、Hello、Tadaa 以及另外 80 个），并等到它结束。这些声音随集线器软件一起提供；如果集线器不发声，请参阅[如果集线器无法启动](/docs/Application/Hubs/RobotInventorHub#restore)。
 
+- 集线器：仅限 Robot Inventor 固件。SPIKE Prime 集线器（SPIKE Legacy 和 SPIKE App 3 固件）没有机器人声音。
+
 ### `开始播放声音 …`（初学者） {#block_ri_sound_play}
 
 <img src={useBaseUrl('/img/blocks/block_ri_sound_play.svg')} alt="block_ri_sound_play.svg" />
 
 开始播放集线器的某个机器人声音，并立即继续。
+
+- 集线器：仅限 Robot Inventor 固件，与 **播放声音 … 直到播完** 相同。
 
 ### `停止所有声音`（集线器）（初学者） {#block_ri_sound_stop}
 

@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 LEGO® MINDSTORMS® Robot Inventor セット（51515）のハブは **LEGO® Technic™ Large Hub**（88016）です。A～F の 6 つのポート、5×5 のライトマトリックス、スピーカー、ジャイロ、加速度センサーを備えています。MOCPilot は Robot Inventor アプリと同じブロックでこのハブを動かし、さらにダッシュボード、ゲームパッド、プロフィール内のほかのハブといった MOCPilot ならではの機能も使えます。
 
-**SPIKE™ Prime のハブ**（45601）は同じハードウェアで、LEGO® Education のファームウェアを搭載しています。MOCPilot は 2 つの SPIKE ファームウェアに対応しています。現行の **SPIKE App 3** ファームウェアは、iPhone と iPad を含むすべてのデバイスで Bluetooth Low Energy で接続できます（[SPIKE App 3 ファームウェア](#spike-app-3) を参照）。以前の **SPIKE Legacy** ファームウェアにも対応しています（ベータ版）。[ファームウェア](#firmware) を参照してください。
+**SPIKE™ Prime のハブ**（45601）は同じハードウェアで、LEGO® Education のファームウェアを搭載しています。MOCPilot は 2 つの SPIKE ファームウェアに対応しています。現行の **SPIKE App 3** ファームウェアは、iPhone と iPad を含むすべてのデバイスで Bluetooth Low Energy で接続できます（[SPIKE App 3 ファームウェア](#spike-app-3) を参照）。以前の **SPIKE Legacy** ファームウェアにも対応しています。[ファームウェア](#firmware) を参照してください。
 
 ## できること {#features}
 
@@ -61,6 +61,8 @@ MOCPilot に **USB にハブがありません** と表示されたら、ケー�
 | [イベント](/docs/Application/BlockBuilder/Blocks/Events#robot-inventor-events) | ハブが振られた・タップされたとき、ある面が上を向いたとき、傾いたとき、フォースセンサーが押されたとき、無線信号が届いたとき |
 
 Robot Inventor アプリのコントロール、演算子、変数、リスト、私のブロックは、MOCPilot 自身の[基本ブロック](/docs/Application/BlockBuilder/Blocks/BlocksIntroducing)と同じです。一般的なハブのブロックですでにカバーされているもの（モーターの速度と位置、カラーセンサーと距離センサー、ライトマトリックス、ハブのボタン、タイマー）は、いつものカテゴリーにあります。
+
+SPIKE Prime のハブにはロボットサウンドなどのサウンドファイルも、ハブ間の無線通信もないため、**音を鳴らす** と **音を開始** のブロックと無線通信のブロックは Robot Inventor のファームウェア専用です。SPIKE Legacy ファームウェアでは、2 つの[移動モーター](/docs/Application/BlockBuilder/Blocks/Movement)を同じ種類にする必要があります。
 
 ## ハブでプログラムを実行する {#download}
 
@@ -115,7 +117,7 @@ SPIKE App 3 は、現行の LEGO® Education SPIKE™ アプリがインスト�
 MOCPilot はハブ純正の LEGO ファームウェアで動作し、それを置き換えることはありません。
 
 - **Robot Inventor のハブ**：MINDSTORMS Robot Inventor アプリのファームウェア。最新版はファームウェア 1.5.6、ハブソフトウェア 3.2.36 です。
-- **SPIKE Prime のハブ**：現行の SPIKE アプリの **SPIKE App 3** ファームウェア（**LEGO® SPIKE™ Prime Hub (SPIKE App 3)** としてハブを追加します。[SPIKE App 3 ファームウェア](#spike-app-3) を参照）、または SPIKE 2 アプリの以前の **SPIKE Legacy** ファームウェア（**LEGO® SPIKE™ Prime Hub** として追加します。ベータ版）。SPIKE App 3 ファームウェアの Robot Inventor のハブも **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** として追加します。
+- **SPIKE Prime のハブ**：現行の SPIKE アプリの **SPIKE App 3** ファームウェア（**LEGO® SPIKE™ Prime Hub (SPIKE App 3)** としてハブを追加します。[SPIKE App 3 ファームウェア](#spike-app-3) を参照）、または SPIKE 2 アプリの以前の **SPIKE Legacy** ファームウェア（**LEGO® SPIKE™ Prime Hub** として追加します）。SPIKE App 3 ファームウェアの Robot Inventor のハブも **LEGO® SPIKE™ Prime Hub (SPIKE App 3)** として追加します。
 
 ハブの準備ができると、ライトマトリックスにプログラムスロットの番号が表示されます。
 

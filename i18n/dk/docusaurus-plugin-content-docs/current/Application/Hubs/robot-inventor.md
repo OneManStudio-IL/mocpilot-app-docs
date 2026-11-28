@@ -10,7 +10,7 @@ import Screenshot from '@site/src/components/Screenshot';
 
 Hubben i sættet LEGO® MINDSTORMS® Robot Inventor (51515) er **LEGO® Technic™ Large Hub** (88016): seks porte A–F, en 5×5-lysmatrix, en højttaler, et gyroskop og et accelerometer. MOCPilot styrer den med de samme blokke som Robot Inventor-appen plus alt det, MOCPilot tilføjer: dashboardet, spilcontrolleren og profilens andre hubs.
 
-**SPIKE™ Prime-hubben** (45601) er den samme hardware med firmware fra LEGO® Education. MOCPilot understøtter begge SPIKE-firmwares: den aktuelle firmware **SPIKE App 3**, via Bluetooth Low Energy på alle enheder, også iPhone og iPad (se [Firmwaren SPIKE App 3](#spike-app-3)), og den ældre firmware **SPIKE Legacy** (beta). Se [Firmware](#firmware).
+**SPIKE™ Prime-hubben** (45601) er den samme hardware med firmware fra LEGO® Education. MOCPilot understøtter begge SPIKE-firmwares: den aktuelle firmware **SPIKE App 3**, via Bluetooth Low Energy på alle enheder, også iPhone og iPad (se [Firmwaren SPIKE App 3](#spike-app-3)), og den ældre firmware **SPIKE Legacy**. Se [Firmware](#firmware).
 
 ## Hvad den kan {#features}
 
@@ -61,6 +61,8 @@ Når profilen har en Robot Inventor- eller SPIKE Prime-hub, får paletten i Logi
 | [Begivenheder](/docs/Application/BlockBuilder/Blocks/Events#robot-inventor-events) | når hubben rystes eller bankes på, ligger på en side, vippes, når kraftsensoren trykkes, når et radiosignal kommer |
 
 Robot Inventor-appens blokke til kontrol, operatorer, variable, lister og Mine blokke er de samme som MOCPilots egne [grundblokke](/docs/Application/BlockBuilder/Blocks/BlocksIntroducing). De blokke, som de generelle hubblokke allerede dækker (motorhastighed og -position, farve- og afstandssensoren, lysmatrixen, hubknappen, timeren), ligger i deres sædvanlige kategorier.
+
+SPIKE Prime-hubben har ingen robotlyde eller andre lydfiler og ingen radio mellem hubs, så blokkene **afspil lyd** og **start lyd** og radioblokkene er kun til Robot Inventor-firmwaren. Med firmwaren SPIKE Legacy skal de to [bevægelsesmotorer](/docs/Application/BlockBuilder/Blocks/Movement) være af samme type.
 
 ## Kør programmet på hubben {#download}
 
@@ -115,7 +117,7 @@ SPIKE App 3 er den firmware, som den aktuelle LEGO® Education SPIKE™-app inst
 MOCPilot arbejder med hubbens egen LEGO-firmware og erstatter den ikke:
 
 - **Robot Inventor-hub**: firmwaren fra appen MINDSTORMS Robot Inventor. Den sidste version er firmware 1.5.6 med hubsoftware 3.2.36.
-- **SPIKE Prime-hub**: firmwaren **SPIKE App 3** fra den aktuelle SPIKE-app (tilføj hubben som **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, se [Firmwaren SPIKE App 3](#spike-app-3)) eller den ældre firmware **SPIKE Legacy** fra appen SPIKE 2 (tilføj den som **LEGO® SPIKE™ Prime Hub**, beta). En Robot Inventor-hub med firmwaren SPIKE App 3 tilføjes også som **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
+- **SPIKE Prime-hub**: firmwaren **SPIKE App 3** fra den aktuelle SPIKE-app (tilføj hubben som **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**, se [Firmwaren SPIKE App 3](#spike-app-3)) eller den ældre firmware **SPIKE Legacy** fra appen SPIKE 2 (tilføj den som **LEGO® SPIKE™ Prime Hub**). En Robot Inventor-hub med firmwaren SPIKE App 3 tilføjes også som **LEGO® SPIKE™ Prime Hub (SPIKE App 3)**.
 
 Når hubben er klar, viser den et programpladsnummer på sin lysmatrix.
 

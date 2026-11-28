@@ -343,7 +343,7 @@ Returnează accelerația hubului de-a lungul axei `x`, `y` sau `z`, așa cum o r
 
 ### Radio între huburi {#robot-inventor-radio}
 
-Huburile Robot Inventor își pot trimite unul altuia semnale scurte prin aer, fără MOCPilot la mijloc. Un semnal are un nume și o valoare.
+Huburile Robot Inventor își pot trimite unul altuia semnale scurte prin aer, fără MOCPilot la mijloc. Un semnal are un nume și o valoare. Doar firmware-ul Robot Inventor are radioul: hubul SPIKE Prime (firmware-ul SPIKE Legacy și SPIKE App 3) nu îl are.
 
 #### `transmite semnalul hubului … cu …` (Guru) {#block_ri_radio_transmit}
 

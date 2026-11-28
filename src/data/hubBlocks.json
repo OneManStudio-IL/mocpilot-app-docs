@@ -197,8 +197,8 @@
   "block_ri_move_stop": ["RI", "SPIKEP", "SPK3"],
   "block_ri_move_was_interrupted": ["RI", "SPIKEP", "SPK3"],
   "block_ri_orientation": ["RI", "SPIKEP", "SPK3"],
-  "block_ri_radio_transmit": ["RI", "SPIKEP"],
-  "block_ri_radio_value": ["RI", "SPIKEP"],
+  "block_ri_radio_transmit": ["RI"],
+  "block_ri_radio_value": ["RI"],
   "block_ri_reset_yaw": ["RI", "SPIKEP", "SPK3"],
   "block_ri_sound_beep": ["RI", "SPIKEP", "SPK3"],
   "block_ri_sound_beep_for": ["RI", "SPIKEP", "SPK3"],
@@ -212,8 +212,8 @@
   "block_ri_sound_music_rest": ["RI", "SPIKEP", "SPK3"],
   "block_ri_sound_music_set_tempo": ["RI", "SPIKEP", "SPK3"],
   "block_ri_sound_music_tempo": ["RI", "SPIKEP", "SPK3"],
-  "block_ri_sound_play": ["RI", "SPIKEP"],
-  "block_ri_sound_play_until_done": ["RI", "SPIKEP"],
+  "block_ri_sound_play": ["RI"],
+  "block_ri_sound_play_until_done": ["RI"],
   "block_ri_sound_set_effect": ["RI", "SPIKEP", "SPK3"],
   "block_ri_sound_set_volume": ["RI", "SPIKEP", "SPK3"],
   "block_ri_sound_stop": ["RI", "SPIKEP", "SPK3"],
@@ -221,7 +221,7 @@
   "block_ri_when_force": ["RI", "SPIKEP", "SPK3"],
   "block_ri_when_gesture": ["RI", "SPIKEP", "SPK3"],
   "block_ri_when_orientation": ["RI", "SPIKEP", "SPK3"],
-  "block_ri_when_radio": ["RI", "SPIKEP"],
+  "block_ri_when_radio": ["RI"],
   "block_ri_when_tilted": ["RI", "SPIKEP", "SPK3"]
  }
 }
