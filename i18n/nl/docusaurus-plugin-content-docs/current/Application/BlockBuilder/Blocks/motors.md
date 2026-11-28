@@ -19,6 +19,12 @@ Elke poort heeft een snelheid die de blokken zonder eigen snelheidsinvoer gebrui
 Dit geldt voor elke hub die MOCPilot aanstuurt: BuWizz 2, BuWizz 3, de LEGO Powered Up-hubs (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick en Mould King 4.0 / 6.0. Programma's die de Robot Inventor- of SPIKE-hub zelfstandig vanuit een programmaslot uitvoert, gebruiken ook 75 %.
 :::
 
+:::info Standaardstop: rem
+Totdat **stel motor in op … bij stop** het wijzigt, stopt een motor met **rem**, net als in de apps LEGO® SPIKE™ en Robot Inventor: aan het einde van **uitvoeren … voor** en **gaan … naar positie**, en met **stop motor**. Dit geldt voor motoren met encoder op de LEGO Powered Up-hubs, voor de Robot Inventor- en SPIKE-hubs en voor SBrick. Eenvoudige motoren zonder encoder, zoals treinmotoren, stoppen zoals voorheen. Kies **positie vasthouden** of **uitrollen** met **stel motor in op … bij stop**.
+
+Op de LEGO Powered Up-hubs (Technic Hub, City Hub, BOOST Move Hub) wachten de motorblokken tot de hub meldt dat de beweging klaar is, net als op de Robot Inventor-hub, zodat het volgende blok het einde van de beweging niet afkapt.
+:::
+
 ### `stel snelheid in op …` (Gevorderd) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Stelt de snelheid in (van −100 tot 100 %) die **start motor** en **uitvoeren … voor** op deze poorten gebruiken. Dit blok start de motor niet zelf. Zonder dit blok is de snelheid 75 %, en een stop zet hem niet terug.
@@ -96,7 +102,7 @@ Bepaalt het midden en de slag van een stuurheugel.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Bepaalt wat de motor doet als hij stopt.
 
-- `rem`: stopt snel.
+- `rem`: stopt snel. Dit is de standaard totdat dit blok het wijzigt.
 - `positie vasthouden`: houdt actief zijn positie vast (handig voor besturing).
 - `uitrollen`: draait vrij uit.
 - Alleen motoren met encoder.

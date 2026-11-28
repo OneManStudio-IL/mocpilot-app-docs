@@ -19,6 +19,12 @@ Each port has a speed that the blocks without a speed input of their own use (**
 This applies to every hub MOCPilot drives: BuWizz 2, BuWizz 3, the LEGO Powered Up hubs (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick and Mould King 4.0 / 6.0. Programs that the Robot Inventor or SPIKE hub runs by itself from a slot use 75 % too.
 :::
 
+:::info Default stop: brake
+Until **set motor to … at stop** changes it, a motor stops with **brake**, as in the LEGO® SPIKE™ and Robot Inventor apps: at the end of **run … for** and **go … to position**, and with **stop motor**. This applies to encoder motors on the LEGO Powered Up hubs, to the Robot Inventor and SPIKE hubs and to SBrick. Simple motors without an encoder, such as train motors, stop as before. Choose **hold position** or **coast** with **set motor to … at stop**.
+
+On the LEGO Powered Up hubs (Technic Hub, City Hub, BOOST Move Hub), the motor blocks wait until the hub reports that the move is done, as on the Robot Inventor hub, so the next block doesn't cut off the end of the move.
+:::
+
 ### `set speed to …` (Advanced) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Sets the speed (from −100 to 100 %) that **start motor** and **run … for** use on these ports. This block doesn't start the motor by itself. Without it the speed is 75 %, and a stop doesn't reset it.
@@ -96,7 +102,7 @@ Finds the center and the travel of a steering rack.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Chooses what the motor does when it stops.
 
-- `brake`: stops quickly.
+- `brake`: stops quickly. This is the default until this block changes it.
 - `hold position`: actively holds its position (useful for steering).
 - `coast`: spins down freely.
 - Encoder motors only.

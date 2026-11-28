@@ -19,6 +19,12 @@ Cada porta tem uma velocidade que os blocos sem entrada de velocidade própria u
 Isso vale para todos os hubs que o MOCPilot controla: BuWizz 2, BuWizz 3, os hubs LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick e Mould King 4.0 / 6.0. Os programas que o hub Robot Inventor ou SPIKE executa sozinho a partir de um slot também usam 75 %.
 :::
 
+:::info Parada padrão: freio
+Até que **definir motor para … ao parar** o altere, um motor para com **freio**, como nos apps LEGO® SPIKE™ e Robot Inventor: no fim de **executar … por** e **ir … para a posição**, e com **parar motor**. Isso vale para motores com encoder nos hubs LEGO Powered Up, para os hubs Robot Inventor e SPIKE e para o SBrick. Motores simples sem encoder, como os motores de trem, param como antes. Escolha **manter posição** ou **rolamento livre** com **definir motor para … ao parar**.
+
+Nos hubs LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub), os blocos de motor esperam até que o hub informe que o movimento terminou, como no hub Robot Inventor, para que o próximo bloco não corte o fim do movimento.
+:::
+
 ### `definir velocidade para …` (Avançado) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Define a velocidade (de −100 a 100 %) que **iniciar motor** e **executar … por** usam nestas portas. Este bloco não liga o motor sozinho. Sem ele, a velocidade é 75 %, e uma parada não a redefine.
@@ -96,7 +102,7 @@ Encontra o centro e o curso de uma cremalheira de direção.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Escolhe o que o motor faz quando para.
 
-- `freio`: para rapidamente.
+- `freio`: para rapidamente. Este é o padrão até que este bloco o altere.
 - `manter posição`: mantém ativamente a posição (útil para a direção).
 - `rolamento livre`: desacelera livremente.
 - Só motores com encoder.

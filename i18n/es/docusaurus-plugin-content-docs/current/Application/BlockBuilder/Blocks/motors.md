@@ -19,6 +19,12 @@ Cada puerto tiene una velocidad que usan los bloques sin entrada de velocidad pr
 Esto se aplica a todos los hubs que maneja MOCPilot: BuWizz 2, BuWizz 3, los hubs LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick y Mould King 4.0 / 6.0. Los programas que el hub Robot Inventor o SPIKE ejecuta por sí solo desde una ranura de programa también usan el 75 %.
 :::
 
+:::info Parada predeterminada: freno
+Hasta que **establecer motor en … al detenerse** lo cambia, un motor se detiene con **freno**, como en las apps LEGO® SPIKE™ y Robot Inventor: al final de **ejecutar … durante** y de **ir … a la posición**, y con **detener motor**. Esto se aplica a los motores con encoder en los hubs LEGO Powered Up, a los hubs Robot Inventor y SPIKE y a SBrick. Los motores simples sin encoder, como los motores de tren, se detienen como antes. Elige **mantener posición** o **deslizamiento** con **establecer motor en … al detenerse**.
+
+En los hubs LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub), los bloques de motor esperan a que el hub informe de que el movimiento ha terminado, como en el hub Robot Inventor, para que el siguiente bloque no corte el final del movimiento.
+:::
+
 ### `establecer velocidad a …` (Avanzado) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Fija la velocidad (de −100 a 100 %) que usan **iniciar motor** y **ejecutar … durante** en estos puertos. Este bloque no arranca el motor por sí solo. Sin él, la velocidad es del 75 %, y una parada no la restablece.
@@ -96,7 +102,7 @@ Encuentra el centro y el recorrido de una cremallera de dirección.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Elige qué hace el motor cuando se detiene.
 
-- `freno`: se detiene rápidamente.
+- `freno`: se detiene rápidamente. Es el valor predeterminado hasta que este bloque lo cambia.
 - `mantener posición`: mantiene activamente su posición (útil para la dirección).
 - `deslizamiento`: gira libremente hasta pararse.
 - Solo motores con encoder.

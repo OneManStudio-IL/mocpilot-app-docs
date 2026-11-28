@@ -19,6 +19,12 @@ Chaque port a une vitesse qu’utilisent les blocs qui n’ont pas leur propre e
 Cela s’applique à tous les hubs que pilote MOCPilot : BuWizz 2, BuWizz 3, les hubs LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick et Mould King 4.0 / 6.0. Les programmes que le hub Robot Inventor ou SPIKE exécute seul depuis un emplacement de programme utilisent aussi 75 %.
 :::
 
+:::info Arrêt par défaut : frein
+Tant que **régler le moteur sur … à l'arrêt** ne le modifie pas, un moteur s’arrête avec **frein**, comme dans les applications LEGO® SPIKE™ et Robot Inventor : à la fin des blocs **exécuter … pendant** et **aller … à la position**, ainsi qu’avec **arrêter le moteur**. Cela s’applique aux moteurs à encodeur des hubs LEGO Powered Up, aux hubs Robot Inventor et SPIKE et à SBrick. Les moteurs simples sans encodeur, comme les moteurs de train, s’arrêtent comme avant. Choisissez **maintenir la position** ou **roue libre** avec **régler le moteur sur … à l'arrêt**.
+
+Sur les hubs LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub), les blocs moteur attendent que le hub signale que le mouvement est terminé, comme sur le hub Robot Inventor, afin que le bloc suivant ne coupe pas la fin du mouvement.
+:::
+
 ### `définir la vitesse à …` (Avancé) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Règle la vitesse (de −100 à 100 %) qu’utilisent **démarrer le moteur** et **exécuter … pendant** sur ces ports. Ce bloc ne démarre pas le moteur à lui seul. Sans lui, la vitesse est de 75 %, et un arrêt ne la réinitialise pas.
@@ -96,7 +102,7 @@ Trouve le centre et la course d’une crémaillère de direction.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Choisit ce que fait le moteur lorsqu’il s’arrête.
 
-- `frein` : s’arrête rapidement.
+- `frein` : s’arrête rapidement. C’est le réglage par défaut tant que ce bloc ne le modifie pas.
 - `maintenir la position` : maintient activement sa position (utile pour la direction).
 - `roue libre` : ralentit librement.
 - Moteurs à encodeur uniquement.

@@ -19,6 +19,12 @@ Jokaisella portilla on nopeus, jota käyttävät lohkot, joilla ei ole omaa nope
 Tämä koskee kaikkia hubeja, joita MOCPilot ohjaa: BuWizz 2, BuWizz 3, LEGO Powered Up -hubit (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick ja Mould King 4.0 / 6.0. Myös ohjelmat, joita Robot Inventor- tai SPIKE-hubi ajaa itsenäisesti ohjelmapaikasta, käyttävät 75 %:n nopeutta.
 :::
 
+:::info Oletuspysäytys: jarru
+Kunnes **aseta moottori … pysähdyksissä** -lohko muuttaa sitä, moottori pysähtyy tavalla **jarru**, kuten LEGO® SPIKE™- ja Robot Inventor -sovelluksissa: lohkojen **aja … ajaksi** ja **mene … asemaan** lopussa sekä lohkolla **pysäytä moottori**. Tämä koskee LEGO Powered Up -hubien kulma-anturillisia moottoreita, Robot Inventor- ja SPIKE-hubeja sekä SBrick-hubia. Yksinkertaiset moottorit ilman kulma-anturia, kuten junamoottorit, pysähtyvät kuten ennenkin. Valitse **pidä asento** tai **vapaa rullaus** lohkolla **aseta moottori … pysähdyksissä**.
+
+LEGO Powered Up -hubeissa (Technic Hub, City Hub, BOOST Move Hub) moottorilohkot odottavat, kunnes hubi ilmoittaa liikkeen valmistuneen, kuten Robot Inventor -hubissa, jotta seuraava lohko ei katkaise liikkeen loppua.
+:::
+
 ### `aseta nopeus …` (Edistynyt) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Asettaa nopeuden (−100…100 %), jota **käynnistä moottori** ja **aja … ajaksi** käyttävät näissä porteissa. Tämä lohko ei itse käynnistä moottoria. Ilman sitä nopeus on 75 %, eikä pysäytys nollaa sitä.
@@ -96,7 +102,7 @@ Etsii ohjaustangon keskikohdan ja liikeradan.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Valitsee, mitä moottori tekee pysähtyessään.
 
-- `jarru`: pysähtyy nopeasti.
+- `jarru`: pysähtyy nopeasti. Tämä on oletus, kunnes tämä lohko muuttaa sitä.
 - `pidä asento`: pitää aktiivisesti asentonsa (hyödyllinen ohjauksessa).
 - `vapaa rullaus`: pyörii vapaasti pysähdyksiin.
 - Vain kulma-anturilliset moottorit.

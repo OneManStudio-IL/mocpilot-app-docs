@@ -19,6 +19,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Це діє для всіх хабів, якими керує MOCPilot: BuWizz 2, BuWizz 3, хаби LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick і Mould King 4.0 / 6.0. Програми, які хаб Robot Inventor або SPIKE виконує сам зі слота, теж використовують 75 %.
 :::
 
+:::info Зупинка за замовчуванням: гальмо
+Доки блок **встановити мотор на … при зупинці** це не змінить, мотор зупиняється в режимі **гальмо** — як у застосунках LEGO® SPIKE™ і Robot Inventor: наприкінці блоків **запустити … протягом** і **йти … до позиції**, а також за блоком **зупинити мотор**. Це діє для моторів з енкодером на хабах LEGO Powered Up, для хабів Robot Inventor і SPIKE та для SBrick. Прості мотори без енкодера, наприклад мотори потягів, зупиняються як раніше. Режим **утримати позицію** або **вільний рух** вибирається блоком **встановити мотор на … при зупинці**.
+
+На хабах LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub) блоки моторів чекають, доки хаб не повідомить, що рух завершено, — як на хабі Robot Inventor, — щоб наступний блок не обрізав кінець руху.
+:::
+
 ### `встановити швидкість на …` (Просунутий) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Задає швидкість (від −100 до 100 %), з якою на цих портах працюють **запустити мотор** і **запустити … протягом**. Сам блок мотор не запускає. Без нього швидкість дорівнює 75 %, і зупинка її не скидає.
@@ -96,7 +102,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Визначає, що робить мотор під час зупинки.
 
-- `гальмо`: швидко зупиняється.
+- `гальмо`: швидко зупиняється. Це режим за замовчуванням, доки цей блок його не змінить.
 - `утримати позицію`: активно утримує позицію (корисно для керма).
 - `вільний рух`: вільно зупиняється за інерцією.
 - Лише мотори з енкодером.

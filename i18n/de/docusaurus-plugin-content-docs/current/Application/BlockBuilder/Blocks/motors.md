@@ -19,6 +19,12 @@ Jeder Port hat eine Geschwindigkeit, die die Blöcke ohne eigenen Geschwindigkei
 Das gilt für jeden Hub, den MOCPilot steuert: BuWizz 2, BuWizz 3, die LEGO Powered Up-Hubs (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick und Mould King 4.0 / 6.0. Programme, die der Robot Inventor- oder SPIKE-Hub selbst aus einem Slot ausführt, verwenden ebenfalls 75 %.
 :::
 
+:::info Standardstopp: Bremsen
+Bis **Motor einstellen auf … beim Anhalten** es ändert, stoppt ein Motor mit **Bremsen**, wie in den Apps LEGO® SPIKE™ und Robot Inventor: am Ende von **laufen … für** und **gehen … zur Position** sowie mit **Motor stoppen**. Das gilt für Encoder-Motoren an den LEGO Powered Up-Hubs, für die Robot Inventor- und SPIKE-Hubs und für SBrick. Einfache Motoren ohne Encoder, etwa Zugmotoren, stoppen wie bisher. **Position halten** oder **Ausrollen** lässt sich mit **Motor einstellen auf … beim Anhalten** wählen.
+
+An den LEGO Powered Up-Hubs (Technic Hub, City Hub, BOOST Move Hub) warten die Motorblöcke, bis der Hub meldet, dass die Bewegung abgeschlossen ist, wie beim Robot Inventor-Hub, damit der nächste Block das Ende der Bewegung nicht abschneidet.
+:::
+
 ### `Geschwindigkeit einstellen auf …` (Fortgeschritten) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Legt die Geschwindigkeit (von −100 bis 100 %) fest, die **Motor starten** und **laufen … für** an diesen Ports verwenden. Dieser Block startet den Motor nicht selbst. Ohne ihn beträgt die Geschwindigkeit 75 %, und ein Stopp setzt sie nicht zurück.
@@ -96,7 +102,7 @@ Ermittelt die Mitte und den Stellweg einer Lenkzahnstange.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Legt fest, was der Motor tut, wenn er stoppt.
 
-- `Bremsen`: hält schnell an.
+- `Bremsen`: hält schnell an. Das ist die Standardeinstellung, bis dieser Block sie ändert.
 - `Position halten`: hält seine Position aktiv (nützlich für die Lenkung).
 - `Ausrollen`: läuft frei aus.
 - Nur Encoder-Motoren.

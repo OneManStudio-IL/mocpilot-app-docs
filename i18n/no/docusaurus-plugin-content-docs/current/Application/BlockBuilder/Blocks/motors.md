@@ -19,6 +19,12 @@ Hver port har en hastighet som blokkene uten eget hastighetsfelt bruker (**start
 Dette gjelder alle hubber MOCPilot styrer: BuWizz 2, BuWizz 3, LEGO Powered Up-hubbene (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick og Mould King 4.0 / 6.0. Programmer som Robot Inventor- eller SPIKE-huben kjører selv fra en programplass, bruker også 75 %.
 :::
 
+:::info Standardstopp: brems
+Til **sett motor til … ved stopp** endrer det, stopper en motor med **brems**, som i LEGO® SPIKE™- og Robot Inventor-appene: på slutten av **kjør … i** og **gå … til posisjon**, og med **stopp motor**. Dette gjelder motorer med enkoder på LEGO Powered Up-hubbene, Robot Inventor- og SPIKE-hubbene og SBrick. Enkle motorer uten enkoder, som togmotorer, stopper som før. Velg **hold posisjon** eller **frirulling** med **sett motor til … ved stopp**.
+
+På LEGO Powered Up-hubbene (Technic Hub, City Hub, BOOST Move Hub) venter motorblokkene til huben melder at bevegelsen er ferdig, som på Robot Inventor-huben, slik at neste blokk ikke kutter av slutten av bevegelsen.
+:::
+
 ### `sett hastighet til …` (Avansert) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Angir hastigheten (fra −100 til 100 %) som **start motor** og **kjør … i** bruker på disse portene. Blokken starter ikke motoren av seg selv. Uten den er hastigheten 75 %, og en stopp nullstiller den ikke.
@@ -96,7 +102,7 @@ Finner midtpunktet og vandringen til en styretannstang.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Velger hva motoren gjør når den stopper.
 
-- `brems`: stopper raskt.
+- `brems`: stopper raskt. Dette er standard til denne blokken endrer det.
 - `hold posisjon`: holder posisjonen aktivt (nyttig for styring).
 - `frirulling`: snurrer fritt til den stopper.
 - Bare motorer med enkoder.

@@ -19,6 +19,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 这适用于 MOCPilot 驱动的所有集线器：BuWizz 2、BuWizz 3、LEGO Powered Up 集线器（Technic Hub、City Hub、BOOST Move Hub、Technic Move Hub）、WeDo 2.0、SPIKE / Robot Inventor、SBrick 以及 Mould King 4.0 / 6.0。Robot Inventor 或 SPIKE 集线器从程序槽自行运行的程序也使用 75 %。
 :::
 
+:::info 默认停止方式：刹车
+在**设置电机为 … 停止时**更改之前，电机以**刹车**方式停止，与 LEGO® SPIKE™ 和 Robot Inventor 应用一样：在**运行 … 持续 …**和**前进 … 到位置 …**结束时，以及执行**停止电机**时。这适用于 LEGO Powered Up 集线器上的编码器电机、Robot Inventor 和 SPIKE 集线器以及 SBrick。没有编码器的普通电机（例如火车电机）仍像以前一样停止。可以用**设置电机为 … 停止时**选择**保持位置**或**惯性滑行**。
+
+在 LEGO Powered Up 集线器（Technic Hub、City Hub、BOOST Move Hub）上，电机积木会等到集线器报告动作完成，与 Robot Inventor 集线器上一样，因此下一个积木不会截断动作的结尾。
+:::
+
 ### `设置速度为 …`（进阶） {#block_hubs_all_motors_port_set_motor_speed}
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
@@ -120,7 +126,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 选择电机停止时的行为。
 
-- `刹车`：快速停止。
+- `刹车`：快速停止。在此积木更改之前，这是默认设置。
 - `保持位置`：主动保持当前位置（适合转向）。
 - `惯性滑行`：自由减速停转。
 - 仅限编码器电机。

@@ -19,6 +19,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 これは MOCPilot が制御するすべてのハブに当てはまります：BuWizz 2、BuWizz 3、LEGO Powered Up のハブ（Technic Hub、City Hub、BOOST Move Hub、Technic Move Hub）、WeDo 2.0、SPIKE / Robot Inventor、SBrick、Mould King 4.0 / 6.0。Robot Inventor や SPIKE のハブがプログラムスロットから単独で実行するプログラムも 75 % を使います。
 :::
 
+:::info 既定の停止方法：ブレーキ
+**モーターを設定 … 停止時** で変えるまでは、モーターは LEGO® SPIKE™ や Robot Inventor のアプリと同じく **ブレーキ** で止まります。**実行 … の間** と **進む … 位置へ** の終わり、および **モーターを停止** のときです。これは LEGO Powered Up のハブのエンコーダー付きモーター、Robot Inventor と SPIKE のハブ、SBrick に当てはまります。列車用モーターなど、エンコーダーのないシンプルなモーターは従来どおりに止まります。**位置を保持** や **慣性滑走** は **モーターを設定 … 停止時** で選べます。
+
+LEGO Powered Up のハブ（Technic Hub、City Hub、BOOST Move Hub）では、Robot Inventor のハブと同じく、モーターのブロックはハブが動作の完了を報告するまで待つため、次のブロックが動作の終わりを途中で打ち切ることはありません。
+:::
+
 ### `速度を設定 …` (上級者) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 これらのポートで **モーターを起動** と **実行 … の間** が使う速度（−100～100 %）を設定します。このブロックだけではモーターは動き出しません。このブロックを使わなければ速度は 75 % で、停止してもリセットされません。
@@ -96,7 +102,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 モーターが止まるときの動作を選びます。
 
-- `ブレーキ`：すばやく止まります。
+- `ブレーキ`：すばやく止まります。このブロックで変えるまでは、これが既定です。
 - `位置を保持`：位置を積極的に保ちます（ステアリングに便利です）。
 - `慣性滑走`：惰性で回りながら止まります。
 - エンコーダー付きモーター専用です。

@@ -19,6 +19,12 @@ Každý port má rychlost, kterou používají bloky bez vlastního vstupu rychl
 Platí to pro všechny huby, které MOCPilot ovládá: BuWizz 2, BuWizz 3, huby LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick a Mould King 4.0 / 6.0. Programy, které hub Robot Inventor nebo SPIKE spouští sám ze slotu, také používají 75 %.
 :::
 
+:::info Výchozí zastavení: brzda
+Dokud to blok **nastavit motor na … při zastavení** nezmění, motor zastavuje režimem **brzda**, stejně jako v aplikacích LEGO® SPIKE™ a Robot Inventor: na konci bloků **běžet … po dobu** a **jít … do polohy** a při bloku **zastavit motor**. Platí to pro motory s enkodérem na hubech LEGO Powered Up, pro huby Robot Inventor a SPIKE a pro SBrick. Jednoduché motory bez enkodéru, například vlakové motory, zastavují jako dřív. Režim **udržet pozici** nebo **plachtění** zvolíte blokem **nastavit motor na … při zastavení**.
+
+Na hubech LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub) bloky motorů čekají, až hub ohlásí dokončení pohybu, stejně jako na hubu Robot Inventor, takže další blok neodřízne konec pohybu.
+:::
+
 ### `nastavit rychlost na …` (Pokročilý) {#block_hubs_all_motors_port_set_motor_speed}
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
@@ -120,7 +126,7 @@ Najde střed a rozsah pohybu hřebenu řízení.
 
 Určuje, co motor udělá, když se zastaví.
 
-- `brzda`: zastaví rychle.
+- `brzda`: zastaví rychle. Je to výchozí nastavení, dokud ho tento blok nezmění.
 - `udržet pozici`: aktivně drží svou polohu (užitečné pro řízení).
 - `plachtění`: volně doběhne.
 - Jen motory s enkodérem.

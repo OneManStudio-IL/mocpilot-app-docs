@@ -19,6 +19,12 @@ Hver port har en hastighed, som blokkene uden deres eget hastighedsinput bruger 
 Det gælder alle hubs, som MOCPilot styrer: BuWizz 2, BuWizz 3, LEGO Powered Up-hubbene (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick og Mould King 4.0 / 6.0. Programmer, som Robot Inventor- eller SPIKE-hubben selv kører fra en programplads, bruger også 75 %.
 :::
 
+:::info Standardstop: bremse
+Indtil **indstil motor til … ved stop** ændrer det, stopper en motor med **bremse**, ligesom i appene LEGO® SPIKE™ og Robot Inventor: i slutningen af **kør … i** og **gå … til position** og med **stop motor**. Det gælder encodermotorer på LEGO Powered Up-hubbene, Robot Inventor- og SPIKE-hubbene og SBrick. Simple motorer uden encoder, for eksempel togmotorer, stopper som før. Vælg **hold position** eller **rulle frit** med **indstil motor til … ved stop**.
+
+På LEGO Powered Up-hubbene (Technic Hub, City Hub, BOOST Move Hub) venter motorblokkene, indtil hubben melder, at bevægelsen er færdig, ligesom på Robot Inventor-hubben, så den næste blok ikke afbryder slutningen af bevægelsen.
+:::
+
 ### `indstil hastighed til …` (Avanceret) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Indstiller den hastighed (fra −100 til 100 %), som **start motor** og **kør … i** bruger på disse porte. Blokken starter ikke selv motoren. Uden den er hastigheden 75 %, og et stop nulstiller den ikke.
@@ -96,7 +102,7 @@ Finder midten og vandringen for en styretandstang.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Vælger, hvad motoren gør, når den stopper.
 
-- `bremse`: stopper hurtigt.
+- `bremse`: stopper hurtigt. Det er standarden, indtil denne blok ændrer det.
 - `hold position`: holder aktivt sin position (nyttigt til styring).
 - `rulle frit`: løber frit ud.
 - Kun encodermotorer.

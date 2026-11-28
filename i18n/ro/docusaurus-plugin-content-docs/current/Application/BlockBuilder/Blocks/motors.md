@@ -19,6 +19,12 @@ Fiecare port are o viteză pe care o folosesc blocurile fără câmp propriu de 
 Acest lucru se aplică tuturor huburilor pe care le controlează MOCPilot: BuWizz 2, BuWizz 3, huburile LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick și Mould King 4.0 / 6.0. Programele pe care hubul Robot Inventor sau SPIKE le rulează singur dintr-un slot folosesc tot 75 %.
 :::
 
+:::info Oprire implicită: frână
+Până când **setează motorul la … la oprire** o schimbă, un motor se oprește cu **frână**, ca în aplicațiile LEGO® SPIKE™ și Robot Inventor: la sfârșitul blocurilor **rulează … pentru** și **mergi … la poziție** și cu **oprește motorul**. Acest lucru se aplică motoarelor cu encoder de pe huburile LEGO Powered Up, huburilor Robot Inventor și SPIKE și hubului SBrick. Motoarele simple fără encoder, cum sunt motoarele de tren, se opresc ca înainte. Alege **menține poziția** sau **rulare liberă** cu **setează motorul la … la oprire**.
+
+Pe huburile LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub), blocurile de motor așteaptă până când hubul raportează că mișcarea s-a terminat, ca pe hubul Robot Inventor, astfel încât următorul bloc să nu taie finalul mișcării.
+:::
+
 ### `setează viteza la …` (Avansat) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Setează viteza (de la −100 la 100 %) pe care o folosesc **pornește motorul** și **rulează … pentru** pe aceste porturi. Blocul nu pornește singur motorul. Fără el viteza este 75 %, iar o oprire nu o resetează.
@@ -96,7 +102,7 @@ Găsește centrul și cursa unei cremaliere de direcție.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Alege ce face motorul când se oprește.
 
-- `frână`: se oprește rapid.
+- `frână`: se oprește rapid. Aceasta este valoarea implicită până când acest bloc o schimbă.
 - `menține poziția`: își menține activ poziția (util pentru direcție).
 - `rulare liberă`: se oprește liber, din inerție.
 - Doar motoare cu encoder.

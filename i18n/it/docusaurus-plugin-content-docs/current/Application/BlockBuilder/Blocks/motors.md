@@ -19,6 +19,12 @@ Ogni porta ha una velocità usata dai blocchi che non hanno un proprio ingresso 
 Vale per tutti gli hub che MOCPilot controlla: BuWizz 2, BuWizz 3, gli hub LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick e Mould King 4.0 / 6.0. Anche i programmi che l'hub Robot Inventor o SPIKE esegue da solo da uno slot programma usano il 75 %.
 :::
 
+:::info Arresto predefinito: freno
+Finché **imposta motore a … all'arresto** non lo cambia, un motore si ferma con **freno**, come nelle app LEGO® SPIKE™ e Robot Inventor: alla fine dei blocchi **eseguire … per** e **vai … alla posizione** e con il blocco **fermare motore**. Vale per i motori con encoder sugli hub LEGO Powered Up, per gli hub Robot Inventor e SPIKE e per SBrick. I motori semplici senza encoder, come i motori dei treni, si fermano come prima. Scegli **mantieni posizione** o **inerzia** con **imposta motore a … all'arresto**.
+
+Sugli hub LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub), i blocchi motore aspettano che l'hub segnali che il movimento è terminato, come sull'hub Robot Inventor, così il blocco successivo non taglia la fine del movimento.
+:::
+
 ### `imposta velocità a …` (Avanzato) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Imposta la velocità (da −100 a 100 %) usata da **avvia motore** ed **eseguire … per** su queste porte. Questo blocco da solo non avvia il motore. Senza questo blocco la velocità è 75 %, e un arresto non la azzera.
@@ -96,7 +102,7 @@ Trova il centro e la corsa di una cremagliera dello sterzo.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Sceglie che cosa fa il motore quando si ferma.
 
-- `freno`: si ferma rapidamente.
+- `freno`: si ferma rapidamente. È l'impostazione predefinita finché questo blocco non la cambia.
 - `mantieni posizione`: mantiene attivamente la sua posizione (utile per lo sterzo).
 - `inerzia`: rallenta liberamente fino a fermarsi.
 - Solo motori con encoder.

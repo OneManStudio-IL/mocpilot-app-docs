@@ -19,6 +19,12 @@ Każdy port ma prędkość, której używają bloki bez własnego pola prędkoś
 Dotyczy to każdego huba, którym steruje MOCPilot: BuWizz 2, BuWizz 3, huby LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick i Mould King 4.0 / 6.0. Programy, które hub Robot Inventor lub SPIKE wykonuje samodzielnie ze slotu programu, też używają 75 %.
 :::
 
+:::info Domyślne zatrzymanie: hamulec
+Dopóki blok **ustaw silnik na … przy zatrzymaniu** tego nie zmieni, silnik zatrzymuje się w trybie **hamulec**, tak jak w aplikacjach LEGO® SPIKE™ i Robot Inventor: na końcu bloków **uruchom … przez** i **iść … do pozycji** oraz po bloku **zatrzymaj silnik**. Dotyczy to silników z enkoderem na hubach LEGO Powered Up, hubów Robot Inventor i SPIKE oraz SBrick. Proste silniki bez enkodera, na przykład silniki pociągów, zatrzymują się tak jak wcześniej. Tryb **utrzymaj pozycję** lub **toczenie** wybierzesz blokiem **ustaw silnik na … przy zatrzymaniu**.
+
+Na hubach LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub) bloki silników czekają, aż hub zgłosi zakończenie ruchu, tak jak na hubie Robot Inventor, dzięki czemu następny blok nie ucina końca ruchu.
+:::
+
 ### `ustaw prędkość na …` (Zaawansowany) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Ustawia prędkość (od −100 do 100 %), z jaką na tych portach działają bloki **uruchom silnik** i **uruchom … przez**. Sam blok nie uruchamia silnika. Bez niego prędkość wynosi 75 %, a zatrzymanie jej nie resetuje.
@@ -96,7 +102,7 @@ Wyznacza środek i zakres ruchu zębatki układu kierowniczego.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Określa, co robi silnik, gdy się zatrzymuje.
 
-- `hamulec`: zatrzymuje się szybko.
+- `hamulec`: zatrzymuje się szybko. To ustawienie domyślne, dopóki ten blok go nie zmieni.
 - `utrzymaj pozycję`: aktywnie utrzymuje swoją pozycję (przydatne przy skręcaniu).
 - `toczenie`: swobodnie wytraca prędkość.
 - Tylko silniki z enkoderem.

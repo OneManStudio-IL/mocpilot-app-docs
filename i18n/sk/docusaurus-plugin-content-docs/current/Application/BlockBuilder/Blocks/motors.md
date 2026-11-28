@@ -19,6 +19,12 @@ Každý port má rýchlosť, ktorú používajú bloky bez vlastného políčka 
 Platí to pre všetky huby, ktoré MOCPilot ovláda: BuWizz 2, BuWizz 3, huby LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick a Mould King 4.0 / 6.0. Programy, ktoré hub Robot Inventor alebo SPIKE spúšťa sám zo slotu, tiež používajú 75 %.
 :::
 
+:::info Predvolené zastavenie: brzda
+Kým to blok **nastaviť motor na … pri zastavení** nezmení, motor zastavuje režimom **brzda**, rovnako ako v aplikáciách LEGO® SPIKE™ a Robot Inventor: na konci blokov **spustiť … na** a **ísť … na pozíciu** a pri bloku **zastaviť motor**. Platí to pre motory s enkodérom na huboch LEGO Powered Up, pre huby Robot Inventor a SPIKE a pre SBrick. Jednoduché motory bez enkodéra, napríklad vlakové motory, zastavujú ako predtým. Režim **držať polohu** alebo **dobeh** zvolíte blokom **nastaviť motor na … pri zastavení**.
+
+Na huboch LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub) bloky motorov čakajú, kým hub ohlási dokončenie pohybu, rovnako ako na hube Robot Inventor, takže ďalší blok neodreže koniec pohybu.
+:::
+
 ### `nastaviť rýchlosť na …` (Pokročilý) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Nastaví rýchlosť (od −100 do 100 %), ktorú na týchto portoch používajú bloky **spustiť motor** a **spustiť … na**. Samotný blok motor nespustí. Bez neho je rýchlosť 75 % a zastavenie ju neresetuje.
@@ -96,7 +102,7 @@ Zistí stred a rozsah pohybu hrebeňa riadenia.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Určí, čo motor urobí, keď sa zastaví.
 
-- `brzda`: rýchlo zastaví.
+- `brzda`: rýchlo zastaví. Je to predvolené nastavenie, kým ho tento blok nezmení.
 - `držať polohu`: aktívne drží svoju polohu (užitočné pri riadení).
 - `dobeh`: voľne dobehne.
 - Iba motory s enkodérom.

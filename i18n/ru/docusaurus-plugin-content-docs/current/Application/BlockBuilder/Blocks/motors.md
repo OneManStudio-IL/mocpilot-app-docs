@@ -19,6 +19,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Это действует для всех хабов, которыми управляет MOCPilot: BuWizz 2, BuWizz 3, хабы LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick и Mould King 4.0 / 6.0. Программы, которые хаб Robot Inventor или SPIKE выполняет сам из слота, тоже используют 75 %.
 :::
 
+:::info Остановка по умолчанию: тормоз
+Пока блок **установить мотор на … при остановке** это не изменит, мотор останавливается в режиме **тормоз** — как в приложениях LEGO® SPIKE™ и Robot Inventor: в конце блоков **запустить … в течение** и **идти … в позицию**, а также по блоку **остановить мотор**. Это действует для моторов с энкодером на хабах LEGO Powered Up, для хабов Robot Inventor и SPIKE и для SBrick. Простые моторы без энкодера, например моторы поездов, останавливаются как раньше. Режим **удерживать позицию** или **накат** выбирается блоком **установить мотор на … при остановке**.
+
+На хабах LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub) блоки моторов ждут, пока хаб не сообщит, что движение завершено, — как на хабе Robot Inventor, — чтобы следующий блок не обрезал конец движения.
+:::
+
 ### `установить скорость на …` (Продвинутый) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Задаёт скорость (от −100 до 100 %), с которой на этих портах работают **запустить мотор** и **запустить … в течение**. Сам по себе блок мотор не запускает. Без него скорость равна 75 %, и остановка её не сбрасывает.
@@ -96,7 +102,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Определяет, что делает мотор при остановке.
 
-- `тормоз` — быстро останавливается.
+- `тормоз` — быстро останавливается. Это режим по умолчанию, пока этот блок его не изменит.
 - `удерживать позицию` — активно держит положение (удобно для руля).
 - `накат` — свободно останавливается сам.
 - Только моторы с энкодером.

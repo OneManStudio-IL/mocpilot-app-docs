@@ -19,6 +19,12 @@ Varje port har en hastighet som används av de block som saknar ett eget hastigh
 Detta gäller alla hubbar som MOCPilot styr: BuWizz 2, BuWizz 3, LEGO Powered Up-hubbarna (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick och Mould King 4.0 / 6.0. Program som Robot Inventor- eller SPIKE-hubben kör på egen hand från en programplats använder också 75 %.
 :::
 
+:::info Standardstopp: broms
+Tills **ställ in motor på … vid stopp** ändrar det, stannar en motor med **broms**, precis som i apparna LEGO® SPIKE™ och Robot Inventor: i slutet av **köra … för** och **gå … till position** och med **stoppa motor**. Detta gäller motorer med pulsgivare på LEGO Powered Up-hubbarna, Robot Inventor- och SPIKE-hubbarna och SBrick. Enkla motorer utan pulsgivare, till exempel tågmotorer, stannar som tidigare. Välj **håll position** eller **rulla fritt** med **ställ in motor på … vid stopp**.
+
+På LEGO Powered Up-hubbarna (Technic Hub, City Hub, BOOST Move Hub) väntar motorblocken tills hubben meddelar att rörelsen är klar, precis som på Robot Inventor-hubben, så att nästa block inte klipper av slutet av rörelsen.
+:::
+
 ### `ställ in hastighet till …` (Avancerad) {#block_hubs_all_motors_port_set_motor_speed}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 Ställer in den hastighet (från −100 till 100 %) som **starta motor** och **köra … för** använder på dessa portar. Blocket startar inte motorn av sig självt. Utan det är hastigheten 75 %, och ett stopp återställer den inte.
@@ -96,7 +102,7 @@ Hittar mittläget och slaglängden för en styrkuggstång.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_to_at_stop.svg')} alt="block_hubs_all_motors_port_set_motor_to_at_stop.svg" />
 Väljer vad motorn gör när den stannar.
 
-- `broms`: stannar snabbt.
+- `broms`: stannar snabbt. Detta är standard tills det här blocket ändrar det.
 - `håll position`: håller aktivt sin position (praktiskt för styrning).
 - `rulla fritt`: snurrar ut fritt.
 - Endast motorer med pulsgivare.
