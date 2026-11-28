@@ -13,25 +13,31 @@ Some blocks need a motor with a built-in rotation sensor (encoder), such as the 
 
 ## Running motors
 
+:::info Default speed: 75 %
+Each port has a speed that the blocks without a speed input of their own use (**start motor**, **run … for**, **go … to position**). It's **75 %** until **set speed to** changes it, as in the LEGO® SPIKE™ and Robot Inventor apps. **Stop motor** doesn't reset it: after `set speed to 60` → `start motor` → `stop motor`, the next **start motor** runs at 60 % again. The speed inputs of the blocks are also 75 when you drag them in.
+
+This applies to every hub MOCPilot drives: BuWizz 2, BuWizz 3, the LEGO Powered Up hubs (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick and Mould King 4.0 / 6.0. Programs that the Robot Inventor or SPIKE hub runs by itself from a slot use 75 % too.
+:::
+
 ### `set speed to …` (Advanced) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Sets the speed (from −100 to 100 %) that **start motor** and **run … for** use on these ports. This block doesn't start the motor by itself.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Sets the speed (from −100 to 100 %) that **start motor** and **run … for** use on these ports. This block doesn't start the motor by itself. Without it the speed is 75 %, and a stop doesn't reset it.
 
 ### `start motor …` (Beginner) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Starts the motor in the selected direction at the speed set by **set speed to**.
+Starts the motor in the selected direction at the speed set by **set speed to** (75 % if it wasn't set).
 
 - Direction: clockwise or counterclockwise
 
 ### `start motor at … % speed` (Beginner) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Starts the motor at the given speed, from −100 to 100 %. A negative speed turns it the other way.
 
 - Typical use: drive from a joystick or a slider: put the control's value into the speed slot.
 
 ### `stop motor` (Beginner) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Stops the motor.
+Stops the motor. The speed set by **set speed to** stays: the next **start motor** runs at it again.
 
 ### `run … for …` (Advanced) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Runs the motor in the selected direction for a number of rotations, degrees or s
 - Encoder motors only.
 
 ### `run for … at … % speed` (Advanced) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Runs the motor for a number of rotations, degrees or seconds at the given speed.
 
 - Units: `rotations`, `degrees`, `seconds`
@@ -58,7 +64,7 @@ Turns the motor to an absolute position (the motor's own zero mark).
 - Encoder motors only.
 
 ### `go to relative position … at … % speed` (Beginner) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Turns the motor to a position, in degrees, counted from the point set by **set relative position to**.
 
 - Typical use: steering with a servo, where the joystick value gives the angle.
@@ -133,6 +139,9 @@ Returns the motor's relative position, in degrees.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Returns the motor's current speed.
 
+- With an encoder motor (on the Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, BuWizz 3 ports 1–4) the block returns the measured speed.
+- Hubs without a speed sensor (BuWizz 2, BuWizz 3 ports 5–6, WeDo 2.0, SBrick, Mould King) return the speed the port is running at: the speed after a start and 0 after a stop. **Set speed to** alone doesn't change it until the next start (on SBrick a running port takes the new speed at once).
+
 ### `power` (Advanced) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Returns the motor's current power.
@@ -163,7 +172,7 @@ The profile blocks and the port blocks command the same motors and lights: the l
 :::
 
 ### `start motors at … % speed` (Beginner) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Starts the drive motors at the given speed.
 
 ### `power pulse` (Beginner) {#block_hubs_technicmove_motors_power_pulse}

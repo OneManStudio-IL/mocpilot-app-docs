@@ -13,25 +13,31 @@ Niektóre bloki wymagają silnika z wbudowanym czujnikiem obrotu (enkoderem), ta
 
 ## Uruchamianie silników {#running-motors}
 
+:::info Domyślna prędkość: 75 %
+Każdy port ma prędkość, której używają bloki bez własnego pola prędkości (**uruchom silnik**, **uruchom … przez**, **iść … do pozycji**). Wynosi ona **75 %**, dopóki blok **ustaw prędkość na** jej nie zmieni, tak jak w aplikacjach LEGO® SPIKE™ i Robot Inventor. Blok **zatrzymaj silnik** jej nie resetuje: po `ustaw prędkość na 60` → `uruchom silnik` → `zatrzymaj silnik` kolejny blok **uruchom silnik** znów działa z prędkością 60 %. Pola prędkości w blokach też mają wartość 75, gdy przeciągasz bloki do programu.
+
+Dotyczy to każdego huba, którym steruje MOCPilot: BuWizz 2, BuWizz 3, huby LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick i Mould King 4.0 / 6.0. Programy, które hub Robot Inventor lub SPIKE wykonuje samodzielnie ze slotu programu, też używają 75 %.
+:::
+
 ### `ustaw prędkość na …` (Zaawansowany) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Ustawia prędkość (od −100 do 100 %), z jaką na tych portach działają bloki **uruchom silnik** i **uruchom … przez**. Sam blok nie uruchamia silnika.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Ustawia prędkość (od −100 do 100 %), z jaką na tych portach działają bloki **uruchom silnik** i **uruchom … przez**. Sam blok nie uruchamia silnika. Bez niego prędkość wynosi 75 %, a zatrzymanie jej nie resetuje.
 
 ### `uruchom silnik …` (Początkujący) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Uruchamia silnik w wybranym kierunku z prędkością ustawioną blokiem **ustaw prędkość na**.
+Uruchamia silnik w wybranym kierunku z prędkością ustawioną blokiem **ustaw prędkość na** (75 %, jeśli jej nie ustawiono).
 
 - Kierunek: zgodnie z ruchem wskazówek zegara lub przeciwnie
 
 ### `uruchom silnik na … % prędkość` (Początkujący) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Uruchamia silnik z podaną prędkością, od −100 do 100 %. Ujemna prędkość obraca go w drugą stronę.
 
 - Typowe zastosowanie: jazda sterowana joystickiem lub suwakiem: wstaw wartość kontrolera do pola prędkości.
 
 ### `zatrzymaj silnik` (Początkujący) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Zatrzymuje silnik.
+Zatrzymuje silnik. Prędkość ustawiona blokiem **ustaw prędkość na** zostaje: kolejny blok **uruchom silnik** znów działa z tą prędkością.
 
 ### `uruchom … przez …` (Zaawansowany) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Obraca silnik w wybranym kierunku przez podaną liczbę obrotów, stopni lub sek
 - Tylko silniki z enkoderem.
 
 ### `uruchom na … w … % prędkość` (Zaawansowany) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Obraca silnik przez podaną liczbę obrotów, stopni lub sekund z podaną prędkością.
 
 - Jednostki: `obroty`, `stopnie`, `sekundy`
@@ -58,7 +64,7 @@ Obraca silnik do pozycji absolutnej (własnego znacznika zera silnika).
 - Tylko silniki z enkoderem.
 
 ### `przejdź do względnej pozycji … w … % prędkość` (Początkujący) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Obraca silnik do pozycji podanej w stopniach, liczonej od punktu ustawionego blokiem **ustaw pozycję względną**.
 
 - Typowe zastosowanie: skręcanie serwem, gdy wartość joysticka określa kąt.
@@ -133,6 +139,9 @@ Zwraca pozycję względną silnika w stopniach.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Zwraca bieżącą prędkość silnika.
 
+- Z silnikiem z enkoderem (w Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, na portach 1–4 BuWizz 3) blok zwraca zmierzoną prędkość.
+- Huby bez czujnika prędkości (BuWizz 2, porty 5–6 BuWizz 3, WeDo 2.0, SBrick, Mould King) zwracają prędkość, z jaką działa port: prędkość po uruchomieniu i 0 po zatrzymaniu. Sam blok **ustaw prędkość na** nie zmienia jej aż do następnego uruchomienia (w SBrick działający port od razu przyjmuje nową prędkość).
+
 ### `moc` (Zaawansowany) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Zwraca bieżącą moc silnika.
@@ -163,7 +172,7 @@ Bloki profilu i bloki portów sterują tymi samymi silnikami i światłami: wygr
 :::
 
 ### `uruchom silniki przy … % prędkość` (Początkujący) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Uruchamia silniki napędu z podaną prędkością.
 
 ### `impuls mocy` (Początkujący) {#block_hubs_technicmove_motors_power_pulse}

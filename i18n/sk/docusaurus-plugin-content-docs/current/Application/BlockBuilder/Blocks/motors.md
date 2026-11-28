@@ -13,25 +13,31 @@ Niektoré bloky potrebujú motor so vstavaným senzorom otáčania (enkodérom),
 
 ## Spúšťanie motorov {#running-motors}
 
+:::info Predvolená rýchlosť: 75 %
+Každý port má rýchlosť, ktorú používajú bloky bez vlastného políčka rýchlosti (**spustiť motor**, **spustiť … na**, **ísť … na pozíciu**). Je **75 %**, kým ju blok **nastaviť rýchlosť na** nezmení, rovnako ako v aplikáciách LEGO® SPIKE™ a Robot Inventor. Blok **zastaviť motor** ju neresetuje: po `nastaviť rýchlosť na 60` → `spustiť motor` → `zastaviť motor` beží ďalší **spustiť motor** opäť na 60 %. Políčka rýchlosti v blokoch majú tiež hodnotu 75, keď bloky pretiahnete.
+
+Platí to pre všetky huby, ktoré MOCPilot ovláda: BuWizz 2, BuWizz 3, huby LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick a Mould King 4.0 / 6.0. Programy, ktoré hub Robot Inventor alebo SPIKE spúšťa sám zo slotu, tiež používajú 75 %.
+:::
+
 ### `nastaviť rýchlosť na …` (Pokročilý) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Nastaví rýchlosť (od −100 do 100 %), ktorú na týchto portoch používajú bloky **spustiť motor** a **spustiť … na**. Samotný blok motor nespustí.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Nastaví rýchlosť (od −100 do 100 %), ktorú na týchto portoch používajú bloky **spustiť motor** a **spustiť … na**. Samotný blok motor nespustí. Bez neho je rýchlosť 75 % a zastavenie ju neresetuje.
 
 ### `spustiť motor …` (Začiatočník) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Spustí motor vo vybranom smere rýchlosťou nastavenou blokom **nastaviť rýchlosť na**.
+Spustí motor vo vybranom smere rýchlosťou nastavenou blokom **nastaviť rýchlosť na** (75 %, ak nebola nastavená).
 
 - Smer: v smere alebo proti smeru hodinových ručičiek
 
 ### `spustiť motor na … % rýchlosť` (Začiatočník) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Spustí motor zadanou rýchlosťou od −100 do 100 %. Záporná rýchlosť ho točí opačne.
 
 - Typické použitie: jazda joystickom alebo posuvníkom: hodnotu ovládača vložte do políčka rýchlosti.
 
 ### `zastaviť motor` (Začiatočník) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Zastaví motor.
+Zastaví motor. Rýchlosť nastavená blokom **nastaviť rýchlosť na** zostáva: ďalší **spustiť motor** ňou opäť pobeží.
 
 ### `spustiť … na …` (Pokročilý) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Točí motor vo vybranom smere zadaný počet otáčok, stupňov alebo sekúnd.
 - Iba motory s enkodérom.
 
 ### `spustiť na … na … % rýchlosť` (Pokročilý) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Točí motor zadaný počet otáčok, stupňov alebo sekúnd zadanou rýchlosťou.
 
 - Jednotky: `otáčky`, `stupne`, `sekundy`
@@ -58,7 +64,7 @@ Natočí motor do absolútnej polohy (vlastnej nulovej značky motora).
 - Iba motory s enkodérom.
 
 ### `ísť na relatívnu pozíciu … na … % rýchlosť` (Začiatočník) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Natočí motor do polohy v stupňoch, počítanej od bodu nastaveného blokom **nastaviť relatívnu polohu**.
 
 - Typické použitie: riadenie servom, pri ktorom hodnota joysticku určuje uhol.
@@ -133,6 +139,9 @@ Vráti relatívnu polohu motora v stupňoch.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Vráti aktuálnu rýchlosť motora.
 
+- S motorom s enkodérom (na Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, portoch 1–4 BuWizz 3) blok vráti nameranú rýchlosť.
+- Huby bez senzora rýchlosti (BuWizz 2, porty 5–6 BuWizz 3, WeDo 2.0, SBrick, Mould King) vracajú rýchlosť, ktorou port beží: rýchlosť po spustení a 0 po zastavení. Samotný blok **nastaviť rýchlosť na** ju nezmení až do ďalšieho spustenia (na SBrick bežiaci port prevezme novú rýchlosť okamžite).
+
 ### `výkon` (Pokročilý) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Vráti aktuálny výkon motora.
@@ -163,7 +172,7 @@ Bloky profilu a bloky pre porty ovládajú tie isté motory a svetlá: platí po
 :::
 
 ### `spustiť motory pri … % rýchlosť` (Začiatočník) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Spustí hnacie motory zadanou rýchlosťou.
 
 ### `výkonový impulz` (Začiatočník) {#block_hubs_technicmove_motors_power_pulse}

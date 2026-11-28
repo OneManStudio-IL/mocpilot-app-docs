@@ -13,25 +13,31 @@ Sommige blokken hebben een motor met ingebouwde rotatiesensor (encoder) nodig, z
 
 ## Motoren laten draaien {#running-motors}
 
+:::info Standaardsnelheid: 75 %
+Elke poort heeft een snelheid die de blokken zonder eigen snelheidsinvoer gebruiken (**start motor**, **uitvoeren … voor**, **gaan … naar positie**). Die is **75 %** totdat **stel snelheid in op** hem wijzigt, net als in de apps LEGO® SPIKE™ en Robot Inventor. Het blok **stop motor** zet hem niet terug: na `stel snelheid in op 60` → `start motor` → `stop motor` draait de volgende **start motor** weer op 60 %. Ook de snelheidsinvoer van de blokken staat op 75 wanneer je de blokken in het programma sleept.
+
+Dit geldt voor elke hub die MOCPilot aanstuurt: BuWizz 2, BuWizz 3, de LEGO Powered Up-hubs (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick en Mould King 4.0 / 6.0. Programma's die de Robot Inventor- of SPIKE-hub zelfstandig vanuit een programmaslot uitvoert, gebruiken ook 75 %.
+:::
+
 ### `stel snelheid in op …` (Gevorderd) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Stelt de snelheid in (van −100 tot 100 %) die **start motor** en **uitvoeren … voor** op deze poorten gebruiken. Dit blok start de motor niet zelf.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Stelt de snelheid in (van −100 tot 100 %) die **start motor** en **uitvoeren … voor** op deze poorten gebruiken. Dit blok start de motor niet zelf. Zonder dit blok is de snelheid 75 %, en een stop zet hem niet terug.
 
 ### `start motor …` (Beginner) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Start de motor in de gekozen richting met de snelheid die is ingesteld met **stel snelheid in op**.
+Start de motor in de gekozen richting met de snelheid die is ingesteld met **stel snelheid in op** (75 % als die niet is ingesteld).
 
 - Richting: met de klok mee of tegen de klok in
 
 ### `start motor op … % snelheid` (Beginner) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Start de motor met de opgegeven snelheid, van −100 tot 100 %. Bij een negatieve snelheid draait hij de andere kant op.
 
 - Gebruikelijke toepassing: rijden met een joystick of een schuifregelaar: zet de waarde van de bediening in het snelheidsvak.
 
 ### `stop motor` (Beginner) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Stopt de motor.
+Stopt de motor. De snelheid die met **stel snelheid in op** is ingesteld, blijft behouden: de volgende **start motor** draait er weer mee.
 
 ### `uitvoeren … voor …` (Gevorderd) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Laat de motor in de gekozen richting een aantal rotaties, graden of seconden dra
 - Alleen motoren met encoder.
 
 ### `uitvoeren voor … bij … % snelheid` (Gevorderd) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Laat de motor een aantal rotaties, graden of seconden draaien met de opgegeven snelheid.
 
 - Eenheden: `rotaties`, `graden`, `seconden`
@@ -58,7 +64,7 @@ Draait de motor naar een absolute positie (het eigen nulpunt van de motor).
 - Alleen motoren met encoder.
 
 ### `ga naar relatieve positie … bij … % snelheid` (Beginner) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Draait de motor naar een positie in graden, geteld vanaf het punt dat is ingesteld met **stel relatieve positie in**.
 
 - Gebruikelijke toepassing: sturen met een servo, waarbij de joystickwaarde de hoek bepaalt.
@@ -133,6 +139,9 @@ Geeft de relatieve positie van de motor terug, in graden.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Geeft de huidige snelheid van de motor terug.
 
+- Met een motor met encoder (op de Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, poorten 1–4 van de BuWizz 3) geeft het blok de gemeten snelheid terug.
+- Hubs zonder snelheidssensor (BuWizz 2, poorten 5–6 van de BuWizz 3, WeDo 2.0, SBrick, Mould King) geven de snelheid terug waarop de poort draait: de snelheid na een start en 0 na een stop. Alleen het blok **stel snelheid in op** verandert die niet tot de volgende start (op SBrick neemt een draaiende poort de nieuwe snelheid meteen over).
+
 ### `vermogen` (Gevorderd) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Geeft het huidige vermogen van de motor terug.
@@ -163,7 +172,7 @@ De profielblokken en de poortblokken sturen dezelfde motoren en lichten aan: het
 :::
 
 ### `start motoren bij … % snelheid` (Beginner) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Start de aandrijfmotoren met de opgegeven snelheid.
 
 ### `krachtpuls` (Beginner) {#block_hubs_technicmove_motors_power_pulse}

@@ -13,25 +13,31 @@ Manche Blöcke brauchen einen Motor mit eingebautem Drehsensor (Encoder), etwa d
 
 ## Motoren laufen lassen {#running-motors}
 
+:::info Standardgeschwindigkeit: 75 %
+Jeder Port hat eine Geschwindigkeit, die die Blöcke ohne eigenen Geschwindigkeitseingang verwenden (**Motor starten**, **laufen … für**, **gehen … zur Position**). Sie beträgt **75 %**, bis **Geschwindigkeit einstellen auf** sie ändert, wie in den Apps LEGO® SPIKE™ und Robot Inventor. **Motor stoppen** setzt sie nicht zurück: Nach `Geschwindigkeit einstellen auf 60` → `Motor starten` → `Motor stoppen` läuft das nächste **Motor starten** wieder mit 60 %. Die Geschwindigkeitseingänge der Blöcke stehen beim Hineinziehen ebenfalls auf 75.
+
+Das gilt für jeden Hub, den MOCPilot steuert: BuWizz 2, BuWizz 3, die LEGO Powered Up-Hubs (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick und Mould King 4.0 / 6.0. Programme, die der Robot Inventor- oder SPIKE-Hub selbst aus einem Slot ausführt, verwenden ebenfalls 75 %.
+:::
+
 ### `Geschwindigkeit einstellen auf …` (Fortgeschritten) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Legt die Geschwindigkeit (von −100 bis 100 %) fest, die **Motor starten** und **laufen … für** an diesen Ports verwenden. Dieser Block startet den Motor nicht selbst.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Legt die Geschwindigkeit (von −100 bis 100 %) fest, die **Motor starten** und **laufen … für** an diesen Ports verwenden. Dieser Block startet den Motor nicht selbst. Ohne ihn beträgt die Geschwindigkeit 75 %, und ein Stopp setzt sie nicht zurück.
 
 ### `Motor starten …` (Anfänger) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Startet den Motor in der gewählten Richtung mit der Geschwindigkeit, die mit **Geschwindigkeit einstellen auf** festgelegt wurde.
+Startet den Motor in der gewählten Richtung mit der Geschwindigkeit, die mit **Geschwindigkeit einstellen auf** festgelegt wurde (75 %, wenn sie nicht festgelegt wurde).
 
 - Richtung: im oder gegen den Uhrzeigersinn
 
 ### `Motor starten bei … % Geschwindigkeit` (Anfänger) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Startet den Motor mit der angegebenen Geschwindigkeit von −100 bis 100 %. Eine negative Geschwindigkeit dreht ihn in die andere Richtung.
 
 - Typische Verwendung: mit einem Joystick oder Schieberegler fahren: Setzen Sie den Wert des Steuerelements in das Geschwindigkeitsfeld.
 
 ### `Motor stoppen` (Anfänger) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Stoppt den Motor.
+Stoppt den Motor. Die mit **Geschwindigkeit einstellen auf** festgelegte Geschwindigkeit bleibt erhalten: Das nächste **Motor starten** läuft wieder damit.
 
 ### `laufen … für …` (Fortgeschritten) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Lässt den Motor in der gewählten Richtung eine Anzahl Umdrehungen, Grad oder S
 - Nur Encoder-Motoren.
 
 ### `laufen für … bei … % Geschwindigkeit` (Fortgeschritten) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Lässt den Motor eine Anzahl Umdrehungen, Grad oder Sekunden mit der angegebenen Geschwindigkeit laufen.
 
 - Einheiten: `Umdrehungen`, `Grad`, `Sekunden`
@@ -58,7 +64,7 @@ Dreht den Motor auf eine absolute Position (die eigene Nullmarke des Motors).
 - Nur Encoder-Motoren.
 
 ### `zur relativen Position gehen … bei … % Geschwindigkeit` (Anfänger) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Dreht den Motor auf eine Position in Grad, gezählt ab dem Punkt, der mit **relative Position einstellen** festgelegt wurde.
 
 - Typische Verwendung: Lenken mit einem Servo, wobei der Joystickwert den Winkel vorgibt.
@@ -133,6 +139,9 @@ Liefert die relative Position des Motors in Grad.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Liefert die aktuelle Geschwindigkeit des Motors.
 
+- Mit einem Encoder-Motor (am Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, BuWizz 3 Ports 1–4) liefert der Block die gemessene Geschwindigkeit.
+- Hubs ohne Geschwindigkeitssensor (BuWizz 2, BuWizz 3 Ports 5–6, WeDo 2.0, SBrick, Mould King) liefern die Geschwindigkeit, mit der der Port läuft: nach einem Start diese Geschwindigkeit und nach einem Stopp 0. **Geschwindigkeit einstellen auf** allein ändert sie erst beim nächsten Start (beim SBrick übernimmt ein laufender Port die neue Geschwindigkeit sofort).
+
 ### `Leistung` (Fortgeschritten) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Liefert die aktuelle Leistung des Motors.
@@ -163,7 +172,7 @@ Die Profilblöcke und die Port-Blöcke steuern dieselben Motoren und Lichter: De
 :::
 
 ### `Starte Motoren bei … % Geschwindigkeit` (Anfänger) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Startet die Antriebsmotoren mit der angegebenen Geschwindigkeit.
 
 ### `Leistungsimpuls` (Anfänger) {#block_hubs_technicmove_motors_power_pulse}

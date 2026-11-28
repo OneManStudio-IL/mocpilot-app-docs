@@ -13,25 +13,31 @@ Jotkin lohkot tarvitsevat moottorin, jossa on sisäänrakennettu kiertoanturi (k
 
 ## Moottorien käyttäminen {#running-motors}
 
+:::info Oletusnopeus: 75 %
+Jokaisella portilla on nopeus, jota käyttävät lohkot, joilla ei ole omaa nopeussyötettä (**käynnistä moottori**, **aja … ajaksi**, **mene … asemaan**). Se on **75 %**, kunnes **aseta nopeus** -lohko muuttaa sitä, kuten LEGO® SPIKE™- ja Robot Inventor -sovelluksissa. Lohko **pysäytä moottori** ei nollaa sitä: kun on ajettu `aseta nopeus 60` → `käynnistä moottori` → `pysäytä moottori`, seuraava **käynnistä moottori** käy taas 60 %:n nopeudella. Lohkojen nopeussyötteet ovat myös 75, kun ne vedetään paikalleen.
+
+Tämä koskee kaikkia hubeja, joita MOCPilot ohjaa: BuWizz 2, BuWizz 3, LEGO Powered Up -hubit (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick ja Mould King 4.0 / 6.0. Myös ohjelmat, joita Robot Inventor- tai SPIKE-hubi ajaa itsenäisesti ohjelmapaikasta, käyttävät 75 %:n nopeutta.
+:::
+
 ### `aseta nopeus …` (Edistynyt) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Asettaa nopeuden (−100…100 %), jota **käynnistä moottori** ja **aja … ajaksi** käyttävät näissä porteissa. Tämä lohko ei itse käynnistä moottoria.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Asettaa nopeuden (−100…100 %), jota **käynnistä moottori** ja **aja … ajaksi** käyttävät näissä porteissa. Tämä lohko ei itse käynnistä moottoria. Ilman sitä nopeus on 75 %, eikä pysäytys nollaa sitä.
 
 ### `käynnistä moottori …` (Aloittelija) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Käynnistää moottorin valittuun suuntaan **aseta nopeus** -lohkolla asetetulla nopeudella.
+Käynnistää moottorin valittuun suuntaan **aseta nopeus** -lohkolla asetetulla nopeudella (75 %, jos sitä ei ole asetettu).
 
 - Suunta: myötäpäivään tai vastapäivään
 
 ### `käynnistä moottori … % nopeus` (Aloittelija) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Käynnistää moottorin annetulla nopeudella −100…100 %. Negatiivinen nopeus pyörittää sitä toiseen suuntaan.
 
 - Tyypillinen käyttö: ajaminen ohjainsauvalla tai liukusäätimellä: aseta ohjaimen arvo nopeuden paikkaan.
 
 ### `pysäytä moottori` (Aloittelija) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Pysäyttää moottorin.
+Pysäyttää moottorin. Nopeus, joka on asetettu **aseta nopeus** -lohkolla, säilyy: seuraava **käynnistä moottori** käy taas sillä nopeudella.
 
 ### `aja … ajaksi …` (Edistynyt) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Pyörittää moottoria valittuun suuntaan tietyn määrän kierroksia, asteita t
 - Vain kulma-anturilliset moottorit.
 
 ### `aja ajan … … % nopeus` (Edistynyt) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Pyörittää moottoria tietyn määrän kierroksia, asteita tai sekunteja annetulla nopeudella.
 
 - Yksiköt: `kierrokset`, `astetta`, `sekunnit`
@@ -58,7 +64,7 @@ Kääntää moottorin absoluuttiseen asentoon (moottorin oman nollamerkin suhtee
 - Vain kulma-anturilliset moottorit.
 
 ### `mene suhteelliseen asentoon … … % nopeus` (Aloittelija) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Kääntää moottorin asentoon, joka lasketaan asteina **aseta suhteellinen sijainti** -lohkolla asetetusta kohdasta.
 
 - Tyypillinen käyttö: servo-ohjaus, jossa ohjainsauvan arvo antaa kulman.
@@ -133,6 +139,9 @@ Palauttaa moottorin suhteellisen asennon asteina.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Palauttaa moottorin nykyisen nopeuden.
 
+- Kulma-anturillisella moottorilla (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, BuWizz 3:n portit 1–4) lohko palauttaa mitatun nopeuden.
+- Hubit, joissa ei ole nopeusanturia (BuWizz 2, BuWizz 3:n portit 5–6, WeDo 2.0, SBrick, Mould King), palauttavat nopeuden, jolla portti käy: käynnistyksen jälkeen sen nopeuden ja pysäytyksen jälkeen 0. Pelkkä **aseta nopeus** ei muuta sitä ennen seuraavaa käynnistystä (SBrickissä käynnissä oleva portti ottaa uuden nopeuden heti käyttöön).
+
 ### `teho` (Edistynyt) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Palauttaa moottorin nykyisen tehon.
@@ -163,7 +172,7 @@ Profiililohkot ja porttilohkot ohjaavat samoja moottoreita ja valoja: viimeisin 
 :::
 
 ### `käynnistä moottorit … % nopeus` (Aloittelija) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Käynnistää ajomoottorit annetulla nopeudella.
 
 ### `tehopulssi` (Aloittelija) {#block_hubs_technicmove_motors_power_pulse}

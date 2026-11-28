@@ -13,23 +13,29 @@ Některé bloky potřebují motor s vestavěným senzorem otáčení (enkodérem
 
 ## Spouštění motorů {#running-motors}
 
+:::info Výchozí rychlost: 75 %
+Každý port má rychlost, kterou používají bloky bez vlastního vstupu rychlosti (**spustit motor**, **běžet … po dobu**, **jít … do polohy**). Je **75 %**, dokud ji nezmění **nastavit rychlost na**, stejně jako v aplikacích LEGO® SPIKE™ a Robot Inventor. Blok **zastavit motor** ji nevynuluje: po `nastavit rychlost na 60` → `spustit motor` → `zastavit motor` poběží další **spustit motor** opět na 60 %. Vstupy rychlosti v blocích mají po přetažení také hodnotu 75.
+
+Platí to pro všechny huby, které MOCPilot ovládá: BuWizz 2, BuWizz 3, huby LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick a Mould King 4.0 / 6.0. Programy, které hub Robot Inventor nebo SPIKE spouští sám ze slotu, také používají 75 %.
+:::
+
 ### `nastavit rychlost na …` (Pokročilý) {#block_hubs_all_motors_port_set_motor_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 
-Nastaví rychlost (od −100 do 100 %), kterou na těchto portech používají bloky **spustit motor** a **běžet … po dobu**. Samotný blok motor nespustí.
+Nastaví rychlost (od −100 do 100 %), kterou na těchto portech používají bloky **spustit motor** a **běžet … po dobu**. Samotný blok motor nespustí. Bez něj je rychlost 75 % a zastavení ji nevynuluje.
 
 ### `spustit motor …` (Začátečník) {#block_hubs_all_motors_port_start_motor}
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
 
-Spustí motor ve zvoleném směru rychlostí nastavenou blokem **nastavit rychlost na**.
+Spustí motor ve zvoleném směru rychlostí nastavenou blokem **nastavit rychlost na** (75 %, pokud nebyla nastavena).
 
 - Směr: ve směru nebo proti směru hodinových ručiček
 
 ### `spustit motor na … % rychlost` (Začátečník) {#block_hubs_all_motors_port_start_motor_at_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 
 Spustí motor zadanou rychlostí, od −100 do 100 %. Záporná rychlost ho otočí opačně.
 
@@ -39,7 +45,7 @@ Spustí motor zadanou rychlostí, od −100 do 100 %. Záporná rychlost ho oto�
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
 
-Zastaví motor.
+Zastaví motor. Rychlost nastavená blokem **nastavit rychlost na** zůstává: další **spustit motor** poběží opět touto rychlostí.
 
 ### `běžet … po dobu …` (Pokročilý) {#block_hubs_all_motors_port_run_for}
 
@@ -53,7 +59,7 @@ Nechá motor běžet ve zvoleném směru po zadaný počet otáček, stupňů ne
 
 ### `běžet po dobu … na … % rychlost` (Pokročilý) {#block_hubs_all_motors_port_run_for_at_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 
 Nechá motor běžet po zadaný počet otáček, stupňů nebo sekund zadanou rychlostí.
 
@@ -73,7 +79,7 @@ Natočí motor do absolutní polohy (vůči vlastní nulové značce motoru).
 
 ### `jít na relativní polohu … na … % rychlost` (Začátečník) {#block_hubs_all_motors_port_go_to_relative_position}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 
 Natočí motor do polohy ve stupních, počítané od bodu nastaveného blokem **nastavit relativní polohu**.
 
@@ -169,6 +175,9 @@ Vrací relativní polohu motoru ve stupních.
 
 Vrací aktuální rychlost motoru.
 
+- S motorem s enkodérem (na Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, BuWizz 3 porty 1–4) vrací blok naměřenou rychlost.
+- Huby bez senzoru rychlosti (BuWizz 2, BuWizz 3 porty 5–6, WeDo 2.0, SBrick, Mould King) vracejí rychlost, kterou port právě běží: rychlost po spuštění a 0 po zastavení. Samotný blok **nastavit rychlost na** ji do dalšího spuštění nezmění (u SBrick převezme běžící port novou rychlost okamžitě).
+
 ### `výkon` (Pokročilý) {#block_hubs_all_motors_port_power}
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
@@ -206,7 +215,7 @@ Bloky profilu a bloky pro porty ovládají stejné motory a světla: platí posl
 
 ### `spustit motory na … % rychlost` (Začátečník) {#block_hubs_technicmove_motors_start_motors_at_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 
 Spustí hnací motory zadanou rychlostí.
 

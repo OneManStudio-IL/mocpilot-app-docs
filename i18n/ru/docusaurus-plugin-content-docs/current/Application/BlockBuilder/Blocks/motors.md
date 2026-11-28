@@ -13,25 +13,31 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## Запуск моторов
 
+:::info Скорость по умолчанию: 75 %
+У каждого порта есть скорость, которую используют блоки без собственного поля скорости (**запустить мотор**, **запустить … в течение**, **идти … в позицию**). Она равна **75 %**, пока её не изменит блок **установить скорость на**, — как в приложениях LEGO® SPIKE™ и Robot Inventor. Блок **остановить мотор** её не сбрасывает: после `установить скорость на 60` → `запустить мотор` → `остановить мотор` следующий **запустить мотор** снова работает на 60 %. Поля скорости в блоках при перетаскивании тоже равны 75.
+
+Это действует для всех хабов, которыми управляет MOCPilot: BuWizz 2, BuWizz 3, хабы LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick и Mould King 4.0 / 6.0. Программы, которые хаб Robot Inventor или SPIKE выполняет сам из слота, тоже используют 75 %.
+:::
+
 ### `установить скорость на …` (Продвинутый) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Задаёт скорость (от −100 до 100 %), с которой на этих портах работают **запустить мотор** и **запустить … в течение**. Сам по себе блок мотор не запускает.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Задаёт скорость (от −100 до 100 %), с которой на этих портах работают **запустить мотор** и **запустить … в течение**. Сам по себе блок мотор не запускает. Без него скорость равна 75 %, и остановка её не сбрасывает.
 
 ### `запустить мотор …` (Новичок) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Запускает мотор в выбранном направлении со скоростью, заданной блоком **установить скорость на**.
+Запускает мотор в выбранном направлении со скоростью, заданной блоком **установить скорость на** (75 %, если она не задана).
 
 - Направление: по часовой или против часовой стрелки
 
 ### `запустить мотор на … % скорость` (Новичок) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Запускает мотор с заданной скоростью от −100 до 100 %. При отрицательной скорости мотор крутится в обратную сторону.
 
 - Для чего: езда от джойстика или ползунка — подставьте значение элемента в поле скорости.
 
 ### `остановить мотор` (Новичок) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Останавливает мотор.
+Останавливает мотор. Скорость, заданная блоком **установить скорость на**, сохраняется: следующий **запустить мотор** снова работает с ней.
 
 ### `запустить … в течение …` (Продвинутый) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 - Только моторы с энкодером.
 
 ### `запустить на … в … % скорость` (Продвинутый) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Крутит мотор заданное число оборотов, градусов или секунд с указанной скоростью.
 
 - Единицы: `обороты`, `градусы`, `секунды`
@@ -58,7 +64,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 - Только моторы с энкодером.
 
 ### `перейти в относительную позицию … в … % скорость` (Новичок) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Поворачивает мотор в положение (в градусах), отсчитанное от точки, заданной блоком **установить относительное положение**.
 
 - Для чего: руление сервоприводом, когда угол задаёт джойстик.
@@ -133,6 +139,9 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Возвращает текущую скорость мотора.
 
+- С мотором с энкодером (на Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, портах 1–4 BuWizz 3) блок возвращает измеренную скорость.
+- Хабы без датчика скорости (BuWizz 2, порты 5–6 BuWizz 3, WeDo 2.0, SBrick, Mould King) возвращают скорость, с которой работает порт: скорость после запуска и 0 после остановки. Блок **установить скорость на** сам по себе её не меняет до следующего запуска (на SBrick работающий порт сразу переходит на новую скорость).
+
 ### `мощность` (Продвинутый) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Возвращает текущую мощность мотора.
@@ -163,7 +172,7 @@ Technic Move Hub (в радиоуправляемых машинах LEGO® Tech
 :::
 
 ### `запустить моторы при … % скорость` (Новичок) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Запускает ходовые моторы с заданной скоростью.
 
 ### `силовой импульс` (Новичок) {#block_hubs_technicmove_motors_power_pulse}

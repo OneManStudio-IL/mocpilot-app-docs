@@ -13,25 +13,31 @@ Alcuni blocchi richiedono un motore con sensore di rotazione integrato (encoder)
 
 ## Far girare i motori {#running-motors}
 
+:::info Velocità predefinita: 75 %
+Ogni porta ha una velocità usata dai blocchi che non hanno un proprio ingresso di velocità (**avvia motore**, **eseguire … per**, **vai … alla posizione**). È **75 %** finché **imposta velocità a** non la cambia, come nelle app LEGO® SPIKE™ e Robot Inventor. Il blocco **fermare motore** non la azzera: dopo `imposta velocità a 60` → `avvia motore` → `fermare motore`, il successivo **avvia motore** gira di nuovo al 60 %. Anche gli ingressi di velocità dei blocchi valgono 75 quando trascini i blocchi nel programma.
+
+Vale per tutti gli hub che MOCPilot controlla: BuWizz 2, BuWizz 3, gli hub LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick e Mould King 4.0 / 6.0. Anche i programmi che l'hub Robot Inventor o SPIKE esegue da solo da uno slot programma usano il 75 %.
+:::
+
 ### `imposta velocità a …` (Avanzato) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Imposta la velocità (da −100 a 100 %) usata da **avvia motore** ed **eseguire … per** su queste porte. Questo blocco da solo non avvia il motore.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Imposta la velocità (da −100 a 100 %) usata da **avvia motore** ed **eseguire … per** su queste porte. Questo blocco da solo non avvia il motore. Senza questo blocco la velocità è 75 %, e un arresto non la azzera.
 
 ### `avvia motore …` (Principiante) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Avvia il motore nel verso selezionato alla velocità impostata con **imposta velocità a**.
+Avvia il motore nel verso selezionato alla velocità impostata con **imposta velocità a** (75 % se non è stata impostata).
 
 - Verso: in senso orario o antiorario
 
 ### `avvia motore a … % velocità` (Principiante) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Avvia il motore alla velocità indicata, da −100 a 100 %. Una velocità negativa lo fa girare nel verso opposto.
 
 - Uso tipico: guidare con un joystick o un cursore: inserisci il valore del controllo nello spazio della velocità.
 
 ### `fermare motore` (Principiante) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Ferma il motore.
+Ferma il motore. La velocità impostata con **imposta velocità a** resta: il successivo **avvia motore** gira di nuovo a quella velocità.
 
 ### `eseguire … per …` (Avanzato) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Fa girare il motore nel verso selezionato per un certo numero di rotazioni, grad
 - Solo motori con encoder.
 
 ### `eseguire per … a … % velocità` (Avanzato) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Fa girare il motore per un certo numero di rotazioni, gradi o secondi alla velocità indicata.
 
 - Unità: `rotazioni`, `gradi`, `secondi`
@@ -58,7 +64,7 @@ Porta il motore in una posizione assoluta (riferita al segno di zero del motore 
 - Solo motori con encoder.
 
 ### `vai alla posizione relativa … a … % velocità` (Principiante) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Porta il motore in una posizione, in gradi, contata a partire dal punto impostato con **imposta posizione relativa**.
 
 - Uso tipico: sterzo con un servo, in cui il valore del joystick fornisce l'angolo.
@@ -133,6 +139,9 @@ Restituisce la posizione relativa del motore, in gradi.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Restituisce la velocità attuale del motore.
 
+- Con un motore con encoder (su Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, porte 1–4 del BuWizz 3) il blocco restituisce la velocità misurata.
+- Gli hub senza sensore di velocità (BuWizz 2, porte 5–6 del BuWizz 3, WeDo 2.0, SBrick, Mould King) restituiscono la velocità a cui gira la porta: la velocità dopo un avvio e 0 dopo un arresto. Il solo blocco **imposta velocità a** non la cambia fino all'avvio successivo (su SBrick una porta in funzione prende subito la nuova velocità).
+
 ### `potenza` (Avanzato) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Restituisce la potenza attuale del motore.
@@ -163,7 +172,7 @@ I blocchi del profilo e i blocchi per le porte comandano gli stessi motori e le 
 :::
 
 ### `avvia i motori a … % velocità` (Principiante) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Avvia i motori di trazione alla velocità indicata.
 
 ### `impulso di potenza` (Principiante) {#block_hubs_technicmove_motors_power_pulse}

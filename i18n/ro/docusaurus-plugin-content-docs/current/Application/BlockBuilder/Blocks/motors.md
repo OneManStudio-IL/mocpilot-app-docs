@@ -13,25 +13,31 @@ Unele blocuri au nevoie de un motor cu senzor de rotație încorporat (encoder),
 
 ## Acționarea motoarelor {#running-motors}
 
+:::info Viteza implicită: 75 %
+Fiecare port are o viteză pe care o folosesc blocurile fără câmp propriu de viteză (**pornește motorul**, **rulează … pentru**, **mergi … la poziție**). Ea este **75 %** până când **setează viteza la** o schimbă, ca în aplicațiile LEGO® SPIKE™ și Robot Inventor. **Oprește motorul** nu o resetează: după `setează viteza la 60` → `pornește motorul` → `oprește motorul`, următorul **pornește motorul** merge din nou la 60 %. Câmpurile de viteză ale blocurilor au și ele valoarea 75 când tragi blocurile.
+
+Acest lucru se aplică tuturor huburilor pe care le controlează MOCPilot: BuWizz 2, BuWizz 3, huburile LEGO Powered Up (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick și Mould King 4.0 / 6.0. Programele pe care hubul Robot Inventor sau SPIKE le rulează singur dintr-un slot folosesc tot 75 %.
+:::
+
 ### `setează viteza la …` (Avansat) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Setează viteza (de la −100 la 100 %) pe care o folosesc **pornește motorul** și **rulează … pentru** pe aceste porturi. Blocul nu pornește singur motorul.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Setează viteza (de la −100 la 100 %) pe care o folosesc **pornește motorul** și **rulează … pentru** pe aceste porturi. Blocul nu pornește singur motorul. Fără el viteza este 75 %, iar o oprire nu o resetează.
 
 ### `pornește motorul …` (Începător) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Pornește motorul în sensul selectat, cu viteza setată de **setează viteza la**.
+Pornește motorul în sensul selectat, cu viteza setată de **setează viteza la** (75 % dacă nu a fost setată).
 
 - Sens: în sens orar sau în sens antiorar
 
 ### `pornește motorul la … % viteză` (Începător) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Pornește motorul cu viteza dată, de la −100 la 100 %. O viteză negativă îl rotește în sens invers.
 
 - Utilizare tipică: condusul cu un joystick sau un slider: pune valoarea comenzii în câmpul vitezei.
 
 ### `oprește motorul` (Începător) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Oprește motorul.
+Oprește motorul. Viteza setată de **setează viteza la** rămâne: următorul **pornește motorul** merge din nou cu ea.
 
 ### `rulează … pentru …` (Avansat) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Rotește motorul în sensul selectat un număr de rotații, grade sau secunde.
 - Doar motoare cu encoder.
 
 ### `rulează pentru … la … % viteză` (Avansat) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Rotește motorul un număr de rotații, grade sau secunde, cu viteza dată.
 
 - Unități: `rotații`, `grade`, `secunde`
@@ -58,7 +64,7 @@ Rotește motorul într-o poziție absolută (marcajul de zero propriu al motorul
 - Doar motoare cu encoder.
 
 ### `mergi la poziție relativă … la … % viteză` (Începător) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Rotește motorul într-o poziție, în grade, măsurată de la punctul setat cu **setează poziția relativă**.
 
 - Utilizare tipică: virarea cu un servo, unde valoarea joystickului dă unghiul.
@@ -133,6 +139,9 @@ Returnează poziția relativă a motorului, în grade.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Returnează viteza curentă a motorului.
 
+- Cu un motor cu encoder (pe Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, porturile 1–4 ale BuWizz 3) blocul returnează viteza măsurată.
+- Huburile fără senzor de viteză (BuWizz 2, porturile 5–6 ale BuWizz 3, WeDo 2.0, SBrick, Mould King) returnează viteza cu care merge portul: viteza după o pornire și 0 după o oprire. **Setează viteza la** singur nu o schimbă până la următoarea pornire (pe SBrick un port care merge preia imediat noua viteză).
+
 ### `putere` (Avansat) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Returnează puterea curentă a motorului.
@@ -163,7 +172,7 @@ Blocurile de profil și blocurile pentru porturi comandă aceleași motoare și 
 :::
 
 ### `porni motoarele la … % viteză` (Începător) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Pornește motoarele de tracțiune cu viteza dată.
 
 ### `impuls de putere` (Începător) {#block_hubs_technicmove_motors_power_pulse}

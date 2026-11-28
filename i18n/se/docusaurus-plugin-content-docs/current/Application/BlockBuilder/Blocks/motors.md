@@ -13,25 +13,31 @@ Vissa block kräver en motor med inbyggd rotationssensor (pulsgivare), till exem
 
 ## Köra motorer {#running-motors}
 
+:::info Standardhastighet: 75 %
+Varje port har en hastighet som används av de block som saknar ett eget hastighetsfack (**starta motor**, **köra … för**, **gå … till position**). Den är **75 %** tills **ställ in hastighet till** ändrar den, precis som i apparna LEGO® SPIKE™ och Robot Inventor. **Stoppa motor** återställer den inte: efter `ställ in hastighet till 60` → `starta motor` → `stoppa motor` kör nästa **starta motor** med 60 % igen. Blockens hastighetsfack är också 75 när du drar in blocken.
+
+Detta gäller alla hubbar som MOCPilot styr: BuWizz 2, BuWizz 3, LEGO Powered Up-hubbarna (Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub), WeDo 2.0, SPIKE / Robot Inventor, SBrick och Mould King 4.0 / 6.0. Program som Robot Inventor- eller SPIKE-hubben kör på egen hand från en programplats använder också 75 %.
+:::
+
 ### `ställ in hastighet till …` (Avancerad) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-Ställer in den hastighet (från −100 till 100 %) som **starta motor** och **köra … för** använder på dessa portar. Blocket startar inte motorn av sig självt.
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+Ställer in den hastighet (från −100 till 100 %) som **starta motor** och **köra … för** använder på dessa portar. Blocket startar inte motorn av sig självt. Utan det är hastigheten 75 %, och ett stopp återställer den inte.
 
 ### `starta motor …` (Nybörjare) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-Startar motorn i vald riktning med den hastighet som ställts in med **ställ in hastighet till**.
+Startar motorn i vald riktning med den hastighet som ställts in med **ställ in hastighet till** (75 % om den inte har ställts in).
 
 - Riktning: medurs eller moturs
 
 ### `starta motor vid … % hastighet` (Nybörjare) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 Startar motorn med angiven hastighet, från −100 till 100 %. En negativ hastighet får den att snurra åt andra hållet.
 
 - Typisk användning: köra med en joystick eller ett skjutreglage: lägg kontrollens värde i hastighetsfacket.
 
 ### `stoppa motor` (Nybörjare) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-Stoppar motorn.
+Stoppar motorn. Hastigheten som ställts in med **ställ in hastighet till** finns kvar: nästa **starta motor** kör med den igen.
 
 ### `köra … för …` (Avancerad) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ Kör motorn i vald riktning ett antal varv, grader eller sekunder.
 - Endast motorer med pulsgivare.
 
 ### `köra i … vid … % hastighet` (Avancerad) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 Kör motorn ett antal varv, grader eller sekunder med angiven hastighet.
 
 - Enheter: `rotationer`, `grader`, `sekunder`
@@ -58,7 +64,7 @@ Vrider motorn till en absolut position (motorns eget nollmärke).
 - Endast motorer med pulsgivare.
 
 ### `gå till relativ position … vid … % hastighet` (Nybörjare) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 Vrider motorn till en position, i grader, räknat från den punkt som ställts in med **ställ in relativ position**.
 
 - Typisk användning: styrning med servo, där joystickens värde ger vinkeln.
@@ -133,6 +139,9 @@ Returnerar motorns relativa position, i grader.
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 Returnerar motorns aktuella hastighet.
 
+- Med en motor med pulsgivare (på Technic Hub, City Hub, BOOST Move Hub, Technic Move Hub, SPIKE / Robot Inventor, BuWizz 3 portarna 1–4) returnerar blocket den uppmätta hastigheten.
+- Hubbar utan hastighetssensor (BuWizz 2, BuWizz 3 portarna 5–6, WeDo 2.0, SBrick, Mould King) returnerar den hastighet som porten kör med: hastigheten efter en start och 0 efter ett stopp. **Ställ in hastighet till** ensamt ändrar den inte förrän nästa start (på SBrick tar en port som kör den nya hastigheten direkt).
+
 ### `kraft` (Avancerad) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 Returnerar motorns aktuella effekt.
@@ -163,7 +172,7 @@ Profilblocken och portblocken styr samma motorer och lampor: det senaste kommand
 :::
 
 ### `starta motorer vid … % hastighet` (Nybörjare) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 Startar drivmotorerna med angiven hastighet.
 
 ### `kraftpuls` (Nybörjare) {#block_hubs_technicmove_motors_power_pulse}

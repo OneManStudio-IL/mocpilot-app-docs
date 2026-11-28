@@ -13,23 +13,29 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## 运行电机 {#running-motors}
 
+:::info 默认速度：75 %
+每个端口都有一个速度，供没有自己速度输入的积木使用（**启动电机**、**运行 … 持续 …**、**前进 … 到位置 …**）。在**设置速度为**更改它之前，它是 **75 %**，与 LEGO® SPIKE™ 和 Robot Inventor 应用一样。**停止电机**不会重置它：执行 `设置速度为 60` → `启动电机` → `停止电机` 之后，下一次**启动电机**仍以 60 % 运行。积木的速度输入在拖入时也是 75。
+
+这适用于 MOCPilot 驱动的所有集线器：BuWizz 2、BuWizz 3、LEGO Powered Up 集线器（Technic Hub、City Hub、BOOST Move Hub、Technic Move Hub）、WeDo 2.0、SPIKE / Robot Inventor、SBrick 以及 Mould King 4.0 / 6.0。Robot Inventor 或 SPIKE 集线器从程序槽自行运行的程序也使用 75 %。
+:::
+
 ### `设置速度为 …`（进阶） {#block_hubs_all_motors_port_set_motor_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
 
-设置这些端口上**启动电机**和**运行 … 持续 …**所使用的速度（−100 到 100 %）。这个积木本身不会启动电机。
+设置这些端口上**启动电机**和**运行 … 持续 …**所使用的速度（−100 到 100 %）。这个积木本身不会启动电机。没有它时速度为 75 %，停止也不会重置它。
 
 ### `启动电机 …`（初学者） {#block_hubs_all_motors_port_start_motor}
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
 
-按所选方向、以**设置速度为**设定的速度启动电机。
+按所选方向、以**设置速度为**设定的速度启动电机（未设置时为 75 %）。
 
 - 方向：顺时针或逆时针
 
 ### `启动电机于 … 速度 %`（初学者） {#block_hubs_all_motors_port_start_motor_at_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 
 以指定速度（−100 到 100 %）启动电机。速度为负时电机反向转动。
 
@@ -39,7 +45,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
 
-停止电机。
+停止电机。由**设置速度为**设定的速度会保留：下一次**启动电机**仍以该速度运行。
 
 ### `运行 … 持续 …`（进阶） {#block_hubs_all_motors_port_run_for}
 
@@ -53,7 +59,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ### `运行持续 … 在 … 速度 %`（进阶） {#block_hubs_all_motors_port_run_for_at_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 
 让电机以指定速度运行一定的圈数、度数或秒数。
 
@@ -73,7 +79,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ### `移动到相对位置 … 在 … 速度 %`（初学者） {#block_hubs_all_motors_port_go_to_relative_position}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 
 让电机转到一个以度为单位的位置，该位置从**设置相对位置**设定的点开始计算。
 
@@ -169,6 +175,9 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 返回电机的当前速度。
 
+- 使用编码器电机时（在 Technic Hub、City Hub、BOOST Move Hub、Technic Move Hub、SPIKE / Robot Inventor、BuWizz 3 端口 1–4 上），积木返回测得的速度。
+- 没有速度传感器的集线器（BuWizz 2、BuWizz 3 端口 5–6、WeDo 2.0、SBrick、Mould King）返回端口当前运行的速度：启动后为该速度，停止后为 0。仅有**设置速度为**不会改变它，直到下一次启动（在 SBrick 上，正在运行的端口会立即采用新速度）。
+
 ### `功率`（进阶） {#block_hubs_all_motors_port_power}
 
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
@@ -206,7 +215,7 @@ Technic Move Hub（用于 LEGO® Technic 遥控车）有两种编程方式：
 
 ### `以此启动电机 … 速度 %`（初学者） {#block_hubs_technicmove_motors_start_motors_at_speed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 
 以指定速度启动驱动电机。
 

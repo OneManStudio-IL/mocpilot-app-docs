@@ -13,25 +13,31 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## モーターを動かす {#running-motors}
 
+:::info 既定の速度：75 %
+各ポートには、自分の速度入力を持たないブロック（**モーターを起動**、**実行 … の間**、**進む … 位置へ**）が使う速度があります。**速度を設定** で変えるまでは **75 %** で、LEGO® SPIKE™ や Robot Inventor のアプリと同じです。**モーターを停止** ではリセットされません。`速度を設定 60` → `モーターを起動` → `モーターを停止` のあと、次の **モーターを起動** も再び 60 % で回ります。ブロックをドラッグして置いたときの速度入力の値も 75 です。
+
+これは MOCPilot が制御するすべてのハブに当てはまります：BuWizz 2、BuWizz 3、LEGO Powered Up のハブ（Technic Hub、City Hub、BOOST Move Hub、Technic Move Hub）、WeDo 2.0、SPIKE / Robot Inventor、SBrick、Mould King 4.0 / 6.0。Robot Inventor や SPIKE のハブがプログラムスロットから単独で実行するプログラムも 75 % を使います。
+:::
+
 ### `速度を設定 …` (上級者) {#block_hubs_all_motors_port_set_motor_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
-これらのポートで **モーターを起動** と **実行 … の間** が使う速度（−100～100 %）を設定します。このブロックだけではモーターは動き出しません。
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_set_motor_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_set_motor_speed.svg" />
+これらのポートで **モーターを起動** と **実行 … の間** が使う速度（−100～100 %）を設定します。このブロックだけではモーターは動き出しません。このブロックを使わなければ速度は 75 % で、停止してもリセットされません。
 
 ### `モーターを起動 …` (初心者) {#block_hubs_all_motors_port_start_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor.svg')} alt="block_hubs_all_motors_port_start_motor.svg" />
-**速度を設定** で決めた速度で、選んだ方向にモーターを回し始めます。
+**速度を設定** で決めた速度（設定していなければ 75 %）で、選んだ方向にモーターを回し始めます。
 
 - 方向：時計回りまたは反時計回り
 
 ### `モーターを起動（設定値） … 速度 %` (初心者) {#block_hubs_all_motors_port_start_motor_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_start_motor_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_start_motor_at_speed.svg" />
 指定した速度（−100～100 %）でモーターを回し始めます。マイナスの速度では逆方向に回ります。
 
 - 主な使い方：ジョイスティックやスライダーで走らせる。コントロールの値を速度の欄に入れます。
 
 ### `モーターを停止` (初心者) {#block_hubs_all_motors_port_stop_motor}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_stop_motor.svg')} alt="block_hubs_all_motors_port_stop_motor.svg" />
-モーターを止めます。
+モーターを止めます。**速度を設定** で決めた速度はそのまま残り、次の **モーターを起動** も再びその速度で回ります。
 
 ### `実行 … の間 …` (上級者) {#block_hubs_all_motors_port_run_for}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for.svg')} alt="block_hubs_all_motors_port_run_for.svg" />
@@ -42,7 +48,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 - エンコーダー付きモーター専用です。
 
 ### `の間実行 … で … 速度 %` (上級者) {#block_hubs_all_motors_port_run_for_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_run_for_at_speed.svg?v=20261128')} alt="block_hubs_all_motors_port_run_for_at_speed.svg" />
 指定した速度で、指定した回転数・角度・秒数だけモーターを回します。
 
 - 単位：`回転`、`度`、`秒`
@@ -58,7 +64,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 - エンコーダー付きモーター専用です。
 
 ### `相対位置へ移動 … で … 速度 %` (初心者) {#block_hubs_all_motors_port_go_to_relative_position}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_go_to_relative_position.svg?v=20261128')} alt="block_hubs_all_motors_port_go_to_relative_position.svg" />
 **相対位置を設定** で決めた点を基準に、指定した角度（度）の位置までモーターを回します。
 
 - 主な使い方：サーボによるステアリング。ジョイスティックの値で角度を決めます。
@@ -133,6 +139,9 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_speed.svg')} alt="block_hubs_all_motors_port_speed.svg" />
 モーターの現在の速度を返します。
 
+- エンコーダー付きモーター（Technic Hub、City Hub、BOOST Move Hub、Technic Move Hub、SPIKE / Robot Inventor、BuWizz 3 のポート 1～4）では、測定した速度を返します。
+- 速度センサーのないハブ（BuWizz 2、BuWizz 3 のポート 5～6、WeDo 2.0、SBrick、Mould King）は、ポートが回っている速度を返します。起動後はその速度、停止後は 0 です。**速度を設定** だけでは、次に起動するまで値は変わりません（SBrick では、回っているポートがすぐに新しい速度になります）。
+
 ### `電力` (上級者) {#block_hubs_all_motors_port_power}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_motors_port_power.svg')} alt="block_hubs_all_motors_port_power.svg" />
 モーターの現在のパワーを返します。
@@ -163,7 +172,7 @@ Technic Move Hub（LEGO® Technic のリモコンカーのハブ）は、2 通�
 :::
 
 ### `モーターを起動 … 速度 %` (初心者) {#block_hubs_technicmove_motors_start_motors_at_speed}
-<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_technicmove_motors_start_motors_at_speed.svg?v=20261128')} alt="block_hubs_technicmove_motors_start_motors_at_speed.svg" />
 駆動モーターを指定した速度で回し始めます。
 
 ### `パワーパルス` (初心者) {#block_hubs_technicmove_motors_power_pulse}
