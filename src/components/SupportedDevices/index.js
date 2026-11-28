@@ -74,17 +74,6 @@ const devices = [
     }),
   },
   {
-    name: 'LEGO® SPIKE™ Essential Hub',
-    partNumber: '45609',
-    imgSrc: 'img/devices/essential_hub_p.webp',
-    alt: 'SPIKE Essential Hub',
-    comment: translate({
-      id: 'supportedDevices.spikeEssentialHub.comment',
-      message: 'Beta',
-      description: 'Shown in supported hubs table for SPIKE Essential Hub',
-    }),
-  },
-  {
     name: 'BuWizz® 2.0 Hub',
     partNumber: '',
     imgSrc: 'img/devices/buwizz2_hub_p.webp',

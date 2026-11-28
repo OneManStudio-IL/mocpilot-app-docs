@@ -19,8 +19,7 @@ Note:
 - Un profil are 5 sloturi de hub: 2 sunt gratuite, iar încă 3 vin odată cu achiziția unui slot de hub suplimentar sau cu [MocPilot Pro](/docs/Application/Account/Pro).
 - Huburile **Mould King** doar primesc comenzi (fără senzori, fără răspuns). Într-un profil poate fi folosit un singur tip de Mould King: până la 3 huburi Mould King 4.0 sau 1 Mould King 6.0.
 - Hubul **Robot Inventor** (LEGO® Large Hub) și hubul **SPIKE Prime** (beta, firmware SPIKE Legacy) folosesc Bluetooth clasic și nu sunt disponibile pe iPhone și iPad. Pe Windows și Mac se conectează și cu un cablu USB. Vezi [Hubul MINDSTORMS Robot Inventor](/docs/Application/Hubs/RobotInventorHub).
-- Hubul **SPIKE Essential** (beta) se conectează prin Bluetooth Low Energy, la fel ca Technic Hub: 2 porturi, o lumină, înclinare și accelerație. Și el are nevoie de firmware-ul SPIKE Legacy; huburile cu firmware-ul SPIKE App 3 nu sunt încă acceptate.
-- Huburile SPIKE Prime și SPIKE Essential sunt marcate cu **Beta** în aplicație: suportul pentru ele este nou și nu a fost încă verificat pe toate huburile.
+- Hubul SPIKE Prime cu firmware SPIKE Legacy este marcat cu **Beta** în aplicație: suportul pentru el este nou și nu a fost încă verificat pe toate huburile.
 - Actualizarea și recuperarea firmware-ului sunt disponibile pentru Technic Hub, Technic Move Hub, BOOST Move Hub și City Hub. Vezi [Actualizarea firmware-ului](/docs/Application/Hubs/FirmwareUpdating).
 - Ce poate face fiecare hub în afară de motoare și lumini este descris în [Funcții specifice huburilor](/docs/Application/Hubs/HubFunctions).
 
