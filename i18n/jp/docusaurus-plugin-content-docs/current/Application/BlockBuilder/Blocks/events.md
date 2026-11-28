@@ -65,11 +65,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ### `とき … … ボタン …` (初心者) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 ハブのボタンが押されたとき、または離されたときに実行します。
 
 - 状態の選択肢：`押された`、`離された`、`変更された`
+- ボタン：LEGO® ハブには `緑` があり、LEGO® Powered Up リモコンにはさらに `A +`、`A 赤`、`A −`、`B +`、`B 赤`、`B −` があります。
 - ハブ：LEGO Powered Up のハブ、WeDo 2.0、Robot Inventor。ボタンの一覧はハブによって異なります。
 
 ### `とき … が 接続済み / 切断済み` (初心者) {#block_hubs_all_event_connection_changed}

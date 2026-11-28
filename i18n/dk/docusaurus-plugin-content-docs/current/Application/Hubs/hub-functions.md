@@ -77,7 +77,7 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor og fjernbetjeningen
 
 Dens knapper er input, så du kan køre en model med den fysiske fjernbetjening via MOCPilot (Hurtige forbindelser: **Hub**-input → Knap; Logikblokke: hændelser for hubbens knapper).
 
-- Knapper: `A plus`, `A center` (rød) og `A minus` til venstre, `B plus`, `B center` og `B minus` til højre og den grønne `center`-knap i midten, som Logikblokke kalder dem. I Hurtige forbindelser hedder de **Knap A +**, **Knap A rød**, **Knap A −**, **Knap B +**, **Knap B rød**, **Knap B −** og **Grøn knap**.
+- Knapper: +, rød og − på side A (venstre) og på side B (højre) og den grønne knap i midten. Logikblokke kalder dem `A +`, `A rød`, `A −`, `B +`, `B rød`, `B −` og `grøn`; Hurtige forbindelser kalder dem **Knap A +**, **Knap A rød**, **Knap A −**, **Knap B +**, **Knap B rød**, **Knap B −** og **Grøn knap**.
 - Hver knap virker for sig, så du kan holde flere nede på én gang: for eksempel holde speederen på den ene side og styre med den anden.
 - Fjernbetjeningen rapporterer sit batteriniveau i procent, og dens LED-farve kan ændres (se ovenfor).
 

@@ -65,11 +65,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ### `当 … … 按钮 …`（初学者） {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 当集线器上的按钮被按下或松开时运行。
 
 - 状态选项：`按下`、`松开`、`已更改`
+- 按钮：LEGO® 集线器上为 `绿色`；LEGO® Powered Up 遥控器还有 `A +`、`A 红色`、`A −`、`B +`、`B 红色` 和 `B −`。
 - 集线器：LEGO Powered Up 集线器、WeDo 2.0 和 Robot Inventor。按钮列表取决于集线器。
 
 ### `当 … 已连接 / 已断开`（初学者） {#block_hubs_all_event_connection_changed}

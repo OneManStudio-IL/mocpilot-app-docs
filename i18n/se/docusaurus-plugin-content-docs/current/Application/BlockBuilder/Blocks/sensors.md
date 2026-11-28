@@ -73,11 +73,11 @@ Ställer in effektläget på en Technic Move Hub.
 Knappblocket listar de hubbar det fungerar med. Lutnings- och orienteringsblocken fungerar på BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub och Robot Inventor. På Technic Move Hub beräknas de från dess accelerometer för en hubb som är monterad med knappen nedåt, som i LEGO-bilmodellerna; den har ingen `yaw` och inget **ställ in … lutningsorientering till**.
 
 ### `är … … knapp …` (Nybörjare) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Returnerar `true` när den valda hubbknappen är i det valda tillståndet.
 
 - Tillstånd: `tryckt`, `släppt`
-- Hubbar: LEGO Powered Up-hubbar, WeDo 2.0 och Robot Inventor. Listan med knappar beror på hubben (oftast `centrum`).
+- Hubbar: LEGO Powered Up-hubbar, WeDo 2.0 och Robot Inventor. Listan med knappar beror på hubben: `grön` på LEGO®-hubbar; LEGO® Powered Up-fjärrkontrollen har dessutom `A +`, `A röd`, `A −`, `B +`, `B röd` och `B −`.
 
 ### `… … vinkel` (Nybörjare) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

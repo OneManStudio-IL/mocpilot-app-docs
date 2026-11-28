@@ -65,11 +65,12 @@ Questi blocchi compaiono quando un hub del profilo li supporta. Non esistono per
 
 ### `quando … … pulsante …` (Principiante) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Viene eseguito quando un pulsante dell'hub viene premuto o rilasciato.
 
 - Opzioni di stato: `premuto`, `rilasciato`, `cambiato`
+- Pulsanti: `verde` sugli hub LEGO®; il telecomando LEGO® Powered Up ha anche `A +`, `A rosso`, `A −`, `B +`, `B rosso` e `B −`.
 - Hub: hub LEGO Powered Up, WeDo 2.0 e Robot Inventor. L'elenco dei pulsanti dipende dall'hub.
 
 ### `quando … è connesso / disconnesso` (Principiante) {#block_hubs_all_event_connection_changed}

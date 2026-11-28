@@ -65,11 +65,12 @@ Nämä lohkot näkyvät, kun jokin profiilin hubi tukee niitä. Mould King -hube
 
 ### `kun … … painike …` (Aloittelija) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Suoritetaan, kun hubin painiketta painetaan tai se vapautetaan.
 
 - Tilavaihtoehdot: `painettu`, `vapautettu`, `muutettu`
+- Painikkeet: `vihreä` LEGO®-hubeissa; LEGO® Powered Up -kaukosäätimessä on lisäksi `A +`, `A punainen`, `A −`, `B +`, `B punainen` ja `B −`.
 - Hubit: LEGO Powered Up -hubit, WeDo 2.0 ja Robot Inventor. Painikkeiden luettelo riippuu hubista.
 
 ### `kun … on yhdistetty / yhteys katkaistu` (Aloittelija) {#block_hubs_all_event_connection_changed}

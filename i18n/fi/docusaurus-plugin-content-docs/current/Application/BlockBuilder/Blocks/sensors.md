@@ -73,11 +73,11 @@ Asettaa Technic Move Hubin tehotilan.
 Painikelohkon kuvauksessa luetellaan hubit, joiden kanssa se toimii. Kallistus- ja suuntalohkot toimivat BuWizz 2:ssa, BuWizz 3:ssa, BOOST Move Hubissa, Technic Hubissa, Technic Move Hubissa ja Robot Inventorissa. Technic Move Hubissa ne lasketaan sen kiihtyvyysanturista hubille, joka on asennettu painike alaspäin kuten LEGO-automalleissa; siinä ei ole `kääntö`-kulmaa eikä lohkoa **aseta … kallistuksen suuntaan**.
 
 ### `on … … painike …` (Aloittelija) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Palauttaa arvon `true`, kun valittu hubin painike on valitussa tilassa.
 
 - Tilat: `painettu`, `vapautettu`
-- Hubit: LEGO Powered Up -hubit, WeDo 2.0 ja Robot Inventor. Painikkeiden luettelo riippuu hubista (yleensä `keskusta`).
+- Hubit: LEGO Powered Up -hubit, WeDo 2.0 ja Robot Inventor. Painikkeiden luettelo riippuu hubista: `vihreä` LEGO®-hubeissa; LEGO® Powered Up -kaukosäätimessä on lisäksi `A +`, `A punainen`, `A −`, `B +`, `B punainen` ja `B −`.
 
 ### `… … kulma` (Aloittelija) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

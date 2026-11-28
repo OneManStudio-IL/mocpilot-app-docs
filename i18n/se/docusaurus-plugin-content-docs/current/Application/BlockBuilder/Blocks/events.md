@@ -65,11 +65,12 @@ De här blocken visas när en hubb i profilen stöder dem. De finns inte för Mo
 
 ### `när … … knapp …` (Nybörjare) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Körs när en knapp på hubben trycks in eller släpps.
 
 - Tillstånd: `tryckt`, `släppt`, `ändrad`
+- Knappar: `grön` på LEGO®-hubbar; LEGO® Powered Up-fjärrkontrollen har dessutom `A +`, `A röd`, `A −`, `B +`, `B röd` och `B −`.
 - Hubbar: LEGO Powered Up-hubbar, WeDo 2.0 och Robot Inventor. Listan med knappar beror på hubben.
 
 ### `när … är ansluten / frånkopplad` (Nybörjare) {#block_hubs_all_event_connection_changed}

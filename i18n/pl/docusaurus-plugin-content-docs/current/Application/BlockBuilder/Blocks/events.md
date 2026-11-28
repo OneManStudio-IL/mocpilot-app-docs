@@ -65,11 +65,12 @@ Te bloki pojawiają się, gdy obsługuje je hub w profilu. Nie istnieją dla hub
 
 ### `gdy … … przycisk …` (Początkujący) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Uruchamia się, gdy przycisk na hubie zostanie naciśnięty lub zwolniony.
 
 - Opcje stanu: `naciśnięty`, `zwolniony`, `zmieniony`
+- Przyciski: `zielony` na hubach LEGO®; pilot LEGO® Powered Up ma dodatkowo `A +`, `A czerwony`, `A −`, `B +`, `B czerwony` i `B −`.
 - Huby: huby LEGO Powered Up, WeDo 2.0 i Robot Inventor. Lista przycisków zależy od huba.
 
 ### `gdy … jest połączony / rozłączony` (Początkujący) {#block_hubs_all_event_connection_changed}

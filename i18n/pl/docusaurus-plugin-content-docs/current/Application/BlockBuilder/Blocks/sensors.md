@@ -73,11 +73,11 @@ Ustawia tryb mocy Technic Move Hub.
 Blok przycisku podaje huby, z którymi działa. Bloki nachylenia i orientacji działają w BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub i Robot Inventor. W Technic Move Hub są obliczane z jego akcelerometru dla huba zamontowanego przyciskiem w dół, jak w modelach samochodów LEGO; nie ma on kąta `odchylenie` ani bloku **ustawić … orientacja nachylenia do …**.
 
 ### `jest … … przycisk …` (Początkujący) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Zwraca `true`, gdy wybrany przycisk huba jest w wybranym stanie.
 
 - Stany: `naciśnięty`, `zwolniony`
-- Huby: huby LEGO Powered Up, WeDo 2.0 i Robot Inventor. Lista przycisków zależy od huba (zwykle `środek`).
+- Huby: huby LEGO Powered Up, WeDo 2.0 i Robot Inventor. Lista przycisków zależy od huba: `zielony` na hubach LEGO®; pilot LEGO® Powered Up ma dodatkowo `A +`, `A czerwony`, `A −`, `B +`, `B czerwony` i `B −`.
 
 ### `… … kąt` (Początkujący) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

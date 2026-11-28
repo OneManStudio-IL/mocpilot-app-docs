@@ -73,11 +73,11 @@ Nastaví režim výkonu Technic Move Hubu.
 Blok tlačidla uvádza huby, s ktorými funguje. Bloky náklonu a orientácie fungujú na BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub a Robot Inventor. Na Technic Move Hube sa počítajú z jeho akcelerometra pre hub namontovaný tlačidlom nadol, ako v modeloch áut LEGO; nemá uhol `vybočenie` ani blok **nastaviť … orientácia náklonu na …**.
 
 ### `je … … tlačidlo …` (Začiatočník) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Vráti `true`, keď je vybrané tlačidlo hubu vo vybranom stave.
 
 - Stavy: `stlačené`, `uvoľnené`
-- Huby: huby LEGO Powered Up, WeDo 2.0 a Robot Inventor. Zoznam tlačidiel závisí od hubu (zvyčajne `stred`).
+- Huby: huby LEGO Powered Up, WeDo 2.0 a Robot Inventor. Zoznam tlačidiel závisí od hubu: `zelené` na huboch LEGO®; diaľkový ovládač LEGO® Powered Up má navyše `A +`, `A červené`, `A −`, `B +`, `B červené` a `B −`.
 
 ### `… … uhol` (Začiatočník) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

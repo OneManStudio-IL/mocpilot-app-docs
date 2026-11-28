@@ -88,12 +88,12 @@ Mould King 集线器不报告任何数据，因此没有这些积木。
 
 ### `是否 … … 按钮 …`（初学者） {#block_hubs_all_sensors_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 
 所选集线器按钮处于所选状态时返回 `true`。
 
 - 状态：`按下`、`松开`
-- 集线器：LEGO Powered Up 集线器、WeDo 2.0 和 Robot Inventor。按钮列表取决于集线器（通常为 `中心`）。
+- 集线器：LEGO Powered Up 集线器、WeDo 2.0 和 Robot Inventor。按钮列表取决于集线器：LEGO® 集线器上为 `绿色`；LEGO® Powered Up 遥控器还有 `A +`、`A 红色`、`A −`、`B +`、`B 红色` 和 `B −`。
 
 ### `… … 角度`（初学者） {#block_hubs_all_sensors_tilt}
 

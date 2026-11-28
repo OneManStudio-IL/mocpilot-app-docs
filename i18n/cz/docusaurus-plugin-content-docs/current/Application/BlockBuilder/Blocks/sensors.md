@@ -88,12 +88,12 @@ Blok tlačítka uvádí huby, se kterými funguje. Bloky náklonu a orientace fu
 
 ### `je … … tlačítko …` (Začátečník) {#block_hubs_all_sensors_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 
 Vrací `true`, když je vybrané tlačítko hubu ve vybraném stavu.
 
 - Stavy: `stisknuto`, `uvolněno`
-- Huby: huby LEGO Powered Up, WeDo 2.0 a Robot Inventor. Seznam tlačítek závisí na hubu (obvykle `střed`).
+- Huby: huby LEGO Powered Up, WeDo 2.0 a Robot Inventor. Seznam tlačítek závisí na hubu: `zelené` na hubech LEGO®; ovladač LEGO® Powered Up má navíc `A +`, `A červené`, `A −`, `B +`, `B červené` a `B −`.
 
 ### `… … úhel` (Začátečník) {#block_hubs_all_sensors_tilt}
 

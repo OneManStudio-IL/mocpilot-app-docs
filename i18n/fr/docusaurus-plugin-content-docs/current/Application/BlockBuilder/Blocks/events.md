@@ -65,11 +65,12 @@ Ces blocs apparaissent lorsqu’un hub du profil les prend en charge. Ils n’ex
 
 ### `quand … … bouton …` (Débutant) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 S’exécute lorsqu’un bouton du hub est appuyé ou relâché.
 
 - États possibles : `appuyé`, `relâché`, `changé`
+- Boutons : `vert` sur les hubs LEGO® ; la télécommande LEGO® Powered Up a aussi `A +`, `A rouge`, `A −`, `B +`, `B rouge` et `B −`.
 - Hubs : hubs LEGO Powered Up, WeDo 2.0 et Robot Inventor. La liste des boutons dépend du hub.
 
 ### `quand … est connecté / déconnecté` (Débutant) {#block_hubs_all_event_connection_changed}

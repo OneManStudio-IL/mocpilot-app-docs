@@ -73,11 +73,11 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Для блока кнопки указано, с какими хабами он работает. Блоки наклона и ориентации работают с BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub и Robot Inventor. На Technic Move Hub они вычисляются по его акселерометру для хаба, установленного кнопкой вниз, как в моделях машин LEGO; у него нет угла `рысканье` и нет блока **установить … ориентация наклона в …**.
 
 ### `является … кнопка …` (Новичок) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Возвращает `true`, если выбранная кнопка хаба находится в выбранном состоянии.
 
 - Состояния: `нажата`, `отпущен`
-- Хабы: LEGO Powered Up, WeDo 2.0 и Robot Inventor. Набор кнопок зависит от хаба (обычно `center`).
+- Хабы: LEGO Powered Up, WeDo 2.0 и Robot Inventor. Набор кнопок зависит от хаба: `зелёная` на хабах LEGO®; у пульта LEGO® Powered Up есть ещё `A +`, `A красная`, `A −`, `B +`, `B красная` и `B −`.
 
 ### `… … угол` (Новичок) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

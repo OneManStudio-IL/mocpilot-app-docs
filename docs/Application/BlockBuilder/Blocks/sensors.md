@@ -73,11 +73,11 @@ Sets the power mode of a Technic Move Hub.
 The button block lists the hubs it works with. The tilt and orientation blocks work on BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub and Robot Inventor. On the Technic Move Hub they are computed from its accelerometer for the hub mounted button down, as in the LEGO car models; it has no `yaw` and no **set tilt orientation**.
 
 ### `is … … button …` (Beginner) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Returns `true` when the selected hub button is in the selected state.
 
 - States: `pressed`, `released`
-- Hubs: LEGO Powered Up hubs, WeDo 2.0 and Robot Inventor. The list of buttons depends on the hub (usually `center`).
+- Hubs: LEGO Powered Up hubs, WeDo 2.0 and Robot Inventor. The list of buttons depends on the hub: `green` on LEGO® hubs; the LEGO® Powered Up remote also has `A +`, `A red`, `A -`, `B +`, `B red` and `B -`.
 
 ### `… … angle` (Beginner) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

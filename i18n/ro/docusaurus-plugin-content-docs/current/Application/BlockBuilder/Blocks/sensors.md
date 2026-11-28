@@ -73,11 +73,11 @@ Setează modul de putere al unui Technic Move Hub.
 Blocul pentru buton listează huburile cu care funcționează. Blocurile de înclinare și orientare funcționează pe BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub și Robot Inventor. Pe Technic Move Hub ele sunt calculate din accelerometrul lui, pentru hubul montat cu butonul în jos, ca la modelele de mașini LEGO; nu are unghiul `girație` și nici blocul **setează … orientare înclinată la …**.
 
 ### `este … … buton …` (Începător) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Returnează `true` când butonul selectat al hubului este în starea selectată.
 
 - Stări: `apăsat`, `eliberat`
-- Huburi: huburile LEGO Powered Up, WeDo 2.0 și Robot Inventor. Lista butoanelor depinde de hub (de obicei `centru`).
+- Huburi: huburile LEGO Powered Up, WeDo 2.0 și Robot Inventor. Lista butoanelor depinde de hub: `verde` pe huburile LEGO®; telecomanda LEGO® Powered Up are în plus `A +`, `A roșu`, `A −`, `B +`, `B roșu` și `B −`.
 
 ### `… … unghi` (Începător) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

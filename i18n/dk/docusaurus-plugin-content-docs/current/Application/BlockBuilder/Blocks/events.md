@@ -65,11 +65,12 @@ Disse blokke vises, når en hub i profilen understøtter dem. De findes ikke til
 
 ### `når … … knap …` (Begynder) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Kører, når en knap på hubben trykkes ned eller slippes.
 
 - Tilstande: `trykket`, `sluppet`, `ændret`
+- Knapper: `grøn` på LEGO®-hubs; LEGO® Powered Up-fjernbetjeningen har desuden `A +`, `A rød`, `A −`, `B +`, `B rød` og `B −`.
 - Hubs: LEGO Powered Up-hubs, WeDo 2.0 og Robot Inventor. Listen over knapper afhænger af hubben.
 
 ### `når … er tilsluttet / afbrudt` (Begynder) {#block_hubs_all_event_connection_changed}

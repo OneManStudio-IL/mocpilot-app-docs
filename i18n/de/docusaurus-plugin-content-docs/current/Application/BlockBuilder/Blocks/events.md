@@ -65,11 +65,12 @@ Diese Blöcke erscheinen, wenn ein Hub im Profil sie unterstützt. Für Mould-Ki
 
 ### `wenn … … Taste …` (Anfänger) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Wird ausgeführt, wenn eine Taste am Hub gedrückt oder losgelassen wird.
 
 - Zustandsoptionen: `gedrückt`, `losgelassen`, `geändert`
+- Tasten: `grün` an LEGO®-Hubs; die LEGO® Powered Up-Fernbedienung hat zusätzlich `A +`, `A rot`, `A −`, `B +`, `B rot` und `B −`.
 - Hubs: LEGO Powered Up-Hubs, WeDo 2.0 und Robot Inventor. Die Liste der Tasten hängt vom Hub ab.
 
 ### `wenn … ist verbunden / getrennt` (Anfänger) {#block_hubs_all_event_connection_changed}

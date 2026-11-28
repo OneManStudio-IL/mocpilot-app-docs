@@ -73,11 +73,11 @@ Define o modo de potência de um Technic Move Hub.
 O bloco de botão lista os hubs com que funciona. Os blocos de inclinação e orientação funcionam no BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub e Robot Inventor. No Technic Move Hub, eles são calculados a partir do acelerômetro dele para o hub montado com o botão para baixo, como nos modelos de carro LEGO; ele não tem `guinada` nem **definir … orientação de inclinação para …**.
 
 ### `está … … botão …` (Iniciante) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Retorna `true` quando o botão do hub selecionado está no estado selecionado.
 
 - Estados: `pressionado`, `liberado`
-- Hubs: hubs LEGO Powered Up, WeDo 2.0 e Robot Inventor. A lista de botões depende do hub (normalmente `centro`).
+- Hubs: hubs LEGO Powered Up, WeDo 2.0 e Robot Inventor. A lista de botões depende do hub: `verde` nos hubs LEGO®; o controle remoto LEGO® Powered Up também tem `A +`, `A vermelho`, `A −`, `B +`, `B vermelho` e `B −`.
 
 ### `… … ângulo` (Iniciante) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

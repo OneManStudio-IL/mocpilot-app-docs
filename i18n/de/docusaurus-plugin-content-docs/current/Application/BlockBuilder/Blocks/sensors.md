@@ -73,11 +73,11 @@ Stellt den Leistungsmodus eines Technic Move Hub ein.
 Beim Tastenblock sind die Hubs angegeben, mit denen er funktioniert. Die Neigungs- und Ausrichtungsblöcke funktionieren mit BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub und Robot Inventor. Beim Technic Move Hub werden sie aus seinem Beschleunigungssensor berechnet, für einen Hub, der mit der Taste nach unten eingebaut ist, wie in den LEGO-Automodellen; er hat kein `Gieren` und kein **setzen … Neigungsausrichtung auf**.
 
 ### `ist … … Taste …` (Anfänger) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Liefert `true`, wenn die ausgewählte Hub-Taste im ausgewählten Zustand ist.
 
 - Zustände: `gedrückt`, `losgelassen`
-- Hubs: LEGO Powered Up-Hubs, WeDo 2.0 und Robot Inventor. Die Liste der Tasten hängt vom Hub ab (meist `Mitte`).
+- Hubs: LEGO Powered Up-Hubs, WeDo 2.0 und Robot Inventor. Die Liste der Tasten hängt vom Hub ab: `grün` an LEGO®-Hubs; die LEGO® Powered Up-Fernbedienung hat zusätzlich `A +`, `A rot`, `A −`, `B +`, `B rot` und `B −`.
 
 ### `… … Winkel` (Anfänger) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

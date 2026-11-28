@@ -65,11 +65,12 @@ Tyto bloky se objeví, když je některý hub v profilu podporuje. Pro huby Moul
 
 ### `když … … tlačítko …` (Začátečník) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Spustí se, když je tlačítko na hubu stisknuto nebo uvolněno.
 
 - Volby stavu: `stisknuto`, `uvolněno`, `změněno`
+- Tlačítka: `zelené` na hubech LEGO®; ovladač LEGO® Powered Up má navíc `A +`, `A červené`, `A −`, `B +`, `B červené` a `B −`.
 - Huby: huby LEGO Powered Up, WeDo 2.0 a Robot Inventor. Seznam tlačítek závisí na hubu.
 
 ### `když … je připojeno / odpojeno` (Začátečník) {#block_hubs_all_event_connection_changed}

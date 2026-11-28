@@ -73,11 +73,11 @@ Setter effektmodusen til en Technic Move Hub.
 Knappeblokken viser hvilke hubber den fungerer med. Blokkene for helling og orientering fungerer på BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub og Robot Inventor. På Technic Move Hub beregnes de fra akselerometeret for en hub montert med knappen ned, som i LEGO-bilmodellene; den har ingen `yaw` og ingen **sett … tiltorientering til**.
 
 ### `er … … knapp …` (Nybegynner) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Returnerer `true` når den valgte hubknappen er i den valgte tilstanden.
 
 - Tilstander: `trykket`, `sleppt`
-- Hubber: LEGO Powered Up-hubber, WeDo 2.0 og Robot Inventor. Listen over knapper avhenger av huben (vanligvis `senter`).
+- Hubber: LEGO Powered Up-hubber, WeDo 2.0 og Robot Inventor. Listen over knapper avhenger av huben: `grønn` på LEGO®-hubber; LEGO® Powered Up-fjernkontrollen har i tillegg `A +`, `A rød`, `A −`, `B +`, `B rød` og `B −`.
 
 ### `… … vinkel` (Nybegynner) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

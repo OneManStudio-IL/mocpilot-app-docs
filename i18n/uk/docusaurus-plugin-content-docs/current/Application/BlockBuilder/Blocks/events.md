@@ -65,11 +65,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ### `коли … кнопка …` (Початківець) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Спрацьовує, коли кнопку на хабі натиснуто або відпущено.
 
 - Варіанти стану: `натиснута`, `відпущено`, `змінено`
+- Кнопки: `зелена` на хабах LEGO®; пульт LEGO® Powered Up має ще `A +`, `A червона`, `A −`, `B +`, `B червона` і `B −`.
 - Хаби: хаби LEGO Powered Up, WeDo 2.0 і Robot Inventor. Перелік кнопок залежить від хаба.
 
 ### `коли … є підключено / відключено` (Початківець) {#block_hubs_all_event_connection_changed}

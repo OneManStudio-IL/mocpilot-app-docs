@@ -65,11 +65,12 @@ Aceste blocuri apar când un hub din profil le acceptă. Nu există pentru hubur
 
 ### `când … … buton …` (Începător) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Rulează când un buton al hubului este apăsat sau eliberat.
 
 - Opțiuni de stare: `apăsat`, `eliberat`, `schimbat`
+- Butoane: `verde` pe huburile LEGO®; telecomanda LEGO® Powered Up are în plus `A +`, `A roșu`, `A −`, `B +`, `B roșu` și `B −`.
 - Huburi: huburile LEGO Powered Up, WeDo 2.0 și Robot Inventor. Lista butoanelor depinde de hub.
 
 ### `când … este conectat / deconectat` (Începător) {#block_hubs_all_event_connection_changed}

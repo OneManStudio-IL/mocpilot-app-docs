@@ -65,11 +65,12 @@ Estes blocos aparecem quando algum hub do perfil os suporta. Eles não existem p
 
 ### `quando … … botão …` (Iniciante) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 É executado quando um botão do hub é pressionado ou solto.
 
 - Opções de estado: `pressionado`, `liberado`, `alterado`
+- Botões: `verde` nos hubs LEGO®; o controle remoto LEGO® Powered Up também tem `A +`, `A vermelho`, `A −`, `B +`, `B vermelho` e `B −`.
 - Hubs: hubs LEGO Powered Up, WeDo 2.0 e Robot Inventor. A lista de botões depende do hub.
 
 ### `quando … está conectado / desconectado` (Iniciante) {#block_hubs_all_event_connection_changed}

@@ -73,11 +73,11 @@ Technic Move Hub の電源モードを設定します。
 ボタンのブロックには、対応するハブが一覧で表示されます。傾きと向きのブロックは、BuWizz 2、BuWizz 3、BOOST Move Hub、Technic Hub、Technic Move Hub、Robot Inventor で使えます。Technic Move Hub では、LEGO の車のモデルと同じくボタンを下に向けて取り付けた状態を前提に、加速度計の値から計算されます。`ヨー` と **傾斜方向に設定** はありません。
 
 ### `が … … ボタン …` (初心者) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 選択したハブのボタンが選択した状態のとき、`true` を返します。
 
 - 状態：`押された`、`離された`
-- ハブ：LEGO Powered Up のハブ、WeDo 2.0、Robot Inventor。ボタンの一覧はハブによって異なります（通常は `中心`）。
+- ハブ：LEGO Powered Up のハブ、WeDo 2.0、Robot Inventor。ボタンの一覧はハブによって異なります。LEGO® ハブには `緑` があり、LEGO® Powered Up リモコンにはさらに `A +`、`A 赤`、`A −`、`B +`、`B 赤`、`B −` があります。
 
 ### `… … 角度` (初心者) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

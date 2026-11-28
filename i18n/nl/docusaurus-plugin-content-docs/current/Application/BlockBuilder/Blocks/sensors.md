@@ -73,11 +73,11 @@ Stelt de vermogensmodus van een Technic Move Hub in.
 Het knopblok vermeldt met welke hubs het werkt. De kantel- en oriëntatieblokken werken op BuWizz 2, BuWizz 3, BOOST Move Hub, Technic Hub, Technic Move Hub en Robot Inventor. Op de Technic Move Hub worden ze berekend uit de versnellingsmeter, voor een hub die met de knop naar beneden is gemonteerd, zoals in de LEGO-automodellen; hij heeft geen `gieren` en geen **stel … hellingsoriëntatie naar**.
 
 ### `… … knop …` (Beginner) {#block_hubs_all_sensors_button_pressed}
-<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20260409-2258')} alt="block_hubs_all_sensors_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_button_pressed.svg?v=20261128')} alt="block_hubs_all_sensors_button_pressed.svg" />
 Geeft `true` terug als de gekozen hubknop in de gekozen toestand is.
 
 - Toestanden: `ingedrukt`, `losgelaten`
-- Hubs: LEGO Powered Up-hubs, WeDo 2.0 en Robot Inventor. Welke knoppen er zijn, hangt af van de hub (meestal `midden`).
+- Hubs: LEGO Powered Up-hubs, WeDo 2.0 en Robot Inventor. Welke knoppen er zijn, hangt af van de hub: `groen` op LEGO®-hubs; de LEGO® Powered Up-afstandsbediening heeft ook `A +`, `A rood`, `A −`, `B +`, `B rood` en `B −`.
 
 ### `… … hoek` (Beginner) {#block_hubs_all_sensors_tilt}
 <img src={useBaseUrl('/img/blocks/block_hubs_all_sensors_tilt.svg')} alt="block_hubs_all_sensors_tilt.svg" />

@@ -77,7 +77,7 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor y el mando: puedes 
 
 Sus botones son entradas, así que puedes conducir un modelo con el mando físico a través de MOCPilot (Enlaces rápidos: entrada **Hub** → Botón; Bloques lógicos: eventos de los botones del hub).
 
-- Botones: `A plus`, `A center` (rojo) y `A minus` a la izquierda, `B plus`, `B center` y `B minus` a la derecha, y el botón verde `center` en el centro, como los llaman los Bloques lógicos. En Enlaces rápidos son **Botón A +**, **Botón A rojo**, **Botón A −**, **Botón B +**, **Botón B rojo**, **Botón B −** y **Botón verde**.
+- Botones: +, rojo y − en el lado A (izquierda) y en el lado B (derecha), y el botón verde en el centro. Los Bloques lógicos los llaman `A +`, `A rojo`, `A −`, `B +`, `B rojo`, `B −` y `verde`; los Enlaces rápidos los llaman **Botón A +**, **Botón A rojo**, **Botón A −**, **Botón B +**, **Botón B rojo**, **Botón B −** y **Botón verde**.
 - Cada botón funciona por separado, así que puedes mantener pulsados varios a la vez: por ejemplo, acelerar con un lado y girar con el otro.
 - El mando informa del nivel de la batería en porcentaje, y se puede cambiar el color de su LED (ver arriba).
 

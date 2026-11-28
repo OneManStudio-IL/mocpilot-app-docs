@@ -77,7 +77,7 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor i pilot: kolor diod
 
 Jego przyciski są wejściami, więc możesz sterować modelem fizycznym pilotem za pośrednictwem MOCPilot (Szybkie połączenia: wejście **Hub** → Przycisk; Bloki logiczne: zdarzenia przycisków huba).
 
-- Przyciski: `A plus`, `A center` (czerwony) i `A minus` po lewej, `B plus`, `B center` i `B minus` po prawej oraz zielony przycisk `center` pośrodku, tak jak nazywają je Bloki logiczne. W Szybkich połączeniach są to **Przycisk A +**, **Przycisk A czerwony**, **Przycisk A −**, **Przycisk B +**, **Przycisk B czerwony**, **Przycisk B −** i **Zielony przycisk**.
+- Przyciski: +, czerwony i − po stronie A (po lewej) i po stronie B (po prawej) oraz zielony przycisk pośrodku. Bloki logiczne nazywają je `A +`, `A czerwony`, `A −`, `B +`, `B czerwony`, `B −` i `zielony`; Szybkie połączenia nazywają je **Przycisk A +**, **Przycisk A czerwony**, **Przycisk A −**, **Przycisk B +**, **Przycisk B czerwony**, **Przycisk B −** i **Zielony przycisk**.
 - Każdy przycisk działa niezależnie, więc możesz trzymać kilka naraz: na przykład trzymać gaz po jednej stronie i skręcać drugą.
 - Pilot podaje poziom baterii w procentach, a kolor jego diody LED można zmieniać (patrz wyżej).
 

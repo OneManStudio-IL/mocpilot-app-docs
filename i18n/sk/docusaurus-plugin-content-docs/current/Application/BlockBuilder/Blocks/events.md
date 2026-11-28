@@ -65,11 +65,12 @@ Tieto bloky sa zobrazia, keď ich podporuje niektorý hub v profile. Pre huby Mo
 
 ### `keď … … tlačidlo …` (Začiatočník) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Spustí sa, keď sa tlačidlo na hube stlačí alebo pustí.
 
 - Možnosti stavu: `stlačené`, `uvoľnené`, `zmenené`
+- Tlačidlá: `zelené` na huboch LEGO®; diaľkový ovládač LEGO® Powered Up má navyše `A +`, `A červené`, `A −`, `B +`, `B červené` a `B −`.
 - Huby: huby LEGO Powered Up, WeDo 2.0 a Robot Inventor. Zoznam tlačidiel závisí od hubu.
 
 ### `keď … je pripojené / odpojené` (Začiatočník) {#block_hubs_all_event_connection_changed}

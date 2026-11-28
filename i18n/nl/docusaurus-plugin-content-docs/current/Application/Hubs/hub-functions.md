@@ -77,7 +77,7 @@ Technic, City, BOOST, Technic Move, WeDo 2.0, Robot Inventor en de afstandsbedie
 
 De knoppen zijn ingangen, dus je kunt een model via MOCPilot met de fysieke afstandsbediening besturen (Snelle koppelingen: **Hub**-invoer → Knop; Logicablokken: gebeurtenissen van hubknoppen).
 
-- Knoppen: `A plus`, `A center` (rood) en `A minus` links, `B plus`, `B center` en `B minus` rechts, en de groene `center`-knop in het midden, zoals Logicablokken ze noemen. In Snelle koppelingen heten ze **Knop A +**, **Knop A rood**, **Knop A −**, **Knop B +**, **Knop B rood**, **Knop B −** en **Groene knop**.
+- Knoppen: +, rood en − aan kant A (links) en aan kant B (rechts), en de groene knop in het midden. Logicablokken noemen ze `A +`, `A rood`, `A −`, `B +`, `B rood`, `B −` en `groen`; Snelle koppelingen noemen ze **Knop A +**, **Knop A rood**, **Knop A −**, **Knop B +**, **Knop B rood**, **Knop B −** en **Groene knop**.
 - Elke knop werkt afzonderlijk, dus je kunt er meerdere tegelijk ingedrukt houden: bijvoorbeeld gas geven met de ene kant en sturen met de andere.
 - De afstandsbediening meldt het batterijniveau in procenten, en de kleur van de led kan worden gewijzigd (zie hierboven).
 

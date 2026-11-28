@@ -65,11 +65,12 @@ Deze blokken verschijnen als een hub in het profiel ze ondersteunt. Voor Mould K
 
 ### `wanneer … … knop …` (Beginner) {#block_hubs_all_event_button_pressed}
 
-<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg')} alt="block_hubs_all_event_button_pressed.svg" />
+<img src={useBaseUrl('/img/blocks/block_hubs_all_event_button_pressed.svg?v=20261128')} alt="block_hubs_all_event_button_pressed.svg" />
 
 Wordt uitgevoerd als een knop op de hub wordt ingedrukt of losgelaten.
 
 - Toestanden: `ingedrukt`, `losgelaten`, `gewijzigd`
+- Knoppen: `groen` op LEGO®-hubs; de LEGO® Powered Up-afstandsbediening heeft ook `A +`, `A rood`, `A −`, `B +`, `B rood` en `B −`.
 - Hubs: LEGO Powered Up-hubs, WeDo 2.0 en Robot Inventor. Welke knoppen er zijn, hangt af van de hub.
 
 ### `wanneer … verbonden / verbinding verbroken` (Beginner) {#block_hubs_all_event_connection_changed}
