@@ -12,12 +12,12 @@ Mit der Fernsteuerung steuern Sie ein Modell, das mit einem anderen Gerät verbu
 
 ## Die beiden Geräte {#the-two-devices}
 
-- Das **Hub-Gerät** ist das Smartphone, Tablet oder der Computer neben dem Modell. Seine MOCPilot-App verbindet die Hubs und führt das Profil aus. Es benötigt kein Konto.
+- Das **Hub-Gerät** ist das Smartphone, Tablet oder der Computer neben dem Modell. Seine MOCPilot-App verbindet die Hubs und führt das Profil aus. Es muss mit einem Konto mit MocPilot Pro angemeldet sein.
 - Die **Fernbedienung** ist das, womit Sie steuern: die MOCPilot-App auf einem anderen Gerät oder der Web-Editor auf [mocpilot.com](https://mocpilot.com). Das Profil wird auf der Fernbedienung geöffnet, und die Fernbedienung sendet es an das Hub-Gerät.
 
 ## Was Sie brauchen {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) für das Konto, das auf der **Fernbedienung** angemeldet ist. Das Hub-Gerät benötigt weder ein Konto noch Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) auf **beiden** Geräten: für das Konto, das auf der **Fernbedienung** angemeldet ist, und für das Konto auf dem **Hub-Gerät** (dasselbe Konto oder zwei verschiedene). Ohne Pro bietet die App stattdessen MocPilot Pro an.
 - Die MOCPilot-App auf dem Hub-Gerät.
 - Eine Internetverbindung auf beiden Geräten.
 

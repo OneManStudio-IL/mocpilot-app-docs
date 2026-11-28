@@ -12,12 +12,12 @@ Etäohjauksella voit ajaa mallia, joka on yhdistetty toiseen laitteeseen. Yksi l
 
 ## Kaksi laitetta {#the-two-devices}
 
-- **Hub-laite** on mallin lähellä oleva puhelin, tabletti tai tietokone. Sen MOCPilot-sovellus yhdistää hubit ja suorittaa profiilin. Se ei tarvitse tiliä.
+- **Hub-laite** on mallin lähellä oleva puhelin, tabletti tai tietokone. Sen MOCPilot-sovellus yhdistää hubit ja suorittaa profiilin. Siinä on oltava kirjauduttuna tilillä, jossa on MocPilot Pro.
 - **Kauko-ohjain** on laite, josta ohjaat: toisen laitteen MOCPilot-sovellus tai verkkoeditori osoitteessa [mocpilot.com](https://mocpilot.com). Profiili avataan kauko-ohjaimessa, ja kauko-ohjain lähettää sen hub-laitteelle.
 
 ## Mitä tarvitset {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) tilillä, jolla on kirjauduttu **kauko-ohjaimessa**. Hub-laite ei tarvitse tiliä eikä Prota.
+- [MocPilot Pro](/docs/Application/Account/Pro) **molemmissa** laitteissa: tilillä, jolla on kirjauduttu **kauko-ohjaimessa**, ja tilillä, jolla on kirjauduttu **hub-laitteessa** (sama tili tai kaksi eri tiliä). Ilman Prota sovellus tarjoaa sen sijaan MocPilot Prota.
 - MOCPilot-sovellus hub-laitteella.
 - Internetyhteys molemmilla laitteilla.
 

@@ -12,12 +12,12 @@ Il controllo remoto ti permette di guidare un modello collegato a un altro dispo
 
 ## I due dispositivi {#the-two-devices}
 
-- Il **dispositivo con gli hub** è lo smartphone, il tablet o il computer vicino al modello. La sua app MOCPilot collega gli hub ed esegue il profilo. Non serve un account.
+- Il **dispositivo con gli hub** è lo smartphone, il tablet o il computer vicino al modello. La sua app MOCPilot collega gli hub ed esegue il profilo. Deve avere effettuato l'accesso a un account con MocPilot Pro.
 - Il **telecomando** è il dispositivo da cui controlli: l'app MOCPilot su un altro dispositivo oppure l'editor web su [mocpilot.com](https://mocpilot.com). Il profilo viene aperto sul telecomando, che lo invia al dispositivo con gli hub.
 
 ## Cosa ti serve {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) sull'account con cui hai effettuato l'accesso sul **telecomando**. Il dispositivo con gli hub non ha bisogno né di un account né di Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) su **entrambi** i dispositivi: sull'account con cui hai effettuato l'accesso sul **telecomando** e su quello del **dispositivo con gli hub** (lo stesso account o due diversi). Senza Pro, l'app propone invece MocPilot Pro.
 - L'app MOCPilot sul dispositivo con gli hub.
 - Una connessione a internet su entrambi i dispositivi.
 

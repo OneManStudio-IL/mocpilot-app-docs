@@ -23,7 +23,7 @@ MOCPilot môžete používať zadarmo: oba editory, všetky huby, tému Základn
 
 - **Všetko v cene**: nič netreba kupovať samostatne. Všetky platené položky sú zahrnuté: témy, špeciálne ovládacie prvky a rozšírenia vrátane všetkých slotov pre huby;
 - **AI asistent**: opíšete svoj model a on nastaví huby, panel a program, v aplikácii aj vo webovom editore (pozrite si [AI staviteľ](/docs/Application/Profiles/AiBuilder));
-- **Diaľkové ovládanie**: spustite profil na inom telefóne, tablete alebo počítači a ovládajte ho zo svojho zariadenia alebo z webového editora (pozrite si [Diaľkové ovládanie](/docs/Application/Profiles/RemoteControl));
+- **Diaľkové ovládanie**: spustite profil na inom telefóne, tablete alebo počítači a ovládajte ho zo svojho zariadenia alebo z webového editora (pozrite si [Diaľkové ovládanie](/docs/Application/Profiles/RemoteControl)). Obe zariadenia potrebujú MocPilot Pro;
 - **Postupne viac**: nové funkcie Pro pribúdajú hneď, ako vyjdú.
 
 <Screenshot name="pro-subscription" alt="Stránka MocPilot Pro s výhodami" width={900} />

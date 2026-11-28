@@ -12,12 +12,12 @@ El control remoto te permite conducir un modelo conectado a otro dispositivo. Un
 
 ## Los dos dispositivos {#the-two-devices}
 
-- El **dispositivo con los hubs** es el teléfono, la tablet o el ordenador que está junto al modelo. Su app MOCPilot conecta los hubs y ejecuta el perfil. No necesita cuenta.
+- El **dispositivo con los hubs** es el teléfono, la tablet o el ordenador que está junto al modelo. Su app MOCPilot conecta los hubs y ejecuta el perfil. Debe tener la sesión iniciada en una cuenta con MocPilot Pro.
 - El **mando remoto** es desde donde controlas: la app MOCPilot en otro dispositivo o el editor web en [mocpilot.com](https://mocpilot.com). El perfil se abre en el mando remoto, y el mando remoto lo envía al dispositivo con los hubs.
 
 ## Qué necesitas {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) en la cuenta con la que se ha iniciado sesión en el **mando remoto**. El dispositivo con los hubs no necesita cuenta ni Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) en **ambos** dispositivos: en la cuenta con la que se ha iniciado sesión en el **mando remoto** y en la del **dispositivo con los hubs** (puede ser la misma cuenta o dos distintas). Sin Pro, la app ofrece MocPilot Pro en su lugar.
 - La app MOCPilot en el dispositivo con los hubs.
 - Conexión a internet en los dos dispositivos.
 

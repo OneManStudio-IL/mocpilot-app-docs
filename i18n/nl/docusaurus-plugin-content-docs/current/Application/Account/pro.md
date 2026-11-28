@@ -23,7 +23,7 @@ MOCPilot is gratis te gebruiken: beide editors, alle hubs, het thema Basis en 2 
 
 - **Alles inbegrepen**: je hoeft niets los te kopen. Alle betaalde onderdelen zitten erin: thema's, speciale bedieningselementen en uitbreidingen, inclusief alle hubslots;
 - **AI-assistent**: beschrijf je model en de assistent stelt de hubs, het dashboard en het programma in, in de app en in de webeditor (zie [AI-bouwer](/docs/Application/Profiles/AiBuilder));
-- **Afstandsbediening**: voer een profiel uit op een andere telefoon, tablet of computer en bestuur het vanaf je eigen apparaat of vanuit de webeditor (zie [Afstandsbediening](/docs/Application/Profiles/RemoteControl));
+- **Afstandsbediening**: voer een profiel uit op een andere telefoon, tablet of computer en bestuur het vanaf je eigen apparaat of vanuit de webeditor (zie [Afstandsbediening](/docs/Application/Profiles/RemoteControl)). Beide apparaten hebben MocPilot Pro nodig;
 - **Steeds meer**: nieuwe Pro-functies komen erbij zodra ze uitkomen.
 
 <Screenshot name="pro-subscription" alt="De pagina MocPilot Pro met de voordelen" width={900} />

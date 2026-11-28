@@ -12,12 +12,12 @@ Diaľkové ovládanie vám umožní riadiť model, ktorý je pripojený k inému
 
 ## Dve zariadenia {#the-two-devices}
 
-- **Zariadenie s hubmi** je telefón, tablet alebo počítač pri modeli. Jeho aplikácia MOCPilot pripája huby a spúšťa profil. Nepotrebuje účet.
+- **Zariadenie s hubmi** je telefón, tablet alebo počítač pri modeli. Jeho aplikácia MOCPilot pripája huby a spúšťa profil. Musí byť prihlásené do účtu s MocPilot Pro.
 - **Diaľkový ovládač** je to, z čoho ovládate: aplikácia MOCPilot na inom zariadení alebo webový editor na [mocpilot.com](https://mocpilot.com). Profil sa otvára na diaľkovom ovládači a ten ho posiela zariadeniu s hubmi.
 
 ## Čo potrebujete {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) na účte prihlásenom na **diaľkovom ovládači**. Zariadenie s hubmi nepotrebuje účet ani Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) na **oboch** zariadeniach: na účte prihlásenom na **diaľkovom ovládači** aj na účte prihlásenom na **zariadení s hubmi** (ten istý účet alebo dva rôzne). Bez Pro aplikácia namiesto toho ponúkne MocPilot Pro.
 - Aplikáciu MOCPilot na zariadení s hubmi.
 - Pripojenie na internet na oboch zariadeniach.
 

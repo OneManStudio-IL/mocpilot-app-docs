@@ -23,7 +23,7 @@ MOCPilot se folosește gratuit: ambele editoare, toate huburile, tema De bază �
 
 - **Totul inclus**: nimic de cumpărat separat. Toate articolele plătite sunt incluse: teme, comenzi speciale și extensii, inclusiv toate sloturile de hub;
 - **Asistent AI**: îți descrii modelul, iar el configurează huburile, tabloul de bord și programul, în aplicație și în editorul web (vezi [Constructor AI](/docs/Application/Profiles/AiBuilder));
-- **Control de la distanță**: rulezi un profil pe alt telefon, altă tabletă sau alt computer și îl controlezi de pe dispozitivul tău sau din editorul web (vezi [Control de la distanță](/docs/Application/Profiles/RemoteControl));
+- **Control de la distanță**: rulezi un profil pe alt telefon, altă tabletă sau alt computer și îl controlezi de pe dispozitivul tău sau din editorul web (vezi [Control de la distanță](/docs/Application/Profiles/RemoteControl)). Ambele dispozitive au nevoie de MocPilot Pro;
 - **Tot mai mult**: funcțiile Pro noi se adaugă pe măsură ce sunt lansate.
 
 <Screenshot name="pro-subscription" alt="Pagina MocPilot Pro cu beneficiile" width={900} />

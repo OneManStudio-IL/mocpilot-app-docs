@@ -23,7 +23,7 @@ MOCPilot 可以免费使用：两种编辑器、所有集线器、基础主题�
 
 - **全部免费**：无需单独购买任何东西。包含所有付费项目：主题、特殊控件和扩展，以及所有集线器槽位；
 - **AI 助手**：描述你的模型，它就会在应用和网页编辑器中设置好集线器、仪表板和程序（参见 [AI 构建器](/docs/Application/Profiles/AiBuilder)）；
-- **远程控制**：在另一台手机、平板或电脑上运行配置文件，并用你的设备或网页编辑器控制它（参见[远程控制](/docs/Application/Profiles/RemoteControl)）；
+- **远程控制**：在另一台手机、平板或电脑上运行配置文件，并用你的设备或网页编辑器控制它（参见[远程控制](/docs/Application/Profiles/RemoteControl)）。两台设备都需要 MocPilot Pro；
 - **持续更新**：新的 Pro 功能一经发布即可使用。
 
 <Screenshot name="pro-subscription" alt="显示各项权益的 MocPilot Pro 页面" width={900} />

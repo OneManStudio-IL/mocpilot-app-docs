@@ -12,12 +12,12 @@ Zdalne sterowanie pozwala sterować modelem połączonym z innym urządzeniem. J
 
 ## Dwa urządzenia {#the-two-devices}
 
-- **Urządzenie z hubami** to telefon, tablet lub komputer obok modelu. Jego aplikacja MOCPilot łączy się z hubami i uruchamia profil. Nie potrzebuje konta.
+- **Urządzenie z hubami** to telefon, tablet lub komputer obok modelu. Jego aplikacja MOCPilot łączy się z hubami i uruchamia profil. Musi być zalogowane na konto z MocPilot Pro.
 - **Pilot** to urządzenie, z którego sterujesz: aplikacja MOCPilot na innym urządzeniu albo edytor webowy na [mocpilot.com](https://mocpilot.com). Profil otwiera się na pilocie, a pilot wysyła go do urządzenia z hubami.
 
 ## Czego potrzebujesz {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) na koncie zalogowanym na **pilocie**. Urządzenie z hubami nie potrzebuje ani konta, ani Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) na **obu** urządzeniach: na koncie zalogowanym na **pilocie** i na koncie zalogowanym na **urządzeniu z hubami** (to samo konto lub dwa różne). Bez Pro aplikacja zaproponuje zamiast tego MocPilot Pro.
 - Aplikacji MOCPilot na urządzeniu z hubami.
 - Połączenia z internetem na obu urządzeniach.
 
