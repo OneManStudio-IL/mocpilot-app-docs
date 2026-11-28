@@ -12,12 +12,12 @@ Remote control lets you drive a model that is connected to another device. One d
 
 ## The two devices
 
-- The **hub device** is the phone, tablet or computer next to the model. Its MOCPilot app connects the hubs and runs the profile. It doesn't need an account.
+- The **hub device** is the phone, tablet or computer next to the model. Its MOCPilot app connects the hubs and runs the profile. It must be signed in to an account with MocPilot Pro.
 - The **remote** is what you control from: the MOCPilot app on another device, or the web editor on [mocpilot.com](https://mocpilot.com). The profile is opened on the remote, and the remote sends it to the hub device.
 
 ## What you need
 
-- [MocPilot Pro](/docs/Application/Account/Pro) on the account signed in on the **remote**. The hub device needs no account and no Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) on **both** devices: on the account signed in on the **remote** and on the account signed in on the **hub device** (the same account or two different ones). Without Pro, **Remote control** and **Connect a Remote** open the MocPilot Pro offer.
 - The MOCPilot app on the hub device.
 - An internet connection on both devices.
 

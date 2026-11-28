@@ -12,12 +12,12 @@ import Screenshot from '@site/src/components/Screenshot';
 
 ## 两台设备 {#the-two-devices}
 
-- **集线器设备**是模型旁边的手机、平板或电脑。其上的 MOCPilot 应用负责连接集线器并运行配置文件。它不需要账户。
+- **集线器设备**是模型旁边的手机、平板或电脑。其上的 MOCPilot 应用负责连接集线器并运行配置文件。它需要登录拥有 MocPilot Pro 的账户。
 - **遥控器**是你用来控制的设备：另一台设备上的 MOCPilot 应用，或 [mocpilot.com](https://mocpilot.com) 上的网页编辑器。配置文件在遥控器上打开，并由遥控器发送到集线器设备。
 
 ## 你需要准备 {#what-you-need}
 
-- **遥控器**上登录的账户需要开通 [MocPilot Pro](/docs/Application/Account/Pro)。集线器设备不需要账户，也不需要 Pro。
+- **两台**设备都需要 [MocPilot Pro](/docs/Application/Account/Pro)：**遥控器**上登录的账户和**集线器设备**上登录的账户（可以是同一个账户，也可以是不同的账户）。没有 Pro 时，应用会改为介绍 MocPilot Pro。
 - 集线器设备上安装了 MOCPilot 应用。
 - 两台设备都已联网。
 

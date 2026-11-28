@@ -23,7 +23,7 @@ MOCPilot es gratuito: los dos editores, todos los hubs, el tema Básico y 2 ranu
 
 - **Todo incluido**: nada que comprar por separado. Todos los elementos de pago están incluidos: temas, controles especiales y extensiones, incluidas todas las ranuras de hub;
 - **Asistente de IA**: describe tu modelo y configura los hubs, el panel y el programa, en la app y en el editor web (consulta [Asistente IA](/docs/Application/Profiles/AiBuilder));
-- **Control remoto**: ejecuta un perfil en otro teléfono, tablet u ordenador y contrólalo desde tu dispositivo o desde el editor web (consulta [Control remoto](/docs/Application/Profiles/RemoteControl));
+- **Control remoto**: ejecuta un perfil en otro teléfono, tablet u ordenador y contrólalo desde tu dispositivo o desde el editor web (consulta [Control remoto](/docs/Application/Profiles/RemoteControl)). Ambos dispositivos necesitan MocPilot Pro;
 - **Más con el tiempo**: las nuevas funciones Pro se añaden a medida que salen.
 
 <Screenshot name="pro-subscription" alt="Página de MocPilot Pro con sus ventajas" width={900} />

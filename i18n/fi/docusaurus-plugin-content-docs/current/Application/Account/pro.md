@@ -23,7 +23,7 @@ MOCPilotin käyttö on ilmaista: molemmat editorit, kaikki hubit, Perus-teema ja
 
 - **Kaikki mukana**: mitään ei tarvitse ostaa erikseen. Kaikki maksulliset tuotteet sisältyvät: teemat, erikoisohjaimet ja laajennukset, myös kaikki hubipaikat;
 - **AI-avustaja**: kuvaile malliasi, niin se määrittää hubit, kojelaudan ja ohjelman sovelluksessa ja verkkoeditorissa (katso [Tekoälyrakentaja](/docs/Application/Profiles/AiBuilder));
-- **Etäohjaus**: suorita profiilia toisella puhelimella, tabletilla tai tietokoneella ja ohjaa sitä omalta laitteeltasi tai verkkoeditorista (katso [Etäohjaus](/docs/Application/Profiles/RemoteControl));
+- **Etäohjaus**: suorita profiilia toisella puhelimella, tabletilla tai tietokoneella ja ohjaa sitä omalta laitteeltasi tai verkkoeditorista (katso [Etäohjaus](/docs/Application/Profiles/RemoteControl)). Molemmat laitteet tarvitsevat MocPilot Pron;
 - **Lisää ajan myötä**: uusia Pro-ominaisuuksia lisätään sitä mukaa kuin niitä julkaistaan.
 
 <Screenshot name="pro-subscription" alt="MocPilot Pro -sivu etuineen" width={900} />

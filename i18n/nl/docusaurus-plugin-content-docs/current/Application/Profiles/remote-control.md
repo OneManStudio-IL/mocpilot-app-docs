@@ -12,12 +12,12 @@ Met de afstandsbediening bestuur je een model dat met een ander apparaat verbond
 
 ## De twee apparaten {#the-two-devices}
 
-- Het **hub-apparaat** is de telefoon, tablet of computer bij het model. De MOCPilot-app daarop verbindt de hubs en voert het profiel uit. Er is geen account voor nodig.
+- Het **hub-apparaat** is de telefoon, tablet of computer bij het model. De MOCPilot-app daarop verbindt de hubs en voert het profiel uit. Er moet zijn ingelogd met een account met MocPilot Pro.
 - De **afstandsbediening** is het apparaat waarmee je bestuurt: de MOCPilot-app op een ander apparaat, of de webeditor op [mocpilot.com](https://mocpilot.com). Het profiel wordt op de afstandsbediening geopend, en de afstandsbediening stuurt het naar het hub-apparaat.
 
 ## Wat je nodig hebt {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) op het account waarmee op de **afstandsbediening** is ingelogd. Het hub-apparaat heeft geen account en geen Pro nodig.
+- [MocPilot Pro](/docs/Application/Account/Pro) op **beide** apparaten: op het account waarmee op de **afstandsbediening** is ingelogd en op het account op het **hub-apparaat** (hetzelfde account of twee verschillende). Zonder Pro biedt de app in plaats daarvan MocPilot Pro aan.
 - De MOCPilot-app op het hub-apparaat.
 - Een internetverbinding op beide apparaten.
 

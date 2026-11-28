@@ -12,12 +12,12 @@ Controlul de la distanță îți permite să conduci un model conectat la alt di
 
 ## Cele două dispozitive {#the-two-devices}
 
-- **Dispozitivul cu huburi** este telefonul, tableta sau computerul de lângă model. Aplicația MOCPilot de pe el conectează huburile și rulează profilul. Nu are nevoie de cont.
+- **Dispozitivul cu huburi** este telefonul, tableta sau computerul de lângă model. Aplicația MOCPilot de pe el conectează huburile și rulează profilul. Trebuie să fie conectat la un cont cu MocPilot Pro.
 - **Telecomanda** este dispozitivul de pe care controlezi: aplicația MOCPilot de pe alt dispozitiv sau editorul web de pe [mocpilot.com](https://mocpilot.com). Profilul se deschide pe telecomandă, iar telecomanda îl trimite dispozitivului cu huburi.
 
 ## De ce ai nevoie {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) pe contul conectat pe **telecomandă**. Dispozitivul cu huburi nu are nevoie nici de cont, nici de Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) pe **ambele** dispozitive: pe contul conectat pe **telecomandă** și pe contul conectat pe **dispozitivul cu huburi** (același cont sau două diferite). Fără Pro, aplicația oferă în schimb MocPilot Pro.
 - Aplicația MOCPilot pe dispozitivul cu huburi.
 - Conexiune la internet pe ambele dispozitive.
 

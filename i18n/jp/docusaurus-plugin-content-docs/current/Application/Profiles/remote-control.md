@@ -12,12 +12,12 @@ import Screenshot from '@site/src/components/Screenshot';
 
 ## 2 台のデバイス {#the-two-devices}
 
-- **ハブ端末** は、モデルの近くにあるスマートフォン、タブレット、パソコンです。その MOCPilot アプリがハブに接続し、プロフィールを実行します。アカウントは不要です。
+- **ハブ端末** は、モデルの近くにあるスマートフォン、タブレット、パソコンです。その MOCPilot アプリがハブに接続し、プロフィールを実行します。MocPilot Pro のあるアカウントでサインインしている必要があります。
 - **リモコン** は、操作に使う側です。別のデバイスの MOCPilot アプリ、または [mocpilot.com](https://mocpilot.com) の Web エディターです。プロフィールはリモコンで開き、リモコンがそれをハブ端末に送ります。
 
 ## 必要なもの {#what-you-need}
 
-- **リモコン** でサインインしているアカウントの [MocPilot Pro](/docs/Application/Account/Pro)。ハブ端末にはアカウントも Pro も不要です。
+- **両方** のデバイスに [MocPilot Pro](/docs/Application/Account/Pro) が必要です：**リモコン** でサインインしているアカウントと、**ハブ端末** でサインインしているアカウント（同じアカウントでも別々のアカウントでもかまいません）。Pro がない場合、アプリは代わりに MocPilot Pro を案内します。
 - ハブ端末の MOCPilot アプリ。
 - 両方のデバイスのインターネット接続。
 

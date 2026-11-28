@@ -23,7 +23,7 @@ Z MOCPilot możesz korzystać bezpłatnie: oba edytory, wszystkie huby, motyw Po
 
 - **Wszystko w cenie**: nic nie trzeba kupować osobno. Wszystkie płatne elementy są zawarte: motywy, specjalne elementy sterujące i rozszerzenia, łącznie ze wszystkimi slotami na huby;
 - **Asystent AI**: opisz swój model, a asystent skonfiguruje huby, panel i program, w aplikacji i w edytorze webowym (zobacz [Kreator AI](/docs/Application/Profiles/AiBuilder));
-- **Zdalne sterowanie**: uruchom profil na innym telefonie, tablecie lub komputerze i steruj nim ze swojego urządzenia lub z edytora webowego (zobacz [Zdalne sterowanie](/docs/Application/Profiles/RemoteControl));
+- **Zdalne sterowanie**: uruchom profil na innym telefonie, tablecie lub komputerze i steruj nim ze swojego urządzenia lub z edytora webowego (zobacz [Zdalne sterowanie](/docs/Application/Profiles/RemoteControl)). Oba urządzenia potrzebują MocPilot Pro;
 - **Z czasem więcej**: nowe funkcje Pro są dodawane w miarę ich wydawania.
 
 <Screenshot name="pro-subscription" alt="Strona MocPilot Pro z korzyściami" width={900} />

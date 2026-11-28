@@ -12,12 +12,12 @@ Le contrôle à distance vous permet de piloter un modèle connecté à un autre
 
 ## Les deux appareils {#the-two-devices}
 
-- L'**appareil des hubs** est le téléphone, la tablette ou l'ordinateur placé près du modèle. Son application MOCPilot connecte les hubs et exécute le profil. Il n'a pas besoin de compte.
+- L'**appareil des hubs** est le téléphone, la tablette ou l'ordinateur placé près du modèle. Son application MOCPilot connecte les hubs et exécute le profil. Il doit être connecté à un compte doté de MocPilot Pro.
 - La **télécommande** est l'appareil depuis lequel vous pilotez : l'application MOCPilot sur un autre appareil, ou l'éditeur web sur [mocpilot.com](https://mocpilot.com). Le profil est ouvert sur la télécommande, qui l'envoie à l'appareil des hubs.
 
 ## Ce qu'il vous faut {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) sur le compte connecté sur la **télécommande**. L'appareil des hubs n'a besoin ni de compte ni de Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) sur les **deux** appareils : sur le compte connecté sur la **télécommande** et sur le compte connecté sur l'**appareil des hubs** (le même compte ou deux comptes différents). Sans Pro, l'application propose MocPilot Pro à la place.
 - L'application MOCPilot sur l'appareil des hubs.
 - Une connexion Internet sur les deux appareils.
 

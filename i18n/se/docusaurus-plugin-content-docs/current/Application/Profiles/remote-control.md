@@ -12,12 +12,12 @@ Med fjärrstyrning kan du köra en modell som är ansluten till en annan enhet. 
 
 ## De två enheterna {#the-two-devices}
 
-- **Hubenheten** är telefonen, surfplattan eller datorn bredvid modellen. Dess MOCPilot-app ansluter hubbarna och kör profilen. Den behöver inget konto.
+- **Hubenheten** är telefonen, surfplattan eller datorn bredvid modellen. Dess MOCPilot-app ansluter hubbarna och kör profilen. Den måste vara inloggad med ett konto med MocPilot Pro.
 - **Fjärrkontrollen** är det du styr från: MOCPilot-appen på en annan enhet, eller webbredigeraren på [mocpilot.com](https://mocpilot.com). Profilen öppnas på fjärrkontrollen, och fjärrkontrollen skickar den till hubenheten.
 
 ## Det här behöver du {#what-you-need}
 
-- [MocPilot Pro](/docs/Application/Account/Pro) på kontot som är inloggat på **fjärrkontrollen**. Hubenheten behöver varken konto eller Pro.
+- [MocPilot Pro](/docs/Application/Account/Pro) på **båda** enheterna: på kontot som är inloggat på **fjärrkontrollen** och på kontot som är inloggat på **hubenheten** (samma konto eller två olika). Utan Pro erbjuder appen MocPilot Pro i stället.
 - MOCPilot-appen på hubenheten.
 - Internetanslutning på båda enheterna.
 

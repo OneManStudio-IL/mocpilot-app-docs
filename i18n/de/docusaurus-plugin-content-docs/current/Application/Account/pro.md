@@ -23,7 +23,7 @@ MOCPilot ist kostenlos nutzbar: beide Editoren, alle Hubs, das Theme „Grundleg
 
 - **Alles inklusive**: Sie müssen nichts einzeln kaufen. Alle kostenpflichtigen Artikel sind enthalten: Themes, Spezial-Steuerelemente und Erweiterungen, einschließlich aller Hub-Slots;
 - **KI-Assistent**: Beschreiben Sie Ihr Modell, und er richtet die Hubs, das Dashboard und das Programm ein, in der App und im Web-Editor (siehe [KI-Builder](/docs/Application/Profiles/AiBuilder));
-- **Fernsteuerung**: Führen Sie ein Profil auf einem anderen Smartphone, Tablet oder Computer aus und steuern Sie es von Ihrem Gerät oder aus dem Web-Editor (siehe [Fernsteuerung](/docs/Application/Profiles/RemoteControl));
+- **Fernsteuerung**: Führen Sie ein Profil auf einem anderen Smartphone, Tablet oder Computer aus und steuern Sie es von Ihrem Gerät oder aus dem Web-Editor (siehe [Fernsteuerung](/docs/Application/Profiles/RemoteControl)). Beide Geräte brauchen MocPilot Pro;
 - **Mit der Zeit mehr**: Neue Pro-Funktionen kommen hinzu, sobald sie erscheinen.
 
 <Screenshot name="pro-subscription" alt="Seite „MocPilot Pro“ mit den Vorteilen" width={900} />

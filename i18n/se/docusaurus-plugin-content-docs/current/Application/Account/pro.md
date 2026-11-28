@@ -23,7 +23,7 @@ MOCPilot är gratis att använda: båda redigerarna, alla hubbar, temat Grundlä
 
 - **Allt ingår**: inget att köpa separat. Alla betalda objekt ingår: teman, specialkontroller och tillägg, inklusive alla hubbplatser;
 - **AI-assistent**: beskriv din modell så konfigurerar den hubbarna, instrumentpanelen och programmet, i appen och i webbredigeraren (se [AI-byggare](/docs/Application/Profiles/AiBuilder));
-- **Fjärrstyrning**: kör en profil på en annan telefon, surfplatta eller dator och styr den från din enhet eller från webbredigeraren (se [Fjärrstyrning](/docs/Application/Profiles/RemoteControl));
+- **Fjärrstyrning**: kör en profil på en annan telefon, surfplatta eller dator och styr den från din enhet eller från webbredigeraren (se [Fjärrstyrning](/docs/Application/Profiles/RemoteControl)). Båda enheterna behöver MocPilot Pro;
 - **Mer med tiden**: nya Pro-funktioner läggs till när de släpps.
 
 <Screenshot name="pro-subscription" alt="Sidan MocPilot Pro med fördelarna" width={900} />
