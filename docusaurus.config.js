@@ -28,6 +28,14 @@ const config = {
     experimental_storage: { type: 'localStorage', namespace: 'docs2026' },
   },
 
+  // Proves to the Algolia Crawler that we own doc.mocpilot.com (search index "MOCPilot Docs")
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: { name: 'algolia-site-verification', content: '4FEFB4141FE3A030' },
+    },
+  ],
+
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
