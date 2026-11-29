@@ -45,7 +45,7 @@ Zmiana konfiguracji zapisuje w hubie program, podobnie jak aktualizacja firmware
 
 Przez cały proces hub musi być włączony, a Twój telefon, tablet lub komputer — włączony i blisko huba, aby połączenie Bluetooth było stabilne. Nie zamykaj MOCPilot, nie wyłączaj Bluetooth i nie wyłączaj huba podczas zmiany konfiguracji.
 
-Przerwana zmiana może uszkodzić firmware huba. Wtedy przed ponownym użyciem hub może wymagać [odzyskania firmware](/docs/Application/Hubs/RecoveryHubFirmware/).
+Przerwana zmiana może uszkodzić firmware huba. Wtedy przed ponownym użyciem hub może wymagać [odzyskania firmware](/docs/Application/Hubs/RecoveryHubFirmware).
 :::
 
 Podczas zmiany konfiguracji hub ignoruje zwykłe polecenia, a jego dioda LED zmienia po kolei kolory. Gdy nowa konfiguracja zostanie wgrana, hub uruchamia się ponownie.
@@ -64,7 +64,7 @@ Blok **ustawić … konfigurację na** wgrywa do wybranego huba jedną z obsług
 - Wybór konfiguracji: wybiera docelową konfigurację.
 - Dostępne konfiguracje Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** i **Batmobile™ Tumbler**.
 
-Zobacz [opis bloku ustawiania konfiguracji huba](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Zobacz [opis bloku ustawiania konfiguracji huba](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### `pobierz … konfiguracja jako …` {#hub-configuration}
 
@@ -78,7 +78,7 @@ Blok **pobierz … konfiguracja jako** zwraca bieżącą konfigurację wybranego
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Opcje formatu wyniku bloku konfiguracji huba" />
 
-Zobacz [opis bloku konfiguracji huba](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Zobacz [opis bloku konfiguracji huba](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### `impuls mocy` {#power-pulse}
 
@@ -88,7 +88,7 @@ Blok **impuls mocy** wysyła impuls mocy do wybranego Technic Move Hub. Działa 
 
 Hub uruchamia wtedy silniki z maksymalną mocą i prędkością na krótki czas, około 1–2 sekund. W Szybkich połączeniach tę samą funkcję pełni operacja [Impuls mocy](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Zobacz [opis bloku impulsu mocy](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Zobacz [opis bloku impulsu mocy](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Zmiana konfiguracji podczas działania programu {#change-configuration-during-program-runtime}
 

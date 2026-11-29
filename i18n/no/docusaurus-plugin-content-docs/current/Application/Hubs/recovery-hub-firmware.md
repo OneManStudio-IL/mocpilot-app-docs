@@ -118,7 +118,7 @@ Når gjenopprettingen er ferdig, viser MOCPilot en bekreftelse.
 
 Velg **OK**. Huben skal starte på nytt og koble til som en vanlig hub i stedet for **LEGO Bootloader**.
 
-Sjekk deretter huben i **Mine Bluetooth-hubber**. Hvis MOCPilot fortsatt ber om en fastvareoppdatering, kjører du en vanlig [fastvareoppdatering](/docs/Application/Hubs/FirmwareUpdating/).
+Sjekk deretter huben i **Mine Bluetooth-hubber**. Hvis MOCPilot fortsatt ber om en fastvareoppdatering, kjører du en vanlig [fastvareoppdatering](/docs/Application/Hubs/FirmwareUpdating).
 
 ## Hvis gjenopprettingen mislykkes {#if-recovery-fails}
 

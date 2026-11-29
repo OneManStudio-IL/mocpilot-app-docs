@@ -118,7 +118,7 @@ Når gendannelsen er færdig, viser MOCPilot en bekræftelse.
 
 Vælg **OK**. Hubben bør genstarte og forbinde igen som en normal hub i stedet for **LEGO Bootloader**.
 
-Tjek derefter hubben under **Mine Bluetooth-hubs**. Beder MOCPilot stadig om en firmwareopdatering, så kør en almindelig [firmwareopdatering](/docs/Application/Hubs/FirmwareUpdating/).
+Tjek derefter hubben under **Mine Bluetooth-hubs**. Beder MOCPilot stadig om en firmwareopdatering, så kør en almindelig [firmwareopdatering](/docs/Application/Hubs/FirmwareUpdating).
 
 ## Hvis gendannelsen mislykkes {#if-recovery-fails}
 

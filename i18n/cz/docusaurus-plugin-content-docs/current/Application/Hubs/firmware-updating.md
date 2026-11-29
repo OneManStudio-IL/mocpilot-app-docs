@@ -103,4 +103,4 @@ Nejprve hub vypněte a zapněte a spusťte aktualizaci znovu:
 4. Připojte se k hubu v MOCPilotu.
 5. Spusťte aktualizaci firmwaru znovu.
 
-Pokud hub ani potom nereaguje normálně, může potřebovat obnovu firmwaru: viz [Obnova firmwaru hubu](/docs/Application/Hubs/RecoveryHubFirmware/).
+Pokud hub ani potom nereaguje normálně, může potřebovat obnovu firmwaru: viz [Obnova firmwaru hubu](/docs/Application/Hubs/RecoveryHubFirmware).

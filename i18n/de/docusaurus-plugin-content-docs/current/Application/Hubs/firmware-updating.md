@@ -103,4 +103,4 @@ Schalten Sie den Hub zuerst aus und wieder ein und führen Sie das Update erneut
 4. Verbinden Sie den Hub in MOCPilot.
 5. Starten Sie das Firmware-Update erneut.
 
-Reagiert der Hub danach immer noch nicht normal, muss seine Firmware eventuell wiederhergestellt werden: siehe [Firmware-Wiederherstellung des Hubs](/docs/Application/Hubs/RecoveryHubFirmware/).
+Reagiert der Hub danach immer noch nicht normal, muss seine Firmware eventuell wiederhergestellt werden: siehe [Firmware-Wiederherstellung des Hubs](/docs/Application/Hubs/RecoveryHubFirmware).

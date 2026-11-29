@@ -45,7 +45,7 @@ När du ändrar konfigurationen skrivs ett program till hubben, ungefär som vid
 
 Låt hubben vara påslagen under hela processen, och håll din telefon, surfplatta eller dator påslagen och nära hubben så att Bluetooth-anslutningen förblir stabil. Stäng inte MOCPilot, stäng inte av Bluetooth och slå inte av hubben medan konfigurationen ändras.
 
-En avbruten ändring kan skada hubbens firmware. Hubben kan då behöva en [återställning av firmware](/docs/Application/Hubs/RecoveryHubFirmware/) innan du kan använda den igen.
+En avbruten ändring kan skada hubbens firmware. Hubben kan då behöva en [återställning av firmware](/docs/Application/Hubs/RecoveryHubFirmware) innan du kan använda den igen.
 :::
 
 Medan konfigurationen ändras ignorerar hubben vanliga kommandon och dess lysdiod växlar mellan olika färger. När den nya konfigurationen är på plats startar hubben om.
@@ -64,7 +64,7 @@ Blocket **ställ in … konfiguration till** läser in en av de konfigurationer 
 - Konfigurationsväljare: väljer målkonfigurationen.
 - Tillgängliga konfigurationer för Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** och **Batmobile™ Tumbler**.
 
-Se [dokumentationen för blocket](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Se [dokumentationen för blocket](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Hubbens konfiguration {#hub-configuration}
 
@@ -78,7 +78,7 @@ Blocket **hämta … konfiguration som** rapporterar den valda hubbens aktuella 
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Alternativ för utdataformat i blocket för hubbens konfiguration" />
 
-Se [dokumentationen för blocket](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Se [dokumentationen för blocket](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Effektpuls {#power-pulse}
 
@@ -88,7 +88,7 @@ Blocket **kraftpuls** skickar en effektpuls till den valda Technic Move Hub. Det
 
 Hubben kör då motorerna med maximal effekt och hastighet under en kort stund, ungefär 1–2 sekunder. I Snabbkopplingar motsvaras funktionen av åtgärden [Effektpuls](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Se [dokumentationen för blocket](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Se [dokumentationen för blocket](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Ändra konfigurationen medan programmet körs {#change-configuration-during-program-runtime}
 

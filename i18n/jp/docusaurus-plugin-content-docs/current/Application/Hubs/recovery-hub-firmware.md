@@ -118,7 +118,7 @@ MOCPilot がファームウェアをハブにアップロードし、進行状�
 
 **OK** を選択します。ハブが再起動し、**LEGO Bootloader** ではなく通常のハブとして再接続されるはずです。
 
-その後、**私のBluetoothハブ**でハブを確認してください。MOCPilot がまだファームウェアの更新を求める場合は、通常の[ファームウェアの更新](/docs/Application/Hubs/FirmwareUpdating/)を実行してください。
+その後、**私のBluetoothハブ**でハブを確認してください。MOCPilot がまだファームウェアの更新を求める場合は、通常の[ファームウェアの更新](/docs/Application/Hubs/FirmwareUpdating)を実行してください。
 
 ## 復旧に失敗した場合 {#if-recovery-fails}
 

@@ -45,7 +45,7 @@ MOCPilot знает такие конфигурации:
 
 Не выключайте хаб до конца процесса. Телефон, планшет или компьютер должны быть заряжены и находиться рядом с хабом, чтобы связь по Bluetooth не прерывалась. Пока конфигурация меняется, не закрывайте MOCPilot, не выключайте Bluetooth и не отключайте питание хаба.
 
-Если прервать смену конфигурации, прошивка хаба может повредиться. Тогда, прежде чем снова пользоваться хабом, придется [восстановить прошивку](/docs/Application/Hubs/RecoveryHubFirmware/).
+Если прервать смену конфигурации, прошивка хаба может повредиться. Тогда, прежде чем снова пользоваться хабом, придется [восстановить прошивку](/docs/Application/Hubs/RecoveryHubFirmware).
 :::
 
 Пока конфигурация меняется, хаб не реагирует на обычные команды, а его светодиод по очереди переключает цвета. Когда новая конфигурация записана, хаб перезапускается.
@@ -64,7 +64,7 @@ MOCPilot знает такие конфигурации:
 - Конфигурация: какую конфигурацию загрузить.
 - Конфигурации Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** и **Batmobile™ Tumbler**.
 
-См. [документацию блока Установить конфигурацию хаба](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+См. [документацию блока Установить конфигурацию хаба](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Конфигурация хаба
 
@@ -78,7 +78,7 @@ MOCPilot знает такие конфигурации:
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Параметры формата вывода блока Конфигурация хаба" />
 
-См. [документацию блока Конфигурация хаба](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+См. [документацию блока Конфигурация хаба](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Импульс питания
 
@@ -88,7 +88,7 @@ MOCPilot знает такие конфигурации:
 
 Хаб на короткое время, примерно на 1–2 секунды, запускает моторы на максимальной мощности и скорости. В Быстрых связях то же самое делает операция [Импульс мощности](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-См. [документацию блока Импульс питания](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+См. [документацию блока Импульс питания](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Изменение конфигурации во время выполнения программы
 

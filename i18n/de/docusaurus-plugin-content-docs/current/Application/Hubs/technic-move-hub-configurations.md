@@ -45,7 +45,7 @@ Beim Ändern der Konfiguration wird ein Programm in den Hub geschrieben, ähnlic
 
 Lassen Sie den Hub während des gesamten Vorgangs eingeschaltet, und halten Sie Ihr Telefon, Tablet oder Ihren Computer eingeschaltet und nah am Hub, damit die Bluetooth-Verbindung stabil bleibt. Schließen Sie MOCPilot nicht, schalten Sie Bluetooth nicht aus und schalten Sie den Hub nicht ab, während die Konfiguration geändert wird.
 
-Eine unterbrochene Änderung kann die Firmware des Hubs beschädigen. Dann ist eventuell eine [Firmware-Wiederherstellung](/docs/Application/Hubs/RecoveryHubFirmware/) nötig, bevor Sie den Hub wieder verwenden können.
+Eine unterbrochene Änderung kann die Firmware des Hubs beschädigen. Dann ist eventuell eine [Firmware-Wiederherstellung](/docs/Application/Hubs/RecoveryHubFirmware) nötig, bevor Sie den Hub wieder verwenden können.
 :::
 
 Während die Konfiguration geändert wird, ignoriert der Hub normale Befehle, und seine LED wechselt durch verschiedene Farben. Sobald die neue Konfiguration aktiv ist, startet der Hub neu.
@@ -64,7 +64,7 @@ Der Block **Hub-Konfiguration einstellen** lädt eine der unterstützten Konfigu
 - Konfigurationsauswahl: wählt die Zielkonfiguration.
 - Verfügbare Konfigurationen für den Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** und **Batmobile™ Tumbler**.
 
-Siehe die [Dokumentation zum Block „Hub-Konfiguration einstellen“](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Siehe die [Dokumentation zum Block „Hub-Konfiguration einstellen“](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Hub-Konfiguration {#hub-configuration}
 
@@ -78,7 +78,7 @@ Der Block **Hub-Konfiguration** liefert die aktuelle Konfiguration des ausgewäh
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Optionen für das Ausgabeformat des Blocks „Hub-Konfiguration“" />
 
-Siehe die [Dokumentation zum Block „Hub-Konfiguration“](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Siehe die [Dokumentation zum Block „Hub-Konfiguration“](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Kraftimpuls {#power-pulse}
 
@@ -88,7 +88,7 @@ Der Block **Leistungsimpuls** sendet einen Kraftimpuls an den ausgewählten Tech
 
 Der Hub lässt die Motoren dann kurz, etwa 1–2 Sekunden, mit maximaler Leistung und Geschwindigkeit laufen. In den Schnellverknüpfungen ist dieselbe Funktion die Aktion [Kraftimpuls](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Siehe die [Dokumentation zum Block „Leistungsimpuls“](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Siehe die [Dokumentation zum Block „Leistungsimpuls“](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Konfiguration während der Programmausführung ändern {#change-configuration-during-program-runtime}
 

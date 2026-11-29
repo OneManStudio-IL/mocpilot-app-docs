@@ -45,7 +45,7 @@ Når du skifter konfiguration, skrives et program til hubben – næsten som ved
 
 Hold hubben tændt under hele processen, og hold din telefon, tablet eller computer tændt og tæt på hubben, så Bluetooth-forbindelsen forbliver stabil. Luk ikke MOCPilot, slå ikke Bluetooth fra, og sluk ikke hubben, mens konfigurationen skiftes.
 
-Et afbrudt skift kan beskadige hubbens firmware. Hubben kan så kræve [gendannelse af firmwaren](/docs/Application/Hubs/RecoveryHubFirmware/), før du kan bruge den igen.
+Et afbrudt skift kan beskadige hubbens firmware. Hubben kan så kræve [gendannelse af firmwaren](/docs/Application/Hubs/RecoveryHubFirmware), før du kan bruge den igen.
 :::
 
 Mens konfigurationen skiftes, ignorerer hubben almindelige kommandoer, og dens LED skifter mellem farver. Når den nye konfiguration er på plads, genstarter hubben.
@@ -64,7 +64,7 @@ Blokken **Indstil hubkonfiguration** indlæser en af de understøttede konfigura
 - Konfigurationsvælger: vælger målkonfigurationen.
 - Tilgængelige konfigurationer for Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** og **Batmobile™ Tumbler**.
 
-Se [dokumentationen for blokken Indstil hubkonfiguration](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Se [dokumentationen for blokken Indstil hubkonfiguration](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Hubkonfiguration {#hub-configuration}
 
@@ -78,7 +78,7 @@ Blokken **Hubkonfiguration** rapporterer den valgte hubs aktuelle konfiguration.
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Muligheder for outputformat i blokken Hubkonfiguration" />
 
-Se [dokumentationen for blokken Hubkonfiguration](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Se [dokumentationen for blokken Hubkonfiguration](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Kraftimpuls {#power-pulse}
 
@@ -88,7 +88,7 @@ Blokken **Kraftimpuls** sender en kraftimpuls til den valgte Technic Move Hub. D
 
 Hubben kører derefter motorerne med maksimal effekt og hastighed i kort tid, cirka 1–2 sekunder. I Hurtige forbindelser er den samme funktion handlingen [Kraftimpuls](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Se [dokumentationen for blokken Kraftimpuls](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Se [dokumentationen for blokken Kraftimpuls](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Skift konfiguration, mens programmet kører {#change-configuration-during-program-runtime}
 

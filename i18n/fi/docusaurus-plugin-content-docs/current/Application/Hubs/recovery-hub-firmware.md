@@ -118,7 +118,7 @@ Kun palautus on valmis, MOCPilot näyttää vahvistuksen.
 
 Valitse **OK**. Hubin pitäisi käynnistyä uudelleen ja yhdistyä tavallisena hubina eikä enää nimellä **LEGO Bootloader**.
 
-Tarkista sitten hubi kohdassa **Omat Bluetooth-keskitinlaitteet**. Jos MOCPilot pyytää yhä laiteohjelmiston päivitystä, suorita tavallinen [laiteohjelmiston päivitys](/docs/Application/Hubs/FirmwareUpdating/).
+Tarkista sitten hubi kohdassa **Omat Bluetooth-keskitinlaitteet**. Jos MOCPilot pyytää yhä laiteohjelmiston päivitystä, suorita tavallinen [laiteohjelmiston päivitys](/docs/Application/Hubs/FirmwareUpdating).
 
 ## Jos palautus epäonnistuu {#if-recovery-fails}
 

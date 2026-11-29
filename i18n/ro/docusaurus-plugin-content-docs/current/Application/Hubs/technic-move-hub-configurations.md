@@ -45,7 +45,7 @@ Schimbarea configurației scrie un program în hub, la fel ca o actualizare de f
 
 Ține hubul pornit pe toată durata procesului, iar telefonul, tableta sau computerul pornit și aproape de hub, ca legătura Bluetooth să rămână stabilă. Nu închide MOCPilot, nu dezactiva Bluetooth și nu opri hubul cât timp se schimbă configurația.
 
-O schimbare întreruptă poate deteriora firmware-ul hubului. În acest caz, hubul poate avea nevoie de [recuperarea firmware-ului](/docs/Application/Hubs/RecoveryHubFirmware/) înainte de a-l putea folosi din nou.
+O schimbare întreruptă poate deteriora firmware-ul hubului. În acest caz, hubul poate avea nevoie de [recuperarea firmware-ului](/docs/Application/Hubs/RecoveryHubFirmware) înainte de a-l putea folosi din nou.
 :::
 
 Cât timp se schimbă configurația, hubul ignoră comenzile obișnuite, iar LED-ul său trece prin mai multe culori. Când noua configurație este instalată, hubul se repornește.
@@ -64,7 +64,7 @@ Blocul **Setează configurația hubului** încarcă în hubul selectat una dintr
 - Selectorul de configurație: alege configurația dorită.
 - Configurații disponibile pentru Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** și **Batmobile™ Tumbler**.
 
-Consultă [documentația blocului de setare a configurației hubului](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Consultă [documentația blocului de setare a configurației hubului](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Configurația hubului {#hub-configuration}
 
@@ -78,7 +78,7 @@ Blocul **Configurația hubului** raportează configurația curentă a hubului se
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Opțiunile formatului de ieșire ale blocului de configurație a hubului" />
 
-Consultă [documentația blocului de configurație a hubului](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Consultă [documentația blocului de configurație a hubului](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Impulsul de putere {#power-pulse}
 
@@ -88,7 +88,7 @@ Blocul **Impuls de putere** trimite un impuls de putere către Technic Move Hub 
 
 Hubul acționează apoi motoarele la putere și viteză maximă pentru scurt timp, aproximativ 1–2 secunde. În Legături rapide, aceeași funcție este operația [Impuls de putere](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Consultă [documentația blocului de impuls de putere](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Consultă [documentația blocului de impuls de putere](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Schimbarea configurației în timpul rulării programului {#change-configuration-during-program-runtime}
 

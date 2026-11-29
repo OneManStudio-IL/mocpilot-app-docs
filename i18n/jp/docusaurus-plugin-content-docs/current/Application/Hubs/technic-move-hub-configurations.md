@@ -45,7 +45,7 @@ MOCPilot が扱える構成は次のとおりです。
 
 処理の間はずっとハブの電源を入れたままにし、Bluetooth 接続が安定するよう、スマートフォン、タブレット、コンピューターも電源を入れたままハブの近くに置いてください。構成の変更中に MOCPilot を閉じたり、Bluetooth をオフにしたり、ハブの電源を切ったりしないでください。
 
-変更が中断されると、ハブのファームウェアが壊れることがあります。その場合、再びハブを使うには[ファームウェアの復旧](/docs/Application/Hubs/RecoveryHubFirmware/)が必要になることがあります。
+変更が中断されると、ハブのファームウェアが壊れることがあります。その場合、再びハブを使うには[ファームウェアの復旧](/docs/Application/Hubs/RecoveryHubFirmware)が必要になることがあります。
 :::
 
 構成の変更中、ハブは通常のコマンドを受け付けず、LED の色が順に切り替わります。新しい構成が適用されると、ハブが再起動します。
@@ -64,7 +64,7 @@ MOCPilot が扱える構成は次のとおりです。
 - 構成の選択：適用する構成を選びます。
 - Technic Move Hub で使える構成：**Porsche GT4 e-Performance**、**Lamborghini Revuelto**、**Batmobile™ Tumbler**。
 
-[ハブの構成を設定するブロックの説明](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config)を参照してください。
+[ハブの構成を設定するブロックの説明](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config)を参照してください。
 
 ### ハブの構成 {#hub-configuration}
 
@@ -78,7 +78,7 @@ MOCPilot が扱える構成は次のとおりです。
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="ハブの構成ブロックの出力形式の選択肢" />
 
-[ハブの構成ブロックの説明](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config)を参照してください。
+[ハブの構成ブロックの説明](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config)を参照してください。
 
 ### パワーパルス {#power-pulse}
 
@@ -88,7 +88,7 @@ MOCPilot が扱える構成は次のとおりです。
 
 ハブは短時間（約 1〜2 秒）、モーターを最大の電力と速度で回します。クイックリンクでは、同じ機能を[パワーパルス](/docs/Application/Links/Blocks/OutputBlocks#op-pulse)操作で使えます。
 
-[パワーパルスブロックの説明](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse)を参照してください。
+[パワーパルスブロックの説明](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse)を参照してください。
 
 ## プログラムの実行中に構成を変更する {#change-configuration-during-program-runtime}
 

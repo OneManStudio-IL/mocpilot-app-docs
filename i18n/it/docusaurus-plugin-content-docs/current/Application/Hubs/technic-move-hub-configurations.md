@@ -45,7 +45,7 @@ Cambiare la configurazione scrive un programma nell'hub, in modo simile a un agg
 
 Tieni l'hub acceso per tutta la procedura e il telefono, tablet o computer acceso e vicino all'hub, così la connessione Bluetooth resta stabile. Non chiudere MOCPilot, non disattivare il Bluetooth e non spegnere l'hub mentre la configurazione cambia.
 
-Un cambio interrotto può danneggiare il firmware dell'hub. In tal caso l'hub potrebbe richiedere il [ripristino del firmware](/docs/Application/Hubs/RecoveryHubFirmware/) prima di poter essere usato di nuovo.
+Un cambio interrotto può danneggiare il firmware dell'hub. In tal caso l'hub potrebbe richiedere il [ripristino del firmware](/docs/Application/Hubs/RecoveryHubFirmware) prima di poter essere usato di nuovo.
 :::
 
 Mentre la configurazione cambia, l'hub ignora i normali comandi e il suo LED passa da un colore all'altro. Quando la nuova configurazione è pronta, l'hub si riavvia.
@@ -64,7 +64,7 @@ Il blocco **impostare … configurazione su …** carica nell'hub selezionato un
 - Selettore della configurazione: sceglie la configurazione di destinazione.
 - Configurazioni disponibili per il Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** e **Batmobile™ Tumbler**.
 
-Vedi la [documentazione del blocco di impostazione della configurazione](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Vedi la [documentazione del blocco di impostazione della configurazione](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Configurazione dell'hub {#hub-configuration}
 
@@ -78,7 +78,7 @@ Il blocco **ottenere … configurazione come …** restituisce la configurazione
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Opzioni del formato di uscita del blocco della configurazione dell'hub" />
 
-Vedi la [documentazione del blocco della configurazione dell'hub](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Vedi la [documentazione del blocco della configurazione dell'hub](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Impulso di potenza {#power-pulse}
 
@@ -88,7 +88,7 @@ Il blocco **Impulso di potenza** invia un impulso di potenza al Technic Move Hub
 
 L'hub fa quindi girare i motori alla massima potenza e velocità per un breve tempo, circa 1–2 secondi. In Collegamenti rapidi la stessa funzione è l'operazione [Impulso di potenza](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Vedi la [documentazione del blocco impulso di potenza](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Vedi la [documentazione del blocco impulso di potenza](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Cambiare configurazione durante l'esecuzione del programma {#change-configuration-during-program-runtime}
 

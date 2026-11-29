@@ -118,7 +118,7 @@ Wenn die Wiederherstellung fertig ist, zeigt MOCPilot eine Bestätigung.
 
 Wählen Sie **OK**. Der Hub sollte neu starten und sich wieder als normaler Hub verbinden statt als **LEGO Bootloader**.
 
-Prüfen Sie den Hub anschließend unter **Meine Bluetooth-Hubs**. Fordert MOCPilot weiterhin ein Firmware-Update an, führen Sie ein normales [Firmware-Update](/docs/Application/Hubs/FirmwareUpdating/) durch.
+Prüfen Sie den Hub anschließend unter **Meine Bluetooth-Hubs**. Fordert MOCPilot weiterhin ein Firmware-Update an, führen Sie ein normales [Firmware-Update](/docs/Application/Hubs/FirmwareUpdating) durch.
 
 ## Wenn die Wiederherstellung fehlschlägt {#if-recovery-fails}
 

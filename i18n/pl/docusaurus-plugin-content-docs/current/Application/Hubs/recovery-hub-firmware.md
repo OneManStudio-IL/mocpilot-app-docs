@@ -118,7 +118,7 @@ Po zakończeniu odzyskiwania MOCPilot wyświetla potwierdzenie.
 
 Wybierz **OK**. Hub powinien się uruchomić ponownie i połączyć jako zwykły hub, a nie jako **LEGO Bootloader**.
 
-Następnie sprawdź hub w **Moich hubach Bluetooth**. Jeśli MOCPilot nadal prosi o aktualizację firmware, przeprowadź zwykłą [aktualizację firmware](/docs/Application/Hubs/FirmwareUpdating/).
+Następnie sprawdź hub w **Moich hubach Bluetooth**. Jeśli MOCPilot nadal prosi o aktualizację firmware, przeprowadź zwykłą [aktualizację firmware](/docs/Application/Hubs/FirmwareUpdating).
 
 ## Jeśli odzyskiwanie się nie powiedzie {#if-recovery-fails}
 

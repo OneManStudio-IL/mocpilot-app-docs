@@ -103,4 +103,4 @@ Stäng först av hubben, slå på den igen och kör uppdateringen en gång till:
 4. Anslut till hubben i MOCPilot.
 5. Starta firmwareuppdateringen igen.
 
-Om hubben fortfarande inte svarar som vanligt kan den behöva en återställning av firmware: se [Återställa hubbens firmware](/docs/Application/Hubs/RecoveryHubFirmware/).
+Om hubben fortfarande inte svarar som vanligt kan den behöva en återställning av firmware: se [Återställa hubbens firmware](/docs/Application/Hubs/RecoveryHubFirmware).

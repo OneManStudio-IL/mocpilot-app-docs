@@ -103,4 +103,4 @@ Slå først huben av og på, og kjør oppdateringen på nytt:
 4. Koble til huben i MOCPilot.
 5. Start fastvareoppdateringen på nytt.
 
-Hvis huben fortsatt ikke svarer normalt, kan den trenge gjenoppretting av fastvaren: se [Gjenoppretting av hub-fastvare](/docs/Application/Hubs/RecoveryHubFirmware/).
+Hvis huben fortsatt ikke svarer normalt, kan den trenge gjenoppretting av fastvaren: se [Gjenoppretting av hub-fastvare](/docs/Application/Hubs/RecoveryHubFirmware).

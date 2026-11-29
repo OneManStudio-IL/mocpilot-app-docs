@@ -45,7 +45,7 @@ Mudar a configuração grava um programa no hub, de forma parecida com uma atual
 
 Mantenha o hub ligado durante todo o processo e deixe o seu celular, tablet ou computador ligado e perto do hub para que a conexão Bluetooth fique estável. Não feche o MOCPilot, não desative o Bluetooth e não desligue o hub enquanto a configuração estiver sendo alterada.
 
-Uma alteração interrompida pode danificar o firmware do hub. Nesse caso, o hub pode precisar de [recuperação do firmware](/docs/Application/Hubs/RecoveryHubFirmware/) antes de voltar a ser usado.
+Uma alteração interrompida pode danificar o firmware do hub. Nesse caso, o hub pode precisar de [recuperação do firmware](/docs/Application/Hubs/RecoveryHubFirmware) antes de voltar a ser usado.
 :::
 
 Enquanto a configuração muda, o hub ignora os comandos normais e o LED dele passa por várias cores. Quando a nova configuração está aplicada, o hub reinicia.
@@ -64,7 +64,7 @@ O bloco **Definir configuração do hub** carrega uma das configurações suport
 - Seletor de configuração: escolhe a configuração desejada.
 - Configurações disponíveis para o Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** e **Batmobile™ Tumbler**.
 
-Veja a [documentação do bloco Definir configuração do hub](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Veja a [documentação do bloco Definir configuração do hub](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Configuração do hub {#hub-configuration}
 
@@ -78,7 +78,7 @@ O bloco **Configuração do hub** informa a configuração atual do hub selecion
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Opções de formato de saída do bloco Configuração do hub" />
 
-Veja a [documentação do bloco Configuração do hub](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Veja a [documentação do bloco Configuração do hub](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Pulso de potência {#power-pulse}
 
@@ -88,7 +88,7 @@ O bloco **Pulso de potência** envia um pulso de potência ao Technic Move Hub s
 
 O hub então aciona os motores com potência e velocidade máximas por pouco tempo, cerca de 1–2 segundos. Em Ligações rápidas, a mesma função é a operação [Pulso de potência](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Veja a [documentação do bloco Pulso de potência](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Veja a [documentação do bloco Pulso de potência](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Mudar a configuração durante a execução do programa {#change-configuration-during-program-runtime}
 

@@ -45,7 +45,7 @@ Changing the configuration writes a program into the hub, much like a firmware u
 
 Keep the hub switched on for the whole process, and keep your phone, tablet or computer on and close to the hub so the Bluetooth connection stays stable. Don't close MOCPilot, turn off Bluetooth or switch off the hub while the configuration is changing.
 
-An interrupted change can damage the hub firmware. The hub may then need [firmware recovery](/docs/Application/Hubs/RecoveryHubFirmware/) before you can use it again.
+An interrupted change can damage the hub firmware. The hub may then need [firmware recovery](/docs/Application/Hubs/RecoveryHubFirmware) before you can use it again.
 :::
 
 While the configuration changes, the hub ignores normal commands and its LED steps through colours. When the new configuration is in place, the hub restarts.
@@ -64,7 +64,7 @@ The **Set hub configuration** block loads one of the supported configurations in
 - Configuration selector: chooses the target configuration.
 - Available configurations for Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto**, and **Batmobile™ Tumbler**.
 
-See the [Set hub configuration block documentation](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+See the [Set hub configuration block documentation](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Hub configuration
 
@@ -78,7 +78,7 @@ The **Hub configuration** block reports the current configuration of the selecte
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Hub configuration block output format options" />
 
-See the [Hub configuration block documentation](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+See the [Hub configuration block documentation](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Power pulse
 
@@ -88,7 +88,7 @@ The **Power pulse** block sends a power pulse to the selected Technic Move Hub. 
 
 The hub then runs the motors at maximum power and speed for a short time, about 1–2 seconds. In Quick Links, the same function is the [Power pulse](/docs/Application/Links/Blocks/OutputBlocks#op-pulse) operation.
 
-See the [Power pulse block documentation](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+See the [Power pulse block documentation](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Change configuration during program runtime
 

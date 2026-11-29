@@ -118,7 +118,7 @@ När återställningen är klar visar MOCPilot en bekräftelse.
 
 Välj **OK**. Hubben bör starta om och återansluta som en vanlig hubb i stället för **LEGO Bootloader**.
 
-Kontrollera sedan hubben i **Mina Bluetooth-hubbar**. Om MOCPilot fortfarande ber om en firmwareuppdatering kör du en vanlig [firmwareuppdatering](/docs/Application/Hubs/FirmwareUpdating/).
+Kontrollera sedan hubben i **Mina Bluetooth-hubbar**. Om MOCPilot fortfarande ber om en firmwareuppdatering kör du en vanlig [firmwareuppdatering](/docs/Application/Hubs/FirmwareUpdating).
 
 ## Om återställningen misslyckas {#if-recovery-fails}
 

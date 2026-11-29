@@ -118,7 +118,7 @@ Po dokončení obnovy zobrazí MOCPilot potvrzení.
 
 Vyberte **OK**. Hub by se měl restartovat a znovu připojit jako běžný hub místo **LEGO Bootloader**.
 
-Potom hub zkontrolujte v **Moje Bluetooth huby**. Pokud MOCPilot stále žádá aktualizaci firmwaru, proveďte běžnou [aktualizaci firmwaru](/docs/Application/Hubs/FirmwareUpdating/).
+Potom hub zkontrolujte v **Moje Bluetooth huby**. Pokud MOCPilot stále žádá aktualizaci firmwaru, proveďte běžnou [aktualizaci firmwaru](/docs/Application/Hubs/FirmwareUpdating).
 
 ## Pokud obnova selže {#if-recovery-fails}
 

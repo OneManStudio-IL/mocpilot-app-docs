@@ -103,4 +103,4 @@ MOCPilot 会把固件上传到集线器并显示进度。
 4. 在 MOCPilot 中连接集线器。
 5. 再次开始固件更新。
 
-如果集线器仍然无法正常响应，可能需要恢复固件：请参阅[集线器固件恢复](/docs/Application/Hubs/RecoveryHubFirmware/)。
+如果集线器仍然无法正常响应，可能需要恢复固件：请参阅[集线器固件恢复](/docs/Application/Hubs/RecoveryHubFirmware)。

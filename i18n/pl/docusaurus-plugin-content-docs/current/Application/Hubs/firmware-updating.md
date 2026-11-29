@@ -103,4 +103,4 @@ Najpierw wyłącz i włącz hub, a potem ponownie uruchom aktualizację:
 4. Połącz się z hubem w MOCPilot.
 5. Ponownie uruchom aktualizację firmware.
 
-Jeśli hub nadal nie reaguje normalnie, może wymagać odzyskania firmware: zobacz [Odzyskiwanie firmware huba](/docs/Application/Hubs/RecoveryHubFirmware/).
+Jeśli hub nadal nie reaguje normalnie, może wymagać odzyskania firmware: zobacz [Odzyskiwanie firmware huba](/docs/Application/Hubs/RecoveryHubFirmware).

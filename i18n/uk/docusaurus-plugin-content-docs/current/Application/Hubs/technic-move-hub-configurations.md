@@ -45,7 +45,7 @@ MOCPilot знає такі конфігурації:
 
 Не вимикайте хаб протягом усього процесу, а телефон, планшет або комп’ютер тримайте увімкненим і поруч із хабом, щоб з’єднання Bluetooth було стабільним. Не закривайте MOCPilot, не вимикайте Bluetooth і не вимикайте хаб, поки змінюється конфігурація.
 
-Перервана зміна може пошкодити прошивку хаба. Тоді перед подальшим використанням хабу може знадобитися [відновлення прошивки](/docs/Application/Hubs/RecoveryHubFirmware/).
+Перервана зміна може пошкодити прошивку хаба. Тоді перед подальшим використанням хабу може знадобитися [відновлення прошивки](/docs/Application/Hubs/RecoveryHubFirmware).
 :::
 
 Поки конфігурація змінюється, хаб ігнорує звичайні команди, а його світлодіод перебирає кольори. Коли нову конфігурацію встановлено, хаб перезапускається.
@@ -64,7 +64,7 @@ MOCPilot знає такі конфігурації:
 - Вибір конфігурації: цільова конфігурація.
 - Доступні конфігурації для Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** і **Batmobile™ Tumbler**.
 
-Див. [опис блока встановлення конфігурації хаба](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Див. [опис блока встановлення конфігурації хаба](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Конфігурація хаба {#hub-configuration}
 
@@ -78,7 +78,7 @@ MOCPilot знає такі конфігурації:
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Варіанти формату виводу блока конфігурації хаба" />
 
-Див. [опис блока конфігурації хаба](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Див. [опис блока конфігурації хаба](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Силовий імпульс {#power-pulse}
 
@@ -88,7 +88,7 @@ MOCPilot знає такі конфігурації:
 
 Після цього хаб ненадовго, приблизно на 1–2 секунди, запускає мотори на максимальній потужності й швидкості. У Швидких зв’язках ту саму функцію виконує операція [Силовий імпульс](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Див. [опис блока силового імпульсу](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Див. [опис блока силового імпульсу](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Зміна конфігурації під час роботи програми {#change-configuration-during-program-runtime}
 

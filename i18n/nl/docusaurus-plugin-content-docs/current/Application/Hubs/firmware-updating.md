@@ -103,4 +103,4 @@ Zet de hub eerst uit en weer aan en voer de update opnieuw uit:
 4. Maak in MOCPilot verbinding met de hub.
 5. Start de firmware-update opnieuw.
 
-Reageert de hub nog steeds niet normaal, dan heeft hij mogelijk firmwareherstel nodig: zie [Hubfirmware herstellen](/docs/Application/Hubs/RecoveryHubFirmware/).
+Reageert de hub nog steeds niet normaal, dan heeft hij mogelijk firmwareherstel nodig: zie [Hubfirmware herstellen](/docs/Application/Hubs/RecoveryHubFirmware).

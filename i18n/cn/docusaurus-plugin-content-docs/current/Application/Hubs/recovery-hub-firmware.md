@@ -118,7 +118,7 @@ MOCPilot 会把固件上传到集线器并显示进度。
 
 选择**确定**。集线器应会重启，并作为普通集线器重新连接，而不再显示为 **LEGO Bootloader**。
 
-然后在**我的蓝牙集线器**中检查该集线器。如果 MOCPilot 仍然提示需要更新固件，请执行一次正常的[固件更新](/docs/Application/Hubs/FirmwareUpdating/)。
+然后在**我的蓝牙集线器**中检查该集线器。如果 MOCPilot 仍然提示需要更新固件，请执行一次正常的[固件更新](/docs/Application/Hubs/FirmwareUpdating)。
 
 ## 如果恢复失败 {#if-recovery-fails}
 

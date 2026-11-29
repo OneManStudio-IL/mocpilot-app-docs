@@ -45,7 +45,7 @@ Zmena konfigurácie zapisuje do hubu program, podobne ako aktualizácia firmvér
 
 Počas celého procesu nechajte hub zapnutý a telefón, tablet alebo počítač zapnutý a blízko hubu, aby bolo pripojenie Bluetooth stabilné. Kým sa konfigurácia mení, nezatvárajte MOCPilot, nevypínajte Bluetooth ani hub.
 
-Prerušená zmena môže poškodiť firmvér hubu. Hub potom môže pred ďalším použitím potrebovať [obnovenie firmvéru](/docs/Application/Hubs/RecoveryHubFirmware/).
+Prerušená zmena môže poškodiť firmvér hubu. Hub potom môže pred ďalším použitím potrebovať [obnovenie firmvéru](/docs/Application/Hubs/RecoveryHubFirmware).
 :::
 
 Kým sa konfigurácia mení, hub ignoruje bežné príkazy a jeho LED postupne mení farby. Keď je nová konfigurácia nahraná, hub sa reštartuje.
@@ -64,7 +64,7 @@ Blok **Nastaviť konfiguráciu hubu** nahrá do vybraného hubu jednu z podporov
 - Výber konfigurácie: určuje cieľovú konfiguráciu.
 - Konfigurácie dostupné pre Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** a **Batmobile™ Tumbler**.
 
-Pozrite si [dokumentáciu bloku nastavenia konfigurácie hubu](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Pozrite si [dokumentáciu bloku nastavenia konfigurácie hubu](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Konfigurácia hubu {#hub-configuration}
 
@@ -78,7 +78,7 @@ Blok **Konfigurácia hubu** vracia aktuálnu konfiguráciu vybraného hubu.
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Možnosti formátu výstupu bloku konfigurácie hubu" />
 
-Pozrite si [dokumentáciu bloku konfigurácie hubu](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Pozrite si [dokumentáciu bloku konfigurácie hubu](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Výkonový impulz {#power-pulse}
 
@@ -88,7 +88,7 @@ Blok **Výkonový impulz** pošle vybranému Technic Move Hubu výkonový impulz
 
 Hub potom na krátky čas, asi 1–2 sekundy, poháňa motory maximálnym výkonom a rýchlosťou. V Rýchlych prepojeniach je rovnaká funkcia operácia [Výkonový impulz](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Pozrite si [dokumentáciu bloku výkonového impulzu](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Pozrite si [dokumentáciu bloku výkonového impulzu](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Zmena konfigurácie počas behu programu {#change-configuration-during-program-runtime}
 

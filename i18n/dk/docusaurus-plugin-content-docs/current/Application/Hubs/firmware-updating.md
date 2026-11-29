@@ -103,4 +103,4 @@ Sluk og tænd først hubben, og kør opdateringen igen:
 4. Forbind til hubben i MOCPilot.
 5. Start firmwareopdateringen igen.
 
-Reagerer hubben stadig ikke normalt, kan den have brug for gendannelse af firmwaren: se [Gendannelse af hub-firmware](/docs/Application/Hubs/RecoveryHubFirmware/).
+Reagerer hubben stadig ikke normalt, kan den have brug for gendannelse af firmwaren: se [Gendannelse af hub-firmware](/docs/Application/Hubs/RecoveryHubFirmware).

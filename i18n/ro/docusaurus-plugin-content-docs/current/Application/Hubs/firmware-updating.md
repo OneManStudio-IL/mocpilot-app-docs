@@ -103,4 +103,4 @@ Mai întâi, oprește și pornește hubul, apoi rulează din nou actualizarea:
 4. Conectează-te la hub în MOCPilot.
 5. Pornește din nou actualizarea firmware-ului.
 
-Dacă hubul tot nu răspunde normal, poate avea nevoie de recuperarea firmware-ului: consultă [Recuperarea firmware-ului hubului](/docs/Application/Hubs/RecoveryHubFirmware/).
+Dacă hubul tot nu răspunde normal, poate avea nevoie de recuperarea firmware-ului: consultă [Recuperarea firmware-ului hubului](/docs/Application/Hubs/RecoveryHubFirmware).

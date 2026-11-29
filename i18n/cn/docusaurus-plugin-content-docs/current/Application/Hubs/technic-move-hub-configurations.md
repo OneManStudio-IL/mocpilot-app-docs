@@ -45,7 +45,7 @@ MOCPilot 支持以下配置：
 
 在整个过程中请保持集线器开机，并让你的手机、平板电脑或电脑保持开启并靠近集线器，以保持蓝牙连接稳定。配置更改期间，请不要关闭 MOCPilot、关闭蓝牙或关闭集线器。
 
-更改中断可能会损坏集线器固件。之后可能需要先进行[固件恢复](/docs/Application/Hubs/RecoveryHubFirmware/)，才能再次使用集线器。
+更改中断可能会损坏集线器固件。之后可能需要先进行[固件恢复](/docs/Application/Hubs/RecoveryHubFirmware)，才能再次使用集线器。
 :::
 
 配置更改期间，集线器会忽略普通命令，其 LED 会依次变换颜色。新配置生效后，集线器会重启。
@@ -64,7 +64,7 @@ MOCPilot 支持以下配置：
 - 配置选择器：选择目标配置。
 - Technic Move Hub 可用的配置：**Porsche GT4 e-Performance**、**Lamborghini Revuelto** 和 **Batmobile™ Tumbler**。
 
-请参阅[“设置集线器配置”积木的文档](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config)。
+请参阅[“设置集线器配置”积木的文档](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config)。
 
 ### 集线器配置 {#hub-configuration}
 
@@ -78,7 +78,7 @@ MOCPilot 支持以下配置：
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="“集线器配置”积木的输出格式选项" />
 
-请参阅[“集线器配置”积木的文档](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config)。
+请参阅[“集线器配置”积木的文档](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config)。
 
 ### 动力脉冲 {#power-pulse}
 
@@ -88,7 +88,7 @@ MOCPilot 支持以下配置：
 
 随后集线器会让电机以最大功率和速度短时间运转，约 1–2 秒。在快速连接中，相同的功能是[动力脉冲](/docs/Application/Links/Blocks/OutputBlocks#op-pulse)操作。
 
-请参阅[“动力脉冲”积木的文档](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse)。
+请参阅[“动力脉冲”积木的文档](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse)。
 
 ## 在程序运行时更改配置 {#change-configuration-during-program-runtime}
 

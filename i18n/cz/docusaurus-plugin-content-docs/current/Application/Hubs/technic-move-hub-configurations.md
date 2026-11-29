@@ -45,7 +45,7 @@ Změna konfigurace zapisuje do hubu program, podobně jako aktualizace firmwaru.
 
 Po celou dobu nechte hub zapnutý a telefon, tablet nebo počítač zapnutý a blízko hubu, aby spojení přes Bluetooth zůstalo stabilní. Během změny konfigurace nezavírejte MOCPilot, nevypínejte Bluetooth ani hub.
 
-Přerušená změna může poškodit firmware hubu. Hub pak může před dalším použitím potřebovat [obnovu firmwaru](/docs/Application/Hubs/RecoveryHubFirmware/).
+Přerušená změna může poškodit firmware hubu. Hub pak může před dalším použitím potřebovat [obnovu firmwaru](/docs/Application/Hubs/RecoveryHubFirmware).
 :::
 
 Během změny konfigurace hub ignoruje běžné příkazy a jeho LED postupně mění barvy. Jakmile je nová konfigurace nahraná, hub se restartuje.
@@ -64,7 +64,7 @@ Blok **Nastavit konfiguraci hubu** nahraje do vybraného hubu jednu z podporovan
 - Výběr konfigurace: určuje cílovou konfiguraci.
 - Dostupné konfigurace pro Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** a **Batmobile™ Tumbler**.
 
-Viz [dokumentace bloku nastavení konfigurace hubu](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Viz [dokumentace bloku nastavení konfigurace hubu](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Konfigurace hubu {#hub-configuration}
 
@@ -78,7 +78,7 @@ Blok **Konfigurace hubu** vrací aktuální konfiguraci vybraného hubu.
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Možnosti formátu výstupu bloku konfigurace hubu" />
 
-Viz [dokumentace bloku konfigurace hubu](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Viz [dokumentace bloku konfigurace hubu](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Výkonový pulz {#power-pulse}
 
@@ -88,7 +88,7 @@ Blok **Výkonový pulz** pošle vybranému Technic Move Hubu výkonový pulz. Fu
 
 Hub pak na krátkou dobu, asi 1–2 sekundy, pohání motory maximálním výkonem a rychlostí. V Rychlých propojeních odpovídá této funkci operace [Výkonový pulz](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Viz [dokumentace bloku výkonového pulzu](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Viz [dokumentace bloku výkonového pulzu](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Změna konfigurace za běhu programu {#change-configuration-during-program-runtime}
 

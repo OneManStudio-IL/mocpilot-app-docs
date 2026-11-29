@@ -45,7 +45,7 @@ Kokoonpanon vaihtaminen kirjoittaa hubiin ohjelman, samaan tapaan kuin laiteohje
 
 Pidä hubi päällä koko toimenpiteen ajan ja puhelimesi, tablettisi tai tietokoneesi päällä ja lähellä hubia, jotta Bluetooth-yhteys pysyy vakaana. Älä sulje MOCPilotia, kytke Bluetoothia pois tai sammuta hubia kokoonpanon vaihtuessa.
 
-Keskeytynyt vaihto voi vahingoittaa hubin laiteohjelmistoa. Hubille voidaan silloin joutua tekemään [laiteohjelmiston palautus](/docs/Application/Hubs/RecoveryHubFirmware/), ennen kuin sitä voi taas käyttää.
+Keskeytynyt vaihto voi vahingoittaa hubin laiteohjelmistoa. Hubille voidaan silloin joutua tekemään [laiteohjelmiston palautus](/docs/Application/Hubs/RecoveryHubFirmware), ennen kuin sitä voi taas käyttää.
 :::
 
 Kokoonpanon vaihtuessa hubi ei reagoi tavallisiin komentoihin, ja sen LED vaihtaa väriä vuorotellen. Kun uusi kokoonpano on paikallaan, hubi käynnistyy uudelleen.
@@ -64,7 +64,7 @@ Logiikkalohkot voivat lukea ja vaihtaa kokoonpanoa ohjelman käydessä.
 - Kokoonpanon valitsin: valitsee halutun kokoonpanon.
 - Technic Move Hubin käytettävissä olevat kokoonpanot: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** ja **Batmobile™ Tumbler**.
 
-Katso [Aseta hubin kokoonpano -lohkon ohje](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Katso [Aseta hubin kokoonpano -lohkon ohje](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Hubin kokoonpano {#hub-configuration}
 
@@ -78,7 +78,7 @@ Katso [Aseta hubin kokoonpano -lohkon ohje](/docs/Application/BlockBuilder/Block
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Hubin kokoonpano -lohkon tulosmuodon vaihtoehdot" />
 
-Katso [Hubin kokoonpano -lohkon ohje](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Katso [Hubin kokoonpano -lohkon ohje](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Tehopulssi {#power-pulse}
 
@@ -88,7 +88,7 @@ Katso [Hubin kokoonpano -lohkon ohje](/docs/Application/BlockBuilder/Blocks/Cont
 
 Hubi käyttää silloin moottoreita täydellä teholla ja nopeudella lyhyen aikaa, noin 1–2 sekuntia. Pikalinkeissä sama toiminto on [Tehopulssi](/docs/Application/Links/Blocks/OutputBlocks#op-pulse)-toiminto.
 
-Katso [Tehopulssi-lohkon ohje](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Katso [Tehopulssi-lohkon ohje](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Kokoonpanon vaihtaminen ohjelman aikana {#change-configuration-during-program-runtime}
 

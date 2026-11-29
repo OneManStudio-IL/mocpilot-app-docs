@@ -103,4 +103,4 @@ Sammuta ensin hubi, käynnistä se uudelleen ja suorita päivitys uudelleen:
 4. Yhdistä hubiin MOCPilotissa.
 5. Aloita laiteohjelmiston päivitys uudelleen.
 
-Jos hubi ei vieläkään toimi normaalisti, se saattaa tarvita laiteohjelmiston palautuksen: katso [Hubin laiteohjelmiston palautus](/docs/Application/Hubs/RecoveryHubFirmware/).
+Jos hubi ei vieläkään toimi normaalisti, se saattaa tarvita laiteohjelmiston palautuksen: katso [Hubin laiteohjelmiston palautus](/docs/Application/Hubs/RecoveryHubFirmware).

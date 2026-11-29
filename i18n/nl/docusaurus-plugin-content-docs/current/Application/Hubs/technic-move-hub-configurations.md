@@ -45,7 +45,7 @@ Bij het wijzigen van de configuratie wordt er een programma in de hub geschreven
 
 Laat de hub tijdens het hele proces aan staan, en houd je telefoon, tablet of computer aan en dicht bij de hub, zodat de Bluetooth-verbinding stabiel blijft. Sluit MOCPilot niet, zet Bluetooth niet uit en schakel de hub niet uit terwijl de configuratie verandert.
 
-Een onderbroken wijziging kan de firmware van de hub beschadigen. De hub heeft dan mogelijk [firmwareherstel](/docs/Application/Hubs/RecoveryHubFirmware/) nodig voordat je hem weer kunt gebruiken.
+Een onderbroken wijziging kan de firmware van de hub beschadigen. De hub heeft dan mogelijk [firmwareherstel](/docs/Application/Hubs/RecoveryHubFirmware) nodig voordat je hem weer kunt gebruiken.
 :::
 
 Terwijl de configuratie verandert, negeert de hub gewone opdrachten en wisselt de led van kleur. Zodra de nieuwe configuratie geladen is, start de hub opnieuw op.
@@ -64,7 +64,7 @@ Het blok **stel … configuratie naar …** laadt een van de ondersteunde config
 - Configuratiekeuze: kiest de gewenste configuratie.
 - Beschikbare configuraties voor de Technic Move Hub: **Porsche GT4 e-Performance**, **Lamborghini Revuelto** en **Batmobile™ Tumbler**.
 
-Zie de [documentatie van het blok Hubconfiguratie instellen](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_set_hub_config).
+Zie de [documentatie van het blok Hubconfiguratie instellen](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_set_hub_config).
 
 ### Hubconfiguratie {#hub-configuration}
 
@@ -78,7 +78,7 @@ Het blok **krijg … configuratie als …** geeft de huidige configuratie van de
 
 <img src={useBaseUrl('/img/hubs/technic-move-hub-configurations/cfg_5.png')} alt="Opties voor het uitvoerformaat van het blok Hubconfiguratie" />
 
-Zie de [documentatie van het blok Hubconfiguratie](/docs/Application/BlockBuilder/Blocks/Control/#block_hubs_all_control_hub_config).
+Zie de [documentatie van het blok Hubconfiguratie](/docs/Application/BlockBuilder/Blocks/Control#block_hubs_all_control_hub_config).
 
 ### Vermogenspuls {#power-pulse}
 
@@ -88,7 +88,7 @@ Het blok **krachtpuls** stuurt een vermogenspuls naar de geselecteerde Technic M
 
 De hub laat de motoren dan kort, ongeveer 1–2 seconden, op maximaal vermogen en maximale snelheid draaien. In Snelle koppelingen heet dezelfde functie de bewerking [Vermogenspuls](/docs/Application/Links/Blocks/OutputBlocks#op-pulse).
 
-Zie de [documentatie van het blok krachtpuls](/docs/Application/BlockBuilder/Blocks/Motors/#block_hubs_technicmove_motors_power_pulse).
+Zie de [documentatie van het blok krachtpuls](/docs/Application/BlockBuilder/Blocks/Motors#block_hubs_technicmove_motors_power_pulse).
 
 ## Configuratie wijzigen terwijl het programma draait {#change-configuration-during-program-runtime}
 
